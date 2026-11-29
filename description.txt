@@ -1,9 +1,9 @@
-Your OLED screen has no backlight at all. Here's why that matters.
+Your noise cancelling headphones don't block sound. They fight it.
 
-An LCD uses an always-on lamp with tiny shutters in front. An OLED makes its own light in every pixel, so a black pixel simply switches off. The catch: the organic materials wear out over time, which is where burn-in comes from.
+Tiny microphones listen to the noise, and a chip plays the exact opposite wave so the two cancel out at your ear. The catch: it works best on steady sounds like engine hum, not sudden bangs or voices.
 
 Subscribe to PlainBytes for tech explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-#OLED #TechExplained #Shorts
+#NoiseCancelling #TechExplained #Shorts

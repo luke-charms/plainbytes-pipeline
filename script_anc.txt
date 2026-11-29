@@ -1,0 +1,8 @@
+Your noise cancelling headphones don't block sound. They fight it. Here's what's actually happening.
+Sound is a wave, like ripples on a pond. Two ripples that are exact opposites cancel out and leave flat water.
+Tiny microphones on the headphones listen to the noise around you.
+A chip flips that wave upside down, and the speaker plays this mirror image.
+The noise and its mirror image meet at your ear, and they add up to almost nothing.
+All this happens in a few millionths of a second, thousands of times every second.
+The catch? It works best on steady sounds, like engine hum. A sudden bang or a voice is too fast and too messy to cancel.
+Next up: how an SSD stores your files. Follow for more.
