@@ -1,0 +1,7 @@
+Your SSD has no moving parts, so how does it remember anything? Here's what's actually happening.
+Picture millions of tiny buckets that hold electrons instead of water.
+To save a one or a zero, the drive pushes electrons through a thin wall into a cell. Trapped charge means one value, and no charge means the other.
+To read a file, the controller checks how much charge each cell holds. It reads thousands of cells at once, which is why SSDs feel so fast.
+Modern drives even store several charge levels in one cell, and stack the cells in layers like a skyscraper.
+The catch? Every write wears that thin wall a little. So a smart controller spreads writes evenly, but every cell still has a limited number of writes.
+Next up: how a hard drive works. Follow for more.

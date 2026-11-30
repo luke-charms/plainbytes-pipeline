@@ -1,9 +1,9 @@
-Your noise cancelling headphones don't block sound. They fight it.
+Your SSD has no moving parts, so how does it remember anything? Here's what's actually happening.
 
-Tiny microphones listen to the noise, and a chip plays the exact opposite wave so the two cancel out at your ear. The catch: it works best on steady sounds like engine hum, not sudden bangs or voices.
+An SSD stores data as tiny amounts of trapped electric charge in millions of cells, and reads thousands of them at once, which makes it so fast. The catch: every write wears the cells a little, so each one has a limited number of writes.
 
 Subscribe to PlainBytes for tech explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-#NoiseCancelling #TechExplained #Shorts
+#SSD #TechExplained #Shorts

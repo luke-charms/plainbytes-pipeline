@@ -1,0 +1,20 @@
+===== TITLE (pick one) =====
+1. Your SSD has NO moving parts. So how does it remember? (recommended)
+2. How an SSD stores data with electrons
+3. Why SSDs wear out (in 45 seconds)
+===== DESCRIPTION =====
+Your SSD has no moving parts, so how does it remember anything? Here's what's actually happening.
+
+An SSD stores data as tiny amounts of trapped electric charge in millions of cells, and reads thousands of them at once, which makes it so fast. The catch: every write wears the cells a little, so each one has a limited number of writes.
+
+Subscribe to PlainBytes for tech explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#SSD #TechExplained #Shorts
+===== TAGS =====
+SSD, how SSD works, flash memory, NAND flash, SSD vs hard drive, SSD wear, tech explained, PlainBytes, Cyber Monday SSD deals, storage, shorts
+===== PINNED COMMENT =====
+Which tech should I explain next? Drop your requests below!
+===== SETTINGS =====
+Not made for kids; altered/synthetic content disclosure ON; category Science & Technology; Shorts; visibility Public after a quick watch-through.
