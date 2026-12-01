@@ -1,9 +1,5 @@
-Your SSD has no moving parts, so how does it remember anything? Here's what's actually happening.
-
-An SSD stores data as tiny amounts of trapped electric charge in millions of cells, and reads thousands of them at once, which makes it so fast. The catch: every write wears the cells a little, so each one has a limited number of writes.
-
+Every AI answer comes from a building you've never seen. Here's what's actually inside a data center.
+A data center is a warehouse of servers that answer your requests, and nearly all the electricity they use turns into heat, so giant cooling systems keep the chips safe. As AI grows, these buildings need more and more power.
 Subscribe to PlainBytes for tech explained simply.
-
 Visuals and narration in this video are AI-generated.
-
-#SSD #TechExplained #Shorts
+#DataCenter #AI #TechExplained

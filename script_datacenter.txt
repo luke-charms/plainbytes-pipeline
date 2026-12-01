@@ -1,0 +1,7 @@
+Every AI answer you get comes from a building packed with computers. Here's what's actually happening.
+Picture a giant warehouse where thousands of servers sit in tall rows, like books on library shelves.
+When you ask a question, your request travels over cables to one of those servers, and the answer comes back in a blink.
+Running all of that takes huge amounts of electricity, and nearly all of it turns into heat.
+So the building runs giant cooling systems, with fans, chilled air, and sometimes water, to keep the chips from overheating.
+The catch? As AI grows, these buildings need more and more power, which is why towns are now debating where to put them.
+Next up: how pen testing works. Follow for more.

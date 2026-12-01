@@ -1,0 +1,20 @@
+===== TITLE (pick one) =====
+1. Where AI Actually Lives (Inside a Data Center)  <- RECOMMENDED
+2. Why AI Needs a Building Full of Computers
+3. How a Data Center Really Works in 40 Seconds
+
+===== DESCRIPTION =====
+Every AI answer comes from a building you've never seen. Here's what's actually inside a data center.
+A data center is a warehouse of servers that answer your requests, and nearly all the electricity they use turns into heat, so giant cooling systems keep the chips safe. As AI grows, these buildings need more and more power.
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#DataCenter #AI #TechExplained
+
+===== TAGS =====
+data center, how data centers work, what is a data center, AI data center, servers, cooling, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+What should PlainBytes explain next? Drop your topic requests below. Next up: how pen testing works.
+
+===== SETTINGS =====
+Not made for kids. Altered/synthetic content disclosure: ON. Category: Science & Technology. Format: Short. Visibility: Public after a quick watch-through.
