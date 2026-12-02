@@ -1,5 +1,9 @@
-Every AI answer comes from a building you've never seen. Here's what's actually inside a data center.
-A data center is a warehouse of servers that answer your requests, and nearly all the electricity they use turns into heat, so giant cooling systems keep the chips safe. As AI grows, these buildings need more and more power.
+Smart glasses don't have a tiny supercomputer in them. Here's what's actually happening.
+
+A small camera and microphones capture what you see and hear, then send it over Bluetooth to your phone or the cloud, where an AI model writes an answer that plays back in your ear. The catch: the camera sees what you see, so people nearby may be recorded without knowing.
+
 Subscribe to PlainBytes for tech explained simply.
+
 Visuals and narration in this video are AI-generated.
-#DataCenter #AI #TechExplained
+
+#SmartGlasses #TechExplained #Shorts
