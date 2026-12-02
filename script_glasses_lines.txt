@@ -1,0 +1,12 @@
+Smart glasses don't have a tiny supercomputer in them.
+Here's what's actually happening.
+Think of them as a pair of eyes and ears with a long leash to your phone.
+A small camera and tiny microphones capture what you see and hear.
+That data is sent over Bluetooth to your phone, or on to the cloud.
+There, an AI model figures out what it's looking at and writes an answer.
+The answer comes back as a voice, played by speakers right next to your ear.
+It takes about a second, because the glasses are too small for a big battery or a hot chip.
+The catch?
+The camera sees what you see, so people nearby may be recorded without knowing.
+Next up: how a smart ring tracks your sleep.
+Follow for more.

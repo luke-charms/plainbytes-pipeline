@@ -1,0 +1,20 @@
+===== TITLE (pick one) =====
+1. Smart glasses DON'T have a supercomputer inside (recommended)
+2. How AI smart glasses actually work
+3. Smart glasses explained in 40 seconds
+===== DESCRIPTION =====
+Smart glasses don't have a tiny supercomputer in them. Here's what's actually happening.
+
+A small camera and microphones capture what you see and hear, then send it over Bluetooth to your phone or the cloud, where an AI model writes an answer that plays back in your ear. The catch: the camera sees what you see, so people nearby may be recorded without knowing.
+
+Subscribe to PlainBytes for tech explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#SmartGlasses #TechExplained #Shorts
+===== TAGS =====
+smart glasses, how smart glasses work, AI glasses, Samsung smart glasses, Android XR, Gemini, wearable tech, tech explained, PlainBytes, shorts
+===== PINNED COMMENT =====
+Which tech should I explain next? Drop your requests below!
+===== SETTINGS =====
+Not made for kids; altered/synthetic content disclosure ON; category Science & Technology; Shorts; visibility Public after a quick watch-through.
