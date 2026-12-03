@@ -1,0 +1,7 @@
+AI doesn't read words. It reads tokens. Here's what's actually happening.
+Think of building blocks. The AI chops every sentence into small pieces, and each piece gets a number.
+Common words are one piece. Rare words get split up, so unbelievable becomes about three.
+The model never sees letters, only those numbers. Then it predicts the next piece, one at a time, over and over.
+In English, one token is about three quarters of a word. A thousand words is roughly thirteen hundred tokens, and that's what you pay for, and what limits how much the AI remembers in a chat.
+The catch? Many other languages need more tokens for the same sentence, so they cost more. And it's why AI once struggled to count letters in a word.
+Next up: what open source AI models are. Follow for more.

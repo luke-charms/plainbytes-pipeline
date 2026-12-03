@@ -1,0 +1,29 @@
+TITLE (pick one)
+=====
+1. AI Doesn't Read Words. It Reads THIS (RECOMMENDED)
+2. What Are AI Tokens? Explained in 45 Seconds
+3. Why AI Charges You by the Token
+=====
+DESCRIPTION
+=====
+AI doesn't read words. It reads tokens. Here's how that works in 45 seconds.
+
+AI models chop text into small pieces called tokens and turn each piece into a number, then predict the next token again and again. One token is about three quarters of an English word, and tokens are what you pay for and what limit how much an AI can remember in a chat.
+
+Subscribe to PlainBytes for tech explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#AI #Tokens #TechExplained
+=====
+TAGS
+=====
+AI tokens, what are tokens, how ChatGPT works, how AI reads text, tokenization, LLM explained, AI explained simply, context window, tech explained, PlainBytes, Shorts
+=====
+PINNED COMMENT
+=====
+Which tech topic should PlainBytes explain next? Drop your requests below!
+=====
+SETTINGS
+=====
+Not made for kids; altered/synthetic content disclosure ON; category Science & Technology; Shorts; visibility Public after a quick watch-through.
