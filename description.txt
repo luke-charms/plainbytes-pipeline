@@ -1,9 +1,9 @@
-Smart glasses don't have a tiny supercomputer in them. Here's what's actually happening.
+AI doesn't read words. It reads tokens. Here's how that works in 45 seconds.
 
-A small camera and microphones capture what you see and hear, then send it over Bluetooth to your phone or the cloud, where an AI model writes an answer that plays back in your ear. The catch: the camera sees what you see, so people nearby may be recorded without knowing.
+AI models chop text into small pieces called tokens and turn each piece into a number, then predict the next token again and again. One token is about three quarters of an English word, and tokens are what you pay for and what limit how much an AI can remember in a chat.
 
 Subscribe to PlainBytes for tech explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-#SmartGlasses #TechExplained #Shorts
+#AI #Tokens #TechExplained
