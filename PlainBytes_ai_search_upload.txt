@@ -1,0 +1,29 @@
+TITLE (pick one)
+=====
+1. AI Search Doesn't Just Look Things Up (RECOMMENDED)
+2. How Google AI Mode Really Answers You
+3. Why AI Search Can Be Confidently Wrong
+=====
+DESCRIPTION
+=====
+AI search doesn't just look up websites. Here's how it really works in 40 seconds.
+
+AI search splits your question into several smaller searches, pulls the best pages, and a language model writes one summary with links to its sources. It can still misread or trust a bad page, so the source links are how you check.
+
+Subscribe to PlainBytes for tech explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#AI #AISearch #TechExplained
+=====
+TAGS
+=====
+AI search, AI Mode, Google AI Mode, AI Overviews, how AI search works, query fan-out, LLM explained, AI explained simply, tech explained, PlainBytes, Shorts
+=====
+PINNED COMMENT
+=====
+Which tech topic should PlainBytes explain next? Drop your requests below!
+=====
+SETTINGS
+=====
+Not made for kids; altered/synthetic content disclosure ON; category Science & Technology; Shorts; visibility Public after a quick watch-through.

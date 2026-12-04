@@ -1,0 +1,8 @@
+AI search doesn't just look up websites. Here's what's actually happening.
+Think of a librarian who reads ten books for you, then writes one short answer.
+First, the AI splits your question into several smaller searches, and runs them all at once.
+Then it pulls the best pages it finds, and reads them in seconds.
+Next, a language model writes a summary, predicting one word at a time from what it just read, and adds links to its sources.
+That's why you can ask a long, messy question and still get a straight answer.
+The catch? The model can misread a page, or trust a bad one, so the summary can be wrong. Those source links are how you check.
+Next up: how password managers work. Follow for more.

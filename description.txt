@@ -1,9 +1,9 @@
-AI doesn't read words. It reads tokens. Here's how that works in 45 seconds.
+AI search doesn't just look up websites. Here's how it really works in 40 seconds.
 
-AI models chop text into small pieces called tokens and turn each piece into a number, then predict the next token again and again. One token is about three quarters of an English word, and tokens are what you pay for and what limit how much an AI can remember in a chat.
+AI search splits your question into several smaller searches, pulls the best pages, and a language model writes one summary with links to its sources. It can still misread or trust a bad page, so the source links are how you check.
 
 Subscribe to PlainBytes for tech explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-#AI #Tokens #TechExplained
+#AI #AISearch #TechExplained
