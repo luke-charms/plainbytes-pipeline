@@ -1,9 +1,9 @@
-AI search doesn't just look up websites. Here's how it really works in 40 seconds.
+An eSIM isn't a SIM card that vanished. Here's what's actually happening.
 
-AI search splits your question into several smaller searches, pulls the best pages, and a language model writes one summary with links to its sources. It can still misread or trust a bad page, so the source links are how you check.
+An eSIM is a tiny chip soldered inside your phone that downloads your carrier's profile over the internet, usually by scanning a QR code. Switching carriers means downloading a new profile instead of swapping a plastic card.
 
 Subscribe to PlainBytes for tech explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-#AI #AISearch #TechExplained
+#eSIM #TechExplained #Shorts

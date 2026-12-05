@@ -1,0 +1,12 @@
+An eSIM isn't a SIM card that vanished.
+Here's what's actually happening.
+Think of it like an empty library card.
+Inside your phone is a tiny chip, soldered onto the board, with room for a carrier profile.
+When you scan a QR code, your phone downloads that profile over the internet.
+The profile holds the secret keys that prove to the network you're a paying customer.
+Want a new carrier?
+Download another profile, no plastic card needed.
+Most phones can store several profiles, but only a few can be active at once.
+The catch: you can't just pop a card into another phone, so switching phones usually means asking your carrier to transfer it.
+Next up: how Face ID works.
+Follow PlainBytes for more tech, explained simply.
