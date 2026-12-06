@@ -1,0 +1,13 @@
+Internet encryption isn't broken.
+Here's what's actually happening.
+Think of a padlock whose key is a puzzle: easy to build, nearly impossible to solve backwards.
+Today's secure sites lock your data with math puzzles, like splitting a giant number into its prime factors.
+A normal computer would need longer than the age of the universe.
+A big enough quantum computer could solve them far faster.
+None that big exists yet.
+But spies can copy scrambled data now and wait.
+It's called harvest now, decrypt later.
+The fix is new math, built on lattice puzzles that quantum machines don't seem to crack, and browsers are already rolling it out.
+The catch: upgrading takes years, and the new locks are still being tested.
+Next up: how Face ID works.
+Follow PlainBytes for more tech, explained simply.

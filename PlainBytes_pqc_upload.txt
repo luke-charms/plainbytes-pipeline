@@ -1,0 +1,20 @@
+===== TITLE (pick one) =====
+1. Is Internet Encryption About to Break? (RECOMMENDED)
+2. Why Everyone Is Switching to Post-Quantum Encryption
+3. Harvest Now, Decrypt Later, Explained
+
+===== DESCRIPTION =====
+Internet encryption isn't broken, but it is getting an upgrade. Here's why.
+Today's secure sites lock data with math puzzles that quantum computers could one day solve, so spies can copy scrambled data now and try to unlock it later. The fix is new math (lattice puzzles), and browsers and apps are already rolling it out.
+Subscribe to PlainBytes for tech, explained simply.
+Visuals and narration in this video are AI-generated.
+#PostQuantum #Encryption #TechExplained
+
+===== TAGS =====
+post-quantum encryption, quantum computers, encryption explained, harvest now decrypt later, lattice cryptography, cybersecurity, how encryption works, tech explained, plainbytes, shorts
+
+===== PINNED COMMENT =====
+Which tech should I explain next? Drop your topic requests below, and follow PlainBytes for more tech, explained simply.
+
+===== SETTINGS =====
+Not made for kids; altered/synthetic content disclosure ON; category Science & Technology; Shorts; visibility Public after a quick watch-through.
