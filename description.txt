@@ -1,5 +1,9 @@
-Internet encryption isn't broken, but it is getting an upgrade. Here's why.
-Today's secure sites lock data with math puzzles that quantum computers could one day solve, so spies can copy scrambled data now and try to unlock it later. The fix is new math (lattice puzzles), and browsers and apps are already rolling it out.
+Wireless charging isn't magic. Here's what's actually happening.
+
+Two coils, one in the pad and one in your phone, pass energy through a wobbling magnetic field. Some of it leaks away as heat, which is why wireless is slower than a cable.
+
 Subscribe to PlainBytes for tech, explained simply.
+
 Visuals and narration in this video are AI-generated.
-#PostQuantum #Encryption #TechExplained
+
+#wirelesscharging #tech #shorts
