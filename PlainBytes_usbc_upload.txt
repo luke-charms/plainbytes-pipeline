@@ -1,0 +1,20 @@
+===== TITLE (pick one) =====
+1. USB-C is just a shape, not a speed  <- RECOMMENDED
+2. Why two USB-C cables are not the same
+3. How your phone and charger agree on power
+===== DESCRIPTION =====
+USB-C is just a shape, not a speed. Here's what's actually happening.
+
+Your charger and phone talk first, and agree on how much power to send. Cables can differ a lot in data speed and power, so two identical-looking USB-C cables can behave very differently.
+
+Subscribe to PlainBytes for tech, explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#usbc #tech #shorts
+===== TAGS =====
+usb-c, how usb-c works, usb power delivery, usb-c cable, usb-c charging, fast charging, tech explained, plainbytes, shorts
+===== PINNED COMMENT =====
+Next up: how password managers work. What tech should PlainBytes explain after that? Drop your requests below!
+===== SETTINGS =====
+Not made for kids; altered/synthetic content disclosure ON; category Science & Technology; Shorts; visibility Public after a quick watch-through.

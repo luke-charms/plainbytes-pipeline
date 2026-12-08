@@ -1,0 +1,13 @@
+USB-C is just a shape, not a speed.
+Here's what's actually happening.
+Think of the plug as a door that always fits, but the hallway behind it can be tiny or huge.
+When you plug in, the charger and your phone talk first.
+The charger lists the power it can give, and your phone picks what it wants.
+That handshake is called USB Power Delivery, and it sets the voltage.
+Data works the same way, from slow trickles to tens of gigabits a second.
+Some cables even hide a tiny chip that tells devices what they can handle.
+Without one, a cable tops out at about sixty watts.
+The catch: two cables can look identical, yet one charges a laptop and the other crawls.
+So the shape matches, but the label matters.
+Next up: how password managers work.
+Follow PlainBytes for more tech, explained simply.
