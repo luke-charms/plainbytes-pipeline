@@ -1,9 +1,5 @@
-USB-C is just a shape, not a speed. Here's what's actually happening.
-
-Your charger and phone talk first, and agree on how much power to send. Cables can differ a lot in data speed and power, so two identical-looking USB-C cables can behave very differently.
-
-Subscribe to PlainBytes for tech, explained simply.
-
+AI image generators don't draw. They clean up noise. Here's what's actually happening.
+They learn from billions of captioned images, then start from random static and remove a little noise at a time, guided by your prompt, until a picture appears.
+Subscribe to PlainBytes for tech explained simply.
 Visuals and narration in this video are AI-generated.
-
-#usbc #tech #shorts
+#AI #Shorts #TechExplained

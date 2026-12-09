@@ -1,0 +1,20 @@
+===== TITLE (pick one) =====
+1. AI image generators don't draw. Here's what they do (RECOMMENDED)
+2. How AI turns static into a picture
+3. The weird trick behind every AI image
+
+===== DESCRIPTION =====
+AI image generators don't draw. They clean up noise. Here's what's actually happening.
+They learn from billions of captioned images, then start from random static and remove a little noise at a time, guided by your prompt, until a picture appears.
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#AI #Shorts #TechExplained
+
+===== TAGS =====
+AI image generator, how AI images work, diffusion model, text to image, AI art, generative AI, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+What tech should I explain next? Drop your requests below!
+
+===== SETTINGS =====
+Not made for kids. Altered/synthetic content disclosure: ON. Category: Science & Technology. Format: Short. Visibility: Public after a quick watch-through.
