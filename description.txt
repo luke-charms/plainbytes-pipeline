@@ -1,5 +1,5 @@
-AI image generators don't draw. They clean up noise. Here's what's actually happening.
-They learn from billions of captioned images, then start from random static and remove a little noise at a time, guided by your prompt, until a picture appears.
-Subscribe to PlainBytes for tech explained simply.
+Your phone can run AI with no internet at all. Here's how.
+On-device AI uses a much smaller model, squeezed by rounding its numbers (quantization), and a special chip called an NPU that does the math fast on very little battery. Your data stays on the phone, but small models know less, so the hardest questions still go to the cloud.
+Subscribe to PlainBytes for tech, explained simply.
 Visuals and narration in this video are AI-generated.
-#AI #Shorts #TechExplained
+#AI #Tech #Shorts

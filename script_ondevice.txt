@@ -1,0 +1,10 @@
+Your phone can run AI with no internet at all.
+Here's what's actually happening.
+Cloud AI is like calling a genius across town. On-device AI is a smart friend sitting right next to you.
+The trick is a much smaller model, shrunk by rounding its huge numbers into tiny ones.
+That squeeze is called quantization, and it cuts the memory needed by a lot.
+Then a special chip called an NPU does the math, fast and on very little battery.
+Your messages and photos never leave the phone, and it even works on a plane.
+The catch: small models know less, so the hardest questions still go to the cloud.
+Next up: how five G works.
+Follow PlainBytes for more tech, explained simply.
