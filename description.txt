@@ -1,5 +1,5 @@
-Your phone can run AI with no internet at all. Here's how.
-On-device AI uses a much smaller model, squeezed by rounding its numbers (quantization), and a special chip called an NPU that does the math fast on very little battery. Your data stays on the phone, but small models know less, so the hardest questions still go to the cloud.
+Your chatbot isn't lying on purpose. Here's why AI makes things up.
+AI chatbots work by predicting the most likely next word from patterns in huge amounts of text, not by looking facts up. When they don't know something, the pattern can still sound right, so they can give a smooth, confident answer that is completely wrong, which is why important details are worth double checking.
 Subscribe to PlainBytes for tech, explained simply.
 Visuals and narration in this video are AI-generated.
-#AI #Tech #Shorts
+#AI #ChatGPT #TechExplained

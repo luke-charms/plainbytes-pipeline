@@ -1,0 +1,10 @@
+Your chatbot isn't lying to you on purpose.
+Here's what's actually happening.
+An AI is like a friend who always finishes your sentence, even when it has no idea.
+By itself, it doesn't look facts up. It just predicts the next word, again and again.
+Each word is the most likely one, based on patterns from billions of pages.
+If it never saw the answer, the pattern still sounds right, so it keeps going.
+The result is smooth, confident, and sometimes completely made up.
+The catch: it often can't tell the difference, so double check anything important.
+Next up: how face unlock works.
+Follow PlainBytes for more tech, explained simply.

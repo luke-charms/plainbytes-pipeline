@@ -1,0 +1,29 @@
+TITLE (pick one)
+=====
+1. Why AI Confidently Makes Things Up (RECOMMENDED)
+2. AI Hallucinations Explained in 40 Seconds
+3. Your Chatbot Isn't Lying. This Is What's Happening
+=====
+DESCRIPTION
+=====
+Your chatbot isn't lying on purpose. Here's why AI makes things up.
+
+AI chatbots work by predicting the most likely next word from patterns in huge amounts of text, not by looking facts up. When they don't know something, the pattern can still sound right, so they can give a smooth, confident answer that is completely wrong, which is why important details are worth double checking.
+
+Subscribe to PlainBytes for tech, explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#AI #ChatGPT #TechExplained
+=====
+TAGS
+=====
+AI hallucinations, why AI makes things up, how ChatGPT works, next word prediction, LLM explained, AI explained simply, chatbot mistakes, tech explained, PlainBytes, Shorts
+=====
+PINNED COMMENT
+=====
+Which tech topic should PlainBytes explain next? Drop your requests below!
+=====
+SETTINGS
+=====
+Not made for kids; altered/synthetic content disclosure ON; category Science & Technology; Shorts; visibility Public after a quick watch-through.
