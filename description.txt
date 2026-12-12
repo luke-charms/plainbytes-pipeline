@@ -1,0 +1,9 @@
+A smart ring doesn't read your mind. Here's what's actually happening.
+
+Tiny LEDs inside the ring shine light into your finger, and a sensor measures how much bounces back as blood pulses through, which gives your pulse. Temperature and motion sensors add more clues, and software turns them into sleep and recovery scores. They are estimates and trends, not a medical diagnosis.
+
+Subscribe to PlainBytes for tech, explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#smartring #wearables #shorts
