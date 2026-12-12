@@ -1,5 +1,9 @@
-Your chatbot isn't lying on purpose. Here's why AI makes things up.
-AI chatbots work by predicting the most likely next word from patterns in huge amounts of text, not by looking facts up. When they don't know something, the pattern can still sound right, so they can give a smooth, confident answer that is completely wrong, which is why important details are worth double checking.
+A smart ring doesn't read your mind. Here's what's actually happening.
+
+Tiny LEDs inside the ring shine light into your finger, and a sensor measures how much bounces back as blood pulses through, which gives your pulse. Temperature and motion sensors add more clues, and software turns them into sleep and recovery scores. They are estimates and trends, not a medical diagnosis.
+
 Subscribe to PlainBytes for tech, explained simply.
+
 Visuals and narration in this video are AI-generated.
-#AI #ChatGPT #TechExplained
+
+#smartring #wearables #shorts

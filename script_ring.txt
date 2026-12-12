@@ -1,0 +1,13 @@
+A smart ring doesn't read your mind.
+Here's what's actually happening.
+Think of it as a tiny flashlight pointed at your finger.
+Inside the band, little lights shine into your skin.
+Each heartbeat pushes blood through, and blood soaks up that light.
+A sensor measures how much bounces back, and that wobble is your pulse.
+A temperature sensor and a motion sensor join in.
+Together they tell the app when you move, and when you finally sleep.
+Then software turns those numbers into scores for sleep and recovery.
+The catch: it estimates, it doesn't diagnose.
+A ring is a good guide to your trends, not a doctor.
+Next up: how Wi-Fi seven works.
+Follow PlainBytes for more tech, explained simply.
