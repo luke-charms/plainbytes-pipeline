@@ -1,0 +1,20 @@
+===== TITLE (pick one) =====
+1. How AI computers work in space  <- RECOMMENDED
+2. Why AI data centers in orbit have a heat problem
+3. AI in space doesn't mean robots
+===== DESCRIPTION =====
+AI in space doesn't mean robots floating around. Here's what's actually happening.
+
+Nvidia and SpaceX plan to launch an AI computer into orbit, with a first launch planned for 2027. Up there it could use steadier sunlight for power and process satellite data onboard, but space has no air, so heat has to leave as infrared light through big radiators, and radiation can flip bits in the chips.
+
+Subscribe to PlainBytes for tech, explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#ai #space #shorts
+===== TAGS =====
+AI in space, orbital data center, Nvidia SpaceX, space computing, how satellites process data, space radiation, tech explained, plainbytes, shorts
+===== PINNED COMMENT =====
+Next up: how airplane Wi-Fi works. What tech should PlainBytes explain after that? Drop your requests below!
+===== SETTINGS =====
+Not made for kids; altered/synthetic content disclosure ON; category Science & Technology; Shorts; visibility Public after a quick watch-through.

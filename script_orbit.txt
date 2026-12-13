@@ -1,0 +1,11 @@
+AI in space doesn't mean robots floating around.
+Here's what's actually happening.
+Think of a data center that moved up into the sky.
+Nvidia and SpaceX plan to launch an AI computer into orbit, starting in twenty twenty-seven.
+Up there, solar panels can catch steadier sunlight for power.
+And satellites could process their own data onboard, instead of sending everything down to Earth.
+The catch: space has no air, so heat can't blow away.
+The computer has to shed heat as invisible infrared light, through big radiators.
+Radiation can also flip bits inside chips, so the hardware has to be built tougher.
+Next up: how airplane Wi-Fi works.
+Follow PlainBytes for more tech, explained simply.

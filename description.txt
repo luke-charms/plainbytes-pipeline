@@ -1,9 +1,9 @@
-A smart ring doesn't read your mind. Here's what's actually happening.
+AI in space doesn't mean robots floating around. Here's what's actually happening.
 
-Tiny LEDs inside the ring shine light into your finger, and a sensor measures how much bounces back as blood pulses through, which gives your pulse. Temperature and motion sensors add more clues, and software turns them into sleep and recovery scores. They are estimates and trends, not a medical diagnosis.
+Nvidia and SpaceX plan to launch an AI computer into orbit, with a first launch planned for 2027. Up there it could use steadier sunlight for power and process satellite data onboard, but space has no air, so heat has to leave as infrared light through big radiators, and radiation can flip bits in the chips.
 
 Subscribe to PlainBytes for tech, explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-#smartring #wearables #shorts
+#ai #space #shorts
