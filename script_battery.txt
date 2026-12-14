@@ -1,0 +1,13 @@
+A battery doesn't store electricity.
+Here's what's actually happening.
+Think of a crowd moving between two rooms.
+Inside your phone, tiny lithium ions wait in one layer, packed like guests in a room.
+When you use your phone, they drift across to the other side.
+Their electrons can't follow, so they take the outside route, through your phone.
+That flow of electrons is the power.
+Charging pushes the ions back, ready for another trip.
+The catch: every trip wears the layers down a little.
+Heat and full charges make it wear faster.
+That's why old batteries fade.
+Next up: how fast charging works.
+Follow PlainBytes for more tech, explained simply.

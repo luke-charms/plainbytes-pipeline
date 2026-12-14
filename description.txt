@@ -1,9 +1,5 @@
-AI in space doesn't mean robots floating around. Here's what's actually happening.
-
-Nvidia and SpaceX plan to launch an AI computer into orbit, with a first launch planned for 2027. Up there it could use steadier sunlight for power and process satellite data onboard, but space has no air, so heat has to leave as infrared light through big radiators, and radiation can flip bits in the chips.
-
+Your battery doesn't store electricity. Here's what's actually happening.
+Tiny lithium ions shuttle between two layers while electrons take the long way around through your phone, and that flow is your power. Every trip wears the layers down a little, which is why old batteries fade.
 Subscribe to PlainBytes for tech, explained simply.
-
 Visuals and narration in this video are AI-generated.
-
-#ai #space #shorts
+#lithiumion #howitworks #techexplained
