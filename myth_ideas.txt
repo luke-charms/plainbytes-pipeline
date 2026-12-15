@@ -1,0 +1,26 @@
+# PlainBytes myth backlog (RETUNE, 15 Dec 2026). Format: hook claim | the true fact to verify with a source.
+# Use one when nothing trending fits. Move used lines to the bottom with "USED <date>". Verify every fact before scripting.
+Closing your apps doesn't save battery | iOS/Android freeze background apps; relaunching from cold costs more energy
+Airplane mode doesn't have to kill your Wi-Fi | modern phones let you turn Wi-Fi/Bluetooth back on in airplane mode; it only blocks the cellular radio
+Incognito mode doesn't hide you | private browsing only skips local history; sites, ISP and employer still see traffic
+More megapixels don't mean better photos | sensor size, pixel size and processing matter more
+Dark mode doesn't save battery on every phone | only OLED screens save power; LCD backlight stays on
+Your phone isn't listening for ads | wake-word detection runs locally on a tiny chip; ad targeting comes from tracking data
+Charging overnight won't wreck your phone | optimized charging holds at ~80% and tops up before you wake
+Five bars don't mean fast internet | bars show signal strength, not how crowded the cell is
+ChatGPT doesn't remember you | each chat is stateless unless a memory feature saves notes
+AI chatbots don't look things up (unless they search) | answers come from training patterns; search is a separate tool
+Deleting a file doesn't erase it | the OS marks the space free; data stays until overwritten (SSD TRIM differs)
+Face ID doesn't use a photo of you | it projects 30,000 infrared dots and builds a depth map
+Magnets won't wipe your phone | flash storage isn't magnetic; only compass/OIS can be disturbed
+Your microwave doesn't heat from the inside out | microwaves penetrate a few cm; the rest heats by conduction
+Fast charging doesn't fry your battery | the phone only fast-charges at low %, then slows down
+More RAM won't make your phone faster | beyond what apps need, unused RAM does nothing
+Your Wi-Fi isn't slow, your router spot is | walls, distance and 2.4 vs 5 GHz matter more than plan speed
+Smart speakers don't record everything | they buffer a few seconds locally until the wake word
+Turning it off and on really does fix it | a restart clears memory leaks and stuck processes
+Your phone's zoom isn't really zoom | digital zoom just crops; only telephoto lenses add detail
+Screen protectors don't stop your screen cracking from drops | they protect against scratches; impacts crack the glass beneath
+Night mode photos aren't one photo | the phone stacks many short exposures and merges them
+"Unlimited" data isn't unlimited | carriers deprioritize you after a usage threshold
+Bluetooth doesn't drain your battery | Bluetooth Low Energy uses tiny amounts of power
