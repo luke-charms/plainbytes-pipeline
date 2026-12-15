@@ -1,0 +1,11 @@
+A space telescope doesn't take photos the way your phone does.
+Here's what's actually happening.
+Think of a giant bucket left out in the rain.
+The mirror is the bucket, and starlight is the rain.
+Roman's mirror is two point four meters wide, as big as Hubble's, and it gathers light that left its stars long ago.
+That light lands on a three hundred megapixel infrared camera.
+Infrared is heat light, so it can slip through dust that blocks normal sight.
+The catch: infrared is invisible, so scientists assign it colors we can see.
+And it floats about one point five million kilometers away, so every picture travels home as data.
+Next up: how a smartwatch measures your heartbeat.
+Follow PlainBytes for more tech, explained simply.
