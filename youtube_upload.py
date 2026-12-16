@@ -1,0 +1,158 @@
+#!/usr/bin/env python3
+"""Upload a finished PlainBytes Short straight to YouTube with the YouTube Data API (replaces the Zapier hand-off).
+
+Uses Lukas's own Google Cloud project. Credentials come from environment variables on the cloud environment
+(never from the repo, which is public):
+    YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+Optional: YT_EXPECTED_CHANNEL (default "PlainBytes"): the upload is refused if the token belongs to another channel.
+
+Default privacy is public (YouTube's docs, Dec 2026, say unverified projects are no longer locked to private).
+If YouTube still returns a different privacy than asked, the script prints a WARNING: then Lukas publishes in Studio.
+
+Usage:
+    python3 youtube_upload.py final.mp4 PlainBytes_<slug>_upload.txt [--privacy public|unlisted|private] [--dry-run]
+    python3 youtube_upload.py --check          # verify credentials + channel, no upload
+Title = the line marked RECOMMENDED in the TITLE block (else option 1); description = DESCRIPTION block,
+plus a Sources list from the SOURCES block; tags = TAGS block. Prints VIDEO_ID=<id> on success.
+Only depends on `requests`.
+"""
+import argparse, json, os, re, sys, time
+import requests
+
+TOKEN_URL = "https://oauth2.googleapis.com/token"
+API = "https://www.googleapis.com/youtube/v3"
+UPLOAD = "https://www.googleapis.com/upload/youtube/v3/videos"
+CATEGORY_SCI_TECH = "28"
+
+
+def die(msg, code=1):
+    print(f"ERROR: {msg}", file=sys.stderr)
+    sys.exit(code)
+
+
+def access_token():
+    need = ["YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"]
+    missing = [k for k in need if not os.environ.get(k)]
+    if missing:
+        die(f"missing environment variables: {', '.join(missing)} (see YOUTUBE_SETUP.md)", 2)
+    r = requests.post(TOKEN_URL, data={
+        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=30)
+    if r.status_code != 200:
+        hint = ""
+        if "invalid_grant" in r.text:
+            hint = (" The refresh token was revoked or expired. If the OAuth consent screen is still in"
+                    " 'Testing', tokens die after 7 days: publish the app (YOUTUBE_SETUP.md step 3) and make a new token.")
+        die(f"token refresh failed ({r.status_code}): {r.text[:300]}.{hint}", 3)
+    return r.json()["access_token"]
+
+
+def check_channel(tok):
+    r = requests.get(f"{API}/channels", params={"part": "snippet", "mine": "true"},
+                     headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+    if r.status_code != 200:
+        die(f"channel lookup failed ({r.status_code}): {r.text[:300]}", 4)
+    items = r.json().get("items", [])
+    if not items:
+        die("this Google account has no YouTube channel", 4)
+    title, cid = items[0]["snippet"]["title"], items[0]["id"]
+    want = os.environ.get("YT_EXPECTED_CHANNEL", "PlainBytes")
+    if want.lower() not in title.lower():
+        die(f"token belongs to channel '{title}' ({cid}), expected '{want}'. Refusing to upload.", 5)
+    return title, cid
+
+
+def parse_upload_file(path):
+    text = open(path, encoding="utf-8").read()
+    blocks, cur = {}, None
+    for line in text.splitlines():
+        m = re.match(r"^=+\s*(.+?)\s*=+\s*$", line)
+        if m:
+            cur = m.group(1).upper(); blocks[cur] = []
+        elif cur:
+            blocks[cur].append(line)
+    get = lambda key: next(("\n".join(v).strip() for k, v in blocks.items() if k.startswith(key)), "")
+    titles = [l for l in get("TITLE").splitlines() if l.strip()]
+    if not titles:
+        die(f"no TITLE block in {path}")
+    pick = next((l for l in titles if "RECOMMENDED" in l.upper()), titles[0])
+    title = re.sub(r"\s*<-.*$", "", re.sub(r"^\s*\d+[.)]\s*", "", pick)).strip()
+    desc = get("DESCRIPTION")
+    sources = [l.strip() for l in get("SOURCES").splitlines() if l.strip().startswith("http")]
+    if sources:
+        desc += "\n\nSources:\n" + "\n".join(sources)
+    tags = [t.strip() for t in get("TAGS").replace("\n", ",").split(",") if t.strip()]
+    # YouTube limits: title 100 chars, description 5000 bytes, tags 500 chars total
+    out, total = [], 0
+    for t in tags:
+        cost = len(t) + (2 if " " in t else 0) + (1 if out else 0)
+        if total + cost > 480: break
+        out.append(t); total += cost
+    if not desc:
+        die(f"no DESCRIPTION block in {path}")
+    return title[:100], desc.encode("utf-8")[:4900].decode("utf-8", "ignore"), out
+
+
+def upload(tok, mp4, title, desc, tags, privacy):
+    body = {
+        "snippet": {"title": title, "description": desc, "tags": tags,
+                    "categoryId": CATEGORY_SCI_TECH, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
+                   "containsSyntheticMedia": True, "embeddable": True},
+    }
+    size = os.path.getsize(mp4)
+    h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
+         "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)}
+    r = requests.post(UPLOAD, params={"uploadType": "resumable", "part": "snippet,status"},
+                      headers=h, data=json.dumps(body), timeout=60)
+    if r.status_code != 200 or "Location" not in r.headers:
+        die(f"could not start upload ({r.status_code}): {r.text[:500]}", 6)
+    url = r.headers["Location"]
+    with open(mp4, "rb") as f:
+        data = f.read()
+    for attempt in range(4):
+        try:
+            r = requests.put(url, data=data, headers={"Authorization": f"Bearer {tok}",
+                                                      "Content-Type": "video/mp4"}, timeout=600)
+        except requests.RequestException as e:
+            r = None; err = str(e)
+        if r is not None and r.status_code in (200, 201):
+            return r.json()
+        if r is not None and r.status_code not in (500, 502, 503, 504):
+            die(f"upload failed ({r.status_code}): {r.text[:500]}", 7)
+        time.sleep(5 * (attempt + 1))
+    die(f"upload failed after retries: {r.text[:300] if r is not None else err}", 7)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("video", nargs="?")
+    ap.add_argument("upload_txt", nargs="?")
+    ap.add_argument("--privacy", default="public", choices=["private", "unlisted", "public"])
+    ap.add_argument("--dry-run", action="store_true", help="parse metadata only; no network")
+    ap.add_argument("--check", action="store_true", help="verify credentials and channel only")
+    a = ap.parse_args()
+    if a.check:
+        title, cid = check_channel(access_token())
+        print(f"OK: credentials work, channel '{title}' ({cid})"); return
+    if not (a.video and a.upload_txt):
+        ap.error("give VIDEO and UPLOAD_TXT")
+    if not os.path.isfile(a.video):
+        die(f"no such video: {a.video}")
+    title, desc, tags = parse_upload_file(a.upload_txt)
+    if a.dry_run:
+        print(json.dumps({"title": title, "description": desc, "tags": tags}, indent=2, ensure_ascii=False)); return
+    tok = access_token()
+    ch, _ = check_channel(tok)
+    res = upload(tok, a.video, title, desc, tags, a.privacy)
+    vid = res["id"]; status = res.get("status", {}).get("privacyStatus")
+    print(f"uploaded to {ch}: https://youtube.com/shorts/{vid} (privacy: {status})")
+    if status and status != a.privacy:
+        print(f"WARNING: asked for {a.privacy} but YouTube set {status} (project may be locked to private"
+              " until the API compliance audit; publish it in Studio)")
+    print(f"Studio: https://studio.youtube.com/video/{vid}/edit")
+    print(f"VIDEO_ID={vid}")
+
+
+if __name__ == "__main__":
+    main()
