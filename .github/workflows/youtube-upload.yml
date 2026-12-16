@@ -1,0 +1,29 @@
+# Uploads the daily Short to YouTube when publish_outbox.sh pushes the `outbox` branch.
+# publish_outbox.sh copies this file and youtube_upload.py into each outbox commit, so the run uses them.
+# Needs repository secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (Settings > Secrets and variables > Actions).
+name: YouTube upload
+on:
+  push:
+    branches: [outbox]
+concurrency:
+  group: youtube-upload
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Upload to YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -f check_only.txt ]; then python3 youtube_upload.py --check; exit $?; fi
+          python3 youtube_upload.py latest.mp4 upload.txt | tee result.txt
+          echo "### $(grep -m1 '^uploaded' result.txt)" >> "$GITHUB_STEP_SUMMARY"
