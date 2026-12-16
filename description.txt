@@ -1,4 +1,9 @@
-A space telescope doesn't take photos like your phone does. Here's how it really sees.
-A giant mirror collects ancient starlight like a bucket catches rain, and an infrared camera records it as data that scientists turn into colors we can see. Follow PlainBytes for more tech, explained simply.
+Closing your apps doesn't save battery. Here's why.
+
+Phones freeze apps you've left in memory, where they use almost no power, so swiping them away just forces a slower, more energy-hungry cold restart next time. The real battery drains are a bright screen and background refresh.
+
+Subscribe to PlainBytes for tech explained simply.
+
 Visuals and narration in this video are AI-generated.
-#Shorts #SpaceTelescope #PlainBytes
+
+#shorts #smartphone #battery

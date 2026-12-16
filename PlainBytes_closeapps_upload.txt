@@ -1,0 +1,32 @@
+===== TITLE (pick one) =====
+1. Closing your apps doesn't save battery   <- RECOMMENDED (on-screen hook)
+2. Swiping apps away can cost you battery
+3. Your phone already freezes your apps
+
+===== DESCRIPTION =====
+Closing your apps doesn't save battery. Here's why.
+
+Phones freeze apps you've left in memory, where they use almost no power, so swiping them away just forces a slower, more energy-hungry cold restart next time. The real battery drains are a bright screen and background refresh.
+
+Subscribe to PlainBytes for tech explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#shorts #smartphone #battery
+
+===== TAGS =====
+battery life, close apps, force quit apps, iPhone battery, Android battery, phone myths, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Which phone habit do you want me to fact-check next? Drop it below!
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Visibility: Public after a quick watch-through
+
+===== SOURCES =====
+https://www.macrumors.com/2016/03/10/force-quitting-apps-doesnt-help-battery/
+https://source.android.com/docs/core/perf/cached-apps-freezer

@@ -1,0 +1,9 @@
+Closing your apps doesn't save battery.
+Your phone freezes them in memory, where they use almost no power.
+Swiping them away can make it worse.
+It's like pausing a game, versus restarting the whole level.
+Reopening an app from scratch makes your processor work hard again.
+Android even has a freezer that parks idle apps off the processor.
+The real drains are a bright screen, and apps refreshing in the background.
+So next time you swipe your apps away, just don't.
+Follow PlainBytes.
