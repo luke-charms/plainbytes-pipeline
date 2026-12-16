@@ -1,20 +1,29 @@
 #!/usr/bin/env bash
-# Hand the finished video to Zapier: force-push a single-commit orphan branch "outbox" containing latest.mp4
-# of THIS repo (luke-charms/plainbytes-pipeline, which must be public: Zapier fetches
-# https://raw.githubusercontent.com/luke-charms/plainbytes-pipeline/<commit-sha>/latest.mp4).
-# The Zap triggers on a new commit on branch "outbox"; the commit message is the video title.
-# Also includes description.txt (the YouTube description, plain text) for the Zap to read.
-# Usage: bash publish_outbox.sh final.mp4 "Video title (<60 chars)" description.txt
+# Hand the finished video to YouTube: force-push a single-commit orphan branch "outbox" of THIS repo.
+# The push starts the GitHub Actions workflow .github/workflows/youtube-upload.yml, which uploads latest.mp4 with
+# youtube_upload.py using the title/description/tags in upload.txt (repo secrets hold the YouTube login).
+# Usage:  bash publish_outbox.sh final.mp4 "Video title" description.txt PlainBytes_<slug>_upload.txt
+#         bash publish_outbox.sh --check        # only test the YouTube login (no video)
 set -euo pipefail
-MP4="$(readlink -f "$1")"; TITLE="$2"; DESC="$(readlink -f "$3")"
-REMOTE="$(git -C "$(dirname "$0")" remote get-url origin)"
-W="$(mktemp -d)"; cd "$W"
+HERE="$(cd "$(dirname "$0")" && pwd)"
+REMOTE="$(git -C "$HERE" remote get-url origin)"
+W="$(mktemp -d)"
+mkdir -p "$W/.github/workflows"
+cp "$HERE/.github/workflows/youtube-upload.yml" "$W/.github/workflows/"
+cp "$HERE/youtube_upload.py" "$W/"
+if [ "${1:-}" = "--check" ]; then
+  TITLE="login check $(date -u +%FT%TZ)"
+  echo "check" > "$W/check_only.txt"
+else
+  MP4="$(readlink -f "$1")"; TITLE="$2"; DESC="$(readlink -f "$3")"; UPL="$(readlink -f "${4:?give the PlainBytes_<slug>_upload.txt file as 4th argument}")"
+  cp "$MP4" "$W/latest.mp4"; cp "$DESC" "$W/description.txt"; cp "$UPL" "$W/upload.txt"
+fi
+printf 'Daily video hand-off. Contents are replaced on every run.\n' > "$W/README.txt"
+cd "$W"
 git init -q -b outbox
-cp "$MP4" latest.mp4
-cp "$DESC" description.txt
-printf 'Daily video hand-off for Zapier. Contents are replaced on every run.\n' > README.txt
 git add -A
 git -c user.name="luke-charms" -c user.email="luke-charms@users.noreply.github.com" commit -q -m "$TITLE"
 git remote add origin "$REMOTE"
 git push -q --force origin outbox
-echo "pushed outbox: $TITLE ($(du -h latest.mp4 | cut -f1))"
+echo "pushed outbox: $TITLE ($(git rev-parse HEAD))"
+echo "GitHub Actions now uploads it: https://github.com/luke-charms/plainbytes-pipeline/actions/workflows/youtube-upload.yml"
