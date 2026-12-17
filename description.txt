@@ -1,9 +1,9 @@
-Closing your apps doesn't save battery. Here's why.
+Incognito mode doesn't hide you. Here's what it really does.
 
-Phones freeze apps you've left in memory, where they use almost no power, so swiping them away just forces a slower, more energy-hungry cold restart next time. The real battery drains are a bright screen and background refresh.
+Incognito only stops your own device from saving your history, cookies and form data once you close the window. Websites, your employer or school, and your internet provider can still see your activity, and Chrome's own Incognito warning says it won't change how websites collect data.
 
 Subscribe to PlainBytes for tech explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-#shorts #smartphone #battery
+#shorts #privacy #incognito

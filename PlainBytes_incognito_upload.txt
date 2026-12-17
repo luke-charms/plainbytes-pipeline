@@ -1,0 +1,32 @@
+===== TITLE (pick one) =====
+1. Incognito mode doesn't hide you   <- RECOMMENDED (on-screen hook)
+2. Incognito only hides it from your own device
+3. What Incognito mode really does
+
+===== DESCRIPTION =====
+Incognito mode doesn't hide you. Here's what it really does.
+
+Incognito only stops your own device from saving your history, cookies and form data once you close the window. Websites, your employer or school, and your internet provider can still see your activity, and Chrome's own Incognito warning says it won't change how websites collect data.
+
+Subscribe to PlainBytes for tech explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#shorts #privacy #incognito
+
+===== TAGS =====
+incognito mode, private browsing, Chrome incognito, browser privacy, internet privacy, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Which tech belief do you want me to fact-check next? Drop it below!
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Visibility: Public after a quick watch-through
+
+===== SOURCES =====
+https://www.theregister.com/2024/01/17/google_updates_chrome_incognito_disclaimer/
+https://support.google.com/chrome/answer/95464
