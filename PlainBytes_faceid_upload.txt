@@ -1,0 +1,32 @@
+===== TITLE (pick one) =====
+1. Face ID isn't a photo of your face   <- RECOMMENDED (on-screen hook)
+2. How Face ID really sees you
+3. Face ID builds a 3D map, not a selfie
+
+===== DESCRIPTION =====
+Face ID isn't a photo of your face. Here's what your phone really does.
+
+Face ID projects thousands of invisible dots onto your face and builds a depth map, plus an infrared image, so it even works in total darkness. A chip called the Secure Enclave turns that into a mathematical representation that stays encrypted on your device and is never backed up to iCloud.
+
+Subscribe to PlainBytes for tech explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#shorts #faceid #iphone
+
+===== TAGS =====
+Face ID, how Face ID works, iPhone Face ID, TrueDepth camera, facial recognition, Secure Enclave, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Which tech belief do you want me to fact-check next? Drop it below!
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Visibility: Public after a quick watch-through
+
+===== SOURCES =====
+https://support.apple.com/102381
+https://support.apple.com/guide/security/sec067eb0c9e

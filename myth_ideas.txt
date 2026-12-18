@@ -9,7 +9,6 @@ Five bars don't mean fast internet | bars show signal strength, not how crowded 
 ChatGPT doesn't remember you | each chat is stateless unless a memory feature saves notes
 AI chatbots don't look things up (unless they search) | answers come from training patterns; search is a separate tool
 Deleting a file doesn't erase it | the OS marks the space free; data stays until overwritten (SSD TRIM differs)
-Face ID doesn't use a photo of you | it projects 30,000 infrared dots and builds a depth map
 Magnets won't wipe your phone | flash storage isn't magnetic; only compass/OIS can be disturbed
 Your microwave doesn't heat from the inside out | microwaves penetrate a few cm; the rest heats by conduction
 Fast charging doesn't fry your battery | the phone only fast-charges at low %, then slows down
@@ -24,3 +23,4 @@ Night mode photos aren't one photo | the phone stacks many short exposures and m
 Bluetooth doesn't drain your battery | Bluetooth Low Energy uses tiny amounts of power
 USED 2026-12-16: Closing your apps doesn't save battery | iOS/Android freeze background apps; relaunching from cold costs more energy
 USED 2026-12-17: Incognito mode doesn't hide you | private browsing only skips local history; sites, ISP and employer still see traffic
+USED 2026-12-18: Face ID doesn't use a photo of you | it projects 30,000 infrared dots and builds a depth map

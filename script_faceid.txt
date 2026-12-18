@@ -1,0 +1,9 @@
+Face ID isn't a photo of your face.
+Your phone shoots thousands of invisible dots at you, and measures where each one lands.
+That builds a depth map, like a tiny sculpture of your face.
+An infrared camera adds one more view, so it even works in total darkness.
+Then a chip called the Secure Enclave turns it all into math.
+That math stays encrypted on your phone. It never leaves the device, and it's never backed up.
+It's like a key mold, not a key photo.
+So no, Face ID isn't a photo of your face. It's a shape.
+Follow PlainBytes.

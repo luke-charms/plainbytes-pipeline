@@ -1,9 +1,9 @@
-Incognito mode doesn't hide you. Here's what it really does.
+Face ID isn't a photo of your face. Here's what your phone really does.
 
-Incognito only stops your own device from saving your history, cookies and form data once you close the window. Websites, your employer or school, and your internet provider can still see your activity, and Chrome's own Incognito warning says it won't change how websites collect data.
+Face ID projects thousands of invisible dots onto your face and builds a depth map, plus an infrared image, so it even works in total darkness. A chip called the Secure Enclave turns that into a mathematical representation that stays encrypted on your device and is never backed up to iCloud.
 
 Subscribe to PlainBytes for tech explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-#shorts #privacy #incognito
+#shorts #faceid #iphone
