@@ -1,0 +1,9 @@
+Dark mode barely saves any battery. Here's what the research found.
+
+Only OLED screens save power in dark mode, because black pixels switch off. LCD screens use one backlight, so black stays lit. Even on OLED, Purdue researchers measured only about 3-9% savings at normal brightness; the big savings (about 40%) only appear at full brightness.
+
+Subscribe to PlainBytes for tech explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#shorts #darkmode #battery
