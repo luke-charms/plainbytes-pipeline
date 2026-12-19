@@ -1,9 +1,9 @@
-Face ID isn't a photo of your face. Here's what your phone really does.
+Dark mode barely saves any battery. Here's what the research found.
 
-Face ID projects thousands of invisible dots onto your face and builds a depth map, plus an infrared image, so it even works in total darkness. A chip called the Secure Enclave turns that into a mathematical representation that stays encrypted on your device and is never backed up to iCloud.
+Only OLED screens save power in dark mode, because black pixels switch off. LCD screens use one backlight, so black stays lit. Even on OLED, Purdue researchers measured only about 3-9% savings at normal brightness; the big savings (about 40%) only appear at full brightness.
 
 Subscribe to PlainBytes for tech explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-#shorts #faceid #iphone
+#shorts #darkmode #battery

@@ -2,7 +2,6 @@
 # Use one when nothing trending fits. Move used lines to the bottom with "USED <date>". Verify every fact before scripting.
 Airplane mode doesn't have to kill your Wi-Fi | modern phones let you turn Wi-Fi/Bluetooth back on in airplane mode; it only blocks the cellular radio
 More megapixels don't mean better photos | sensor size, pixel size and processing matter more
-Dark mode doesn't save battery on every phone | only OLED screens save power; LCD backlight stays on
 Your phone isn't listening for ads | wake-word detection runs locally on a tiny chip; ad targeting comes from tracking data
 Charging overnight won't wreck your phone | optimized charging holds at ~80% and tops up before you wake
 Five bars don't mean fast internet | bars show signal strength, not how crowded the cell is
@@ -24,3 +23,4 @@ Bluetooth doesn't drain your battery | Bluetooth Low Energy uses tiny amounts of
 USED 2026-12-16: Closing your apps doesn't save battery | iOS/Android freeze background apps; relaunching from cold costs more energy
 USED 2026-12-17: Incognito mode doesn't hide you | private browsing only skips local history; sites, ISP and employer still see traffic
 USED 2026-12-18: Face ID doesn't use a photo of you | it projects 30,000 infrared dots and builds a depth map
+USED 2026-12-19: Dark mode barely saves any battery | only OLED saves power; Purdue (MobiSys 2021): ~3-9% at normal brightness, ~40% at 100%

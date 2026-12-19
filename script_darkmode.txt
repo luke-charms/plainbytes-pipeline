@@ -1,0 +1,9 @@
+Dark mode barely saves any battery.
+Only OLED screens save power, because black pixels simply switch off.
+LCD screens use one big backlight, so black is still fully lit.
+Even on OLED, Purdue researchers measured just three to nine percent at normal brightness.
+Only at full brightness did it reach about forty percent.
+Think of OLED as a million tiny lamps, and LCD as one ceiling light.
+Turning your brightness down usually helps more than any theme.
+So dark mode barely saves battery. Use it because you like it.
+Follow PlainBytes.

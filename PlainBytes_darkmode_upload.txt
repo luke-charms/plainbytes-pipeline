@@ -1,0 +1,32 @@
+===== TITLE (pick one) =====
+1. Dark mode barely saves any battery   <- RECOMMENDED (on-screen hook)
+2. Does dark mode really save battery?
+3. Dark mode: OLED vs LCD battery truth
+
+===== DESCRIPTION =====
+Dark mode barely saves any battery. Here's what the research found.
+
+Only OLED screens save power in dark mode, because black pixels switch off. LCD screens use one backlight, so black stays lit. Even on OLED, Purdue researchers measured only about 3-9% savings at normal brightness; the big savings (about 40%) only appear at full brightness.
+
+Subscribe to PlainBytes for tech explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+#shorts #darkmode #battery
+
+===== TAGS =====
+dark mode, does dark mode save battery, OLED vs LCD, phone battery tips, battery life, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Which tech belief do you want me to fact-check next? Drop it below!
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Visibility: Public after a quick watch-through
+
+===== SOURCES =====
+https://www.purdue.edu/research/features/stories/dark-mode-may-not-save-your-phones-battery-life-as-much-as-you-think-but-there-are-a-few-silver-linings
+https://engineering.purdue.edu/ECE/News/2022/shedding-light-on-dark-mode-to-save-energy
