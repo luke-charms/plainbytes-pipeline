@@ -1,6 +1,5 @@
 # PlainBytes myth backlog (RETUNE, 15 Dec 2026). Format: hook claim | the true fact to verify with a source.
 # Use one when nothing trending fits. Move used lines to the bottom with "USED <date>". Verify every fact before scripting.
-Airplane mode doesn't have to kill your Wi-Fi | modern phones let you turn Wi-Fi/Bluetooth back on in airplane mode; it only blocks the cellular radio
 More megapixels don't mean better photos | sensor size, pixel size and processing matter more
 Your phone isn't listening for ads | wake-word detection runs locally on a tiny chip; ad targeting comes from tracking data
 Charging overnight won't wreck your phone | optimized charging holds at ~80% and tops up before you wake
@@ -24,3 +23,4 @@ USED 2026-12-16: Closing your apps doesn't save battery | iOS/Android freeze bac
 USED 2026-12-17: Incognito mode doesn't hide you | private browsing only skips local history; sites, ISP and employer still see traffic
 USED 2026-12-18: Face ID doesn't use a photo of you | it projects 30,000 infrared dots and builds a depth map
 USED 2026-12-19: Dark mode barely saves any battery | only OLED saves power; Purdue (MobiSys 2021): ~3-9% at normal brightness, ~40% at 100%
+USED 2026-12-20: Airplane mode doesn't have to kill your Wi-Fi | modern phones let you turn Wi-Fi/Bluetooth back on in airplane mode; Apple: https://support.apple.com/108785
