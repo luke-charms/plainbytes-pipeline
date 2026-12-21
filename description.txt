@@ -1,11 +1,11 @@
-Airplane mode doesn't have to kill your Wi-Fi. Here's what Apple says.
+Your phone can't overcharge overnight. Here's what's actually worth worrying about.
 
-Airplane mode switches your radios off, but you can turn Wi-Fi and Bluetooth back on while it stays on, if the airline allows it. Think of three doors (cellular, Wi-Fi, Bluetooth): airplane mode locks them all, but you hold the keys.
+Modern phones stop charging at 100%, and iPhones can hold at 80% and finish just before you wake. What really ages a battery is heat and sitting full for hours, so don't bury a charging phone under a pillow.
 
 Subscribe to PlainBytes for tech explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-Source: https://support.apple.com/108785
+Sources: https://support.apple.com/108055 and https://theconversation.com/should-you-charge-your-phone-overnight-will-overcharging-make-it-explode-common-battery-myths-debunked-214956
 
-#shorts #airplanemode #wifi
+#shorts #phonebattery #techmyths

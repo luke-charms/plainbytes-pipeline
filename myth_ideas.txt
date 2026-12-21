@@ -2,7 +2,6 @@
 # Use one when nothing trending fits. Move used lines to the bottom with "USED <date>". Verify every fact before scripting.
 More megapixels don't mean better photos | sensor size, pixel size and processing matter more
 Your phone isn't listening for ads | wake-word detection runs locally on a tiny chip; ad targeting comes from tracking data
-Charging overnight won't wreck your phone | optimized charging holds at ~80% and tops up before you wake
 Five bars don't mean fast internet | bars show signal strength, not how crowded the cell is
 ChatGPT doesn't remember you | each chat is stateless unless a memory feature saves notes
 AI chatbots don't look things up (unless they search) | answers come from training patterns; search is a separate tool
@@ -24,3 +23,4 @@ USED 2026-12-17: Incognito mode doesn't hide you | private browsing only skips l
 USED 2026-12-18: Face ID doesn't use a photo of you | it projects 30,000 infrared dots and builds a depth map
 USED 2026-12-19: Dark mode barely saves any battery | only OLED saves power; Purdue (MobiSys 2021): ~3-9% at normal brightness, ~40% at 100%
 USED 2026-12-20: Airplane mode doesn't have to kill your Wi-Fi | modern phones let you turn Wi-Fi/Bluetooth back on in airplane mode; Apple: https://support.apple.com/108785
+USED 2026-12-21: Your phone can't overcharge overnight | charging stops at 100%; iPhone Optimized Charging holds ~80%; heat + time at full age batteries; https://support.apple.com/108055
