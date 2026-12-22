@@ -6,7 +6,6 @@ Five bars don't mean fast internet | bars show signal strength, not how crowded 
 ChatGPT doesn't remember you | each chat is stateless unless a memory feature saves notes
 AI chatbots don't look things up (unless they search) | answers come from training patterns; search is a separate tool
 Deleting a file doesn't erase it | the OS marks the space free; data stays until overwritten (SSD TRIM differs)
-Magnets won't wipe your phone | flash storage isn't magnetic; only compass/OIS can be disturbed
 Your microwave doesn't heat from the inside out | microwaves penetrate a few cm; the rest heats by conduction
 Fast charging doesn't fry your battery | the phone only fast-charges at low %, then slows down
 More RAM won't make your phone faster | beyond what apps need, unused RAM does nothing
@@ -24,3 +23,4 @@ USED 2026-12-18: Face ID doesn't use a photo of you | it projects 30,000 infrare
 USED 2026-12-19: Dark mode barely saves any battery | only OLED saves power; Purdue (MobiSys 2021): ~3-9% at normal brightness, ~40% at 100%
 USED 2026-12-20: Airplane mode doesn't have to kill your Wi-Fi | modern phones let you turn Wi-Fi/Bluetooth back on in airplane mode; Apple: https://support.apple.com/108785
 USED 2026-12-21: Your phone can't overcharge overnight | charging stops at 100%; iPhone Optimized Charging holds ~80%; heat + time at full age batteries; https://support.apple.com/108055
+USED 2026-12-22: Magnets won't wipe your phone | flash stores charge not magnetism; compass + lens-position sensors can be disturbed; Apple https://support.apple.com/en-us/HT208747

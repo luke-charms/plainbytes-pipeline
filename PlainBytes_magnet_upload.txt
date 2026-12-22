@@ -1,0 +1,34 @@
+===== TITLE (pick one) =====
+1. A magnet can't wipe your phone   <- RECOMMENDED (on-screen hook)
+2. Can a magnet erase your phone?
+3. Magnet myth: what they really do to phones
+
+===== DESCRIPTION =====
+A magnet can't wipe your phone. Here's what it can actually mess with.
+
+Old hard drives and cassettes stored data magnetically, but phone flash memory stores electric charge, so a magnet won't erase your photos. What magnets can disturb is the compass and the lens-position sensors in your camera, which is why Apple warns about magnetic accessories near iPhone cameras.
+
+Subscribe to PlainBytes for tech explained simply.
+
+Visuals and narration in this video are AI-generated.
+
+Sources: https://support.apple.com/en-us/HT208747 and https://digitaltrends.com/?p=769947
+
+#shorts #techmyths #iphone
+
+===== TAGS =====
+do magnets erase phone, magnets and phones, magnet iPhone camera, MagSafe, magnetic case camera, flash memory, phone storage, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Which tech belief do you want me to fact-check next? Drop it below!
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Visibility: Public after a quick watch-through
+
+===== SOURCES =====
+https://support.apple.com/en-us/HT208747 (Apple Support: magnetic accessories might interfere with iPhone cameras; lens-position sensors respond to magnetic fields and can be interfered with or temporarily disabled)
+https://digitaltrends.com/?p=769947 (Digital Trends, "How magnets really affect phones and hard drives": flash drives and SSDs are not really affected by a strong static magnetic field; magnets can disturb the compass and camera stabilization)

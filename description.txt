@@ -1,11 +1,11 @@
-Your phone can't overcharge overnight. Here's what's actually worth worrying about.
+A magnet can't wipe your phone. Here's what it can actually mess with.
 
-Modern phones stop charging at 100%, and iPhones can hold at 80% and finish just before you wake. What really ages a battery is heat and sitting full for hours, so don't bury a charging phone under a pillow.
+Old hard drives and cassettes stored data magnetically, but phone flash memory stores electric charge, so a magnet won't erase your photos. What magnets can disturb is the compass and the lens-position sensors in your camera, which is why Apple warns about magnetic accessories near iPhone cameras.
 
 Subscribe to PlainBytes for tech explained simply.
 
 Visuals and narration in this video are AI-generated.
 
-Sources: https://support.apple.com/108055 and https://theconversation.com/should-you-charge-your-phone-overnight-will-overcharging-make-it-explode-common-battery-myths-debunked-214956
+Sources: https://support.apple.com/en-us/HT208747 and https://digitaltrends.com/?p=769947
 
-#shorts #phonebattery #techmyths
+#shorts #techmyths #iphone
