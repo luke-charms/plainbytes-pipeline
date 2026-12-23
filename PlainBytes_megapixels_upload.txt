@@ -1,0 +1,28 @@
+===== TITLE (RECOMMENDED) =====
+More megapixels don't mean better photos
+
+===== TITLE (alt 1) =====
+Why 200MP phone cameras shoot 12MP photos
+
+===== TITLE (alt 2) =====
+Your phone's megapixels are a myth
+
+===== DESCRIPTION =====
+More megapixels don't mean better photos.
+A 200 megapixel phone sensor can merge 16 tiny pixels into one bigger pixel for a 12.5 megapixel photo, because bigger pixels catch more light and give cleaner, less grainy shots.
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #PhoneCamera #TechExplained
+
+===== SOURCES =====
+Samsung ISOCELL HP2 (200MP sensor merges up to 16 pixels into one 2.4um pixel, 12.5MP mode): https://semiconductor.samsung.com/image-sensor/mobile-image-sensor/isocell-hp2/
+Macworld, sensor size vs megapixels (smaller pixels pick up more noise; bigger pixels improve low light): https://www.macworld.com/article/671000/how-to-choose-the-best-camera-phone-sensor-size-vs-megapixels.html
+
+===== TAGS =====
+megapixels, phone camera, 200MP camera, pixel binning, camera myths, tech explained, PlainBytes, smartphone photography, sensor size, Shorts
+
+===== PINNED COMMENT =====
+Which phone myth should I bust next? Tell me below!
+
+===== SETTINGS =====
+Not made for kids; altered/synthetic content disclosure ON; category Science & Technology; Shorts; visibility Public.
