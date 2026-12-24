@@ -1,0 +1,29 @@
+===== TITLE (pick one) =====
+1. Your smart speaker isn't recording everything   <- RECOMMENDED (on-screen hook)
+2. Is your smart speaker always recording?
+3. Smart speaker myth: what it really hears
+
+===== DESCRIPTION =====
+Your smart speaker isn't recording everything.
+A small chip on the device listens only for the wake word. Per Amazon, no audio is stored or sent to the cloud unless the device detects it, and only then does your request (plus a fraction of a second before it) go up. It can mishear similar sounds, which is why you can review and delete your voice history.
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+Sources: https://digprjsurvey.amazon.com/csad/help/node/GVP69FUJ48X9DK8V and https://machinelearning.apple.com/research/hey-siri
+#Shorts #SmartSpeaker #TechMyths
+
+===== TAGS =====
+smart speaker, is my smart speaker listening, smart speaker privacy, Alexa privacy, wake word, voice assistant, always listening, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Which tech belief do you want me to fact-check next? Drop it below!
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Visibility: Public after a quick watch-through
+
+===== SOURCES =====
+https://digprjsurvey.amazon.com/csad/help/node/GVP69FUJ48X9DK8V (Amazon, "Alexa, Echo Devices, and Your Privacy": the device detects the wake word by identifying acoustic patterns; "No audio is stored or sent to the cloud unless the device detects the wake word"; the stream includes a fraction of a second of audio before the wake word)
+https://machinelearning.apple.com/research/hey-siri (Apple Machine Learning Research, 2017: a very small always-on speech recognizer runs on the device and audio reaches servers only after on-device stages pass it on)

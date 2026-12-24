@@ -1,5 +1,6 @@
-More megapixels don't mean better photos.
-A 200 megapixel phone sensor can merge 16 tiny pixels into one bigger pixel for a 12.5 megapixel photo, because bigger pixels catch more light and give cleaner, less grainy shots.
+Your smart speaker isn't recording everything.
+A small chip on the device listens only for the wake word. Per Amazon, no audio is stored or sent to the cloud unless the device detects it, and only then does your request (plus a fraction of a second before it) go up. It can mishear similar sounds, which is why you can review and delete your voice history.
 Subscribe to PlainBytes for tech explained simply.
 Visuals and narration in this video are AI-generated.
-#Shorts #PhoneCamera #TechExplained
+Sources: https://digprjsurvey.amazon.com/csad/help/node/GVP69FUJ48X9DK8V and https://machinelearning.apple.com/research/hey-siri
+#Shorts #SmartSpeaker #TechMyths

@@ -10,7 +10,7 @@ Your microwave doesn't heat from the inside out | microwaves penetrate a few cm;
 Fast charging doesn't fry your battery | the phone only fast-charges at low %, then slows down
 More RAM won't make your phone faster | beyond what apps need, unused RAM does nothing
 Your Wi-Fi isn't slow, your router spot is | walls, distance and 2.4 vs 5 GHz matter more than plan speed
-Smart speakers don't record everything | they buffer a few seconds locally until the wake word
+USED 2026-12-24: Smart speakers don't record everything | they buffer a few seconds locally until the wake word
 Turning it off and on really does fix it | a restart clears memory leaks and stuck processes
 Your phone's zoom isn't really zoom | digital zoom just crops; only telephoto lenses add detail
 Screen protectors don't stop your screen cracking from drops | they protect against scratches; impacts crack the glass beneath

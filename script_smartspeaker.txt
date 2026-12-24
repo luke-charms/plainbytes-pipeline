@@ -1,0 +1,9 @@
+Your smart speaker isn't recording everything.
+A tiny chip just listens for one sound pattern: the wake word.
+Like someone at a loud party ignoring everyone until they hear their own name.
+Until then, nothing is stored or sent to the cloud.
+Say it, and your request goes up, plus a split second before it.
+It can mishear, though. Similar sounds sometimes wake it by accident.
+That's why the app lets you review and delete clips.
+So it's not recording everything. It's just waiting for its name.
+Follow PlainBytes.
