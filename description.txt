@@ -1,6 +1,6 @@
-Your smart speaker isn't recording everything.
-A small chip on the device listens only for the wake word. Per Amazon, no audio is stored or sent to the cloud unless the device detects it, and only then does your request (plus a fraction of a second before it) go up. It can mishear similar sounds, which is why you can review and delete your voice history.
+Five bars don't mean fast internet.
+Signal bars only show how strong your phone's connection to the nearby cell tower is. Speed also depends on how busy the network is, so in a crowd (a stadium, rush hour) you can have full bars and slow data.
 Subscribe to PlainBytes for tech explained simply.
 Visuals and narration in this video are AI-generated.
-Sources: https://digprjsurvey.amazon.com/csad/help/node/GVP69FUJ48X9DK8V and https://machinelearning.apple.com/research/hey-siri
-#Shorts #SmartSpeaker #TechMyths
+Sources: https://www.t-mobile.com/dialed-in/wireless/what-do-cell-phone-bars-mean and https://www.telstra.com.au/exchange/signal-bars-explained
+#Shorts #TechMyths #Smartphone

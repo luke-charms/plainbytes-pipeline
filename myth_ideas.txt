@@ -2,7 +2,6 @@
 # Use one when nothing trending fits. Move used lines to the bottom with "USED <date>". Verify every fact before scripting.
 USED 2026-12-23: More megapixels don't mean better photos | sensor size, pixel size and processing matter more
 Your phone isn't listening for ads | wake-word detection runs locally on a tiny chip; ad targeting comes from tracking data
-Five bars don't mean fast internet | bars show signal strength, not how crowded the cell is
 ChatGPT doesn't remember you | each chat is stateless unless a memory feature saves notes
 AI chatbots don't look things up (unless they search) | answers come from training patterns; search is a separate tool
 Deleting a file doesn't erase it | the OS marks the space free; data stays until overwritten (SSD TRIM differs)
@@ -24,3 +23,4 @@ USED 2026-12-19: Dark mode barely saves any battery | only OLED saves power; Pur
 USED 2026-12-20: Airplane mode doesn't have to kill your Wi-Fi | modern phones let you turn Wi-Fi/Bluetooth back on in airplane mode; Apple: https://support.apple.com/108785
 USED 2026-12-21: Your phone can't overcharge overnight | charging stops at 100%; iPhone Optimized Charging holds ~80%; heat + time at full age batteries; https://support.apple.com/108055
 USED 2026-12-22: Magnets won't wipe your phone | flash stores charge not magnetism; compass + lens-position sensors can be disturbed; Apple https://support.apple.com/en-us/HT208747
+USED 2026-12-25: Five bars don't mean fast internet | bars show signal strength, not how crowded the cell is; T-Mobile https://www.t-mobile.com/dialed-in/wireless/what-do-cell-phone-bars-mean

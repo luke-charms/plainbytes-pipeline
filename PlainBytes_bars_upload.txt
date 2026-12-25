@@ -1,0 +1,29 @@
+===== TITLE (pick one) =====
+1. Five bars don't mean fast internet   <- RECOMMENDED (on-screen hook)
+2. Why full bars can still mean slow internet
+3. Signal bars myth: what they really show
+
+===== DESCRIPTION =====
+Five bars don't mean fast internet.
+Signal bars only show how strong your phone's connection to the nearby cell tower is. Speed also depends on how busy the network is, so in a crowd (a stadium, rush hour) you can have full bars and slow data.
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+Sources: https://www.t-mobile.com/dialed-in/wireless/what-do-cell-phone-bars-mean and https://www.telstra.com.au/exchange/signal-bars-explained
+#Shorts #TechMyths #Smartphone
+
+===== TAGS =====
+signal bars, five bars slow internet, full bars slow data, cell signal myth, network congestion, why is my internet slow, phone signal, 5G, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Which tech belief do you want me to fact-check next? Drop it below!
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Visibility: Public after a quick watch-through
+
+===== SOURCES =====
+https://www.t-mobile.com/dialed-in/wireless/what-do-cell-phone-bars-mean (T-Mobile: bars are "a rough visual estimate of your phone's connection to a nearby cell site", "not a precise measure of speed"; "Bars show signal strength - not how busy the network is"; full bars can still mean slow speeds in crowded areas like stadiums or at rush hour)
+https://www.telstra.com.au/exchange/signal-bars-explained (Telstra: bars are "a rough signal-strength guide"; speed, capacity, congestion and interference all affect the experience, so bars are "not the sole determinant")
