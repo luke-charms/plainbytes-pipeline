@@ -1,0 +1,29 @@
+===== TITLE (pick one) =====
+1. Deleting a file doesn't erase it   <- RECOMMENDED (on-screen hook)
+2. Why deleted files can still be recovered
+3. "Delete" myth: where your files really go
+
+===== DESCRIPTION =====
+Deleting a file doesn't erase it.
+Your computer just forgets where the file is and marks the space as free, so the data stays on the drive until something new is written over it. On modern SSDs a TRIM command may clear it sooner, but how soon varies. For private files, use encryption or a proper secure erase.
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+Sources: https://ssd.eff.org/module/how-delete-your-data-securely-windows and https://us-cert.cisa.gov/ncas/tips/ST05-011
+#Shorts #TechMyths #Privacy
+
+===== TAGS =====
+deleting a file, deleted files recovery, delete vs erase, recycle bin, SSD TRIM, secure erase, file recovery, data privacy, encryption, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Which tech belief do you want me to fact-check next? Drop it below!
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Visibility: Public after a quick watch-through
+
+===== SOURCES =====
+https://ssd.eff.org/module/how-delete-your-data-securely-windows (EFF: computers normally don't "delete" files; until the space is overwritten the deleted file is still on the disk and can be retrieved with the right tools; on SSDs a modern OS sends TRIM and garbage collection eventually removes the data, which varies by OS and SSD; encryption is the best bet)
+https://us-cert.cisa.gov/ncas/tips/ST05-011 (CISA: deleting a file or emptying the recycle bin can leave it recoverable; real erasure needs software or hardware that overwrites the drive, e.g. Secure Erase)
