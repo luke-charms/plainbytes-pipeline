@@ -1,0 +1,10 @@
+Deleting a file doesn't erase it.
+Your computer just forgets where it put it.
+Picture a library that throws away the catalog card.
+The book is still on the shelf.
+The space is marked free, but your data stays until something new overwrites it.
+Until then, recovery tools can often bring it back.
+Newer SSDs may clean up sooner, but that varies.
+For private files, use encryption or a proper secure erase.
+So delete only forgets the address. It doesn't erase it.
+Follow PlainBytes.

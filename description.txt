@@ -1,6 +1,6 @@
-Five bars don't mean fast internet.
-Signal bars only show how strong your phone's connection to the nearby cell tower is. Speed also depends on how busy the network is, so in a crowd (a stadium, rush hour) you can have full bars and slow data.
+Deleting a file doesn't erase it.
+Your computer just forgets where the file is and marks the space as free, so the data stays on the drive until something new is written over it. On modern SSDs a TRIM command may clear it sooner, but how soon varies. For private files, use encryption or a proper secure erase.
 Subscribe to PlainBytes for tech explained simply.
 Visuals and narration in this video are AI-generated.
-Sources: https://www.t-mobile.com/dialed-in/wireless/what-do-cell-phone-bars-mean and https://www.telstra.com.au/exchange/signal-bars-explained
-#Shorts #TechMyths #Smartphone
+Sources: https://ssd.eff.org/module/how-delete-your-data-securely-windows and https://us-cert.cisa.gov/ncas/tips/ST05-011
+#Shorts #TechMyths #Privacy
