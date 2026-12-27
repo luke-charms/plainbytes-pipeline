@@ -95,13 +95,27 @@ def update_text(tok, vid, path):
     return r.ok
 
 
+def show(tok, vids):
+    """Print what YouTube has stored: schedule and first description line per video, and the channel trailer."""
+    h = {"Authorization": f"Bearer {tok}"}
+    v = requests.get(f"{API}/videos", params={"part": "snippet,status", "id": ",".join(vids)}, headers=h, timeout=30)
+    c = requests.get(f"{API}/channels", params={"part": "brandingSettings", "mine": "true"}, headers=h, timeout=30)
+    if not (v.ok and c.ok):
+        print(f"WARNING: could not read back ({v.status_code}, {c.status_code})"); return False
+    for i in v.json()["items"]:
+        print("stored:", i["id"], i["status"]["privacyStatus"], i["status"].get("publishAt", "-"),
+              "AI label", i["status"].get("containsSyntheticMedia"), "|", i["snippet"]["title"], "|", i["snippet"]["description"].split("\n")[0][:70])
+    print("stored: channel trailer", c.json()["items"][0]["brandingSettings"]["channel"].get("unsubscribedTrailer"))
+    return True
+
+
 def manage(tok, path):
-    """Follow a small to-do file: "trailer VIDEO", "text VIDEO file.txt" or "subtitles VIDEO file.srt" per line."""
+    """Follow a small to-do file: "trailer VIDEO", "text VIDEO file.txt", "subtitles VIDEO file.srt" or "show VIDEO..." per line."""
     if not can_manage():
         die("this login can only upload. Redo the login with the youtube.force-ssl scope (YOUTUBE_SETUP.md)", 8)
     ok = True
     for f in (l.split() for l in open(path, encoding="utf-8") if l.strip()):
-        ok &= {"trailer": lambda: set_trailer(tok, f[1]), "text": lambda: update_text(tok, f[1], f[2]),
+        ok &= {"trailer": lambda: set_trailer(tok, f[1]), "text": lambda: update_text(tok, f[1], f[2]), "show": lambda: show(tok, f[1:]),
                "subtitles": lambda: add_extras(tok, f[1], None, f[2])}[f[0]]()
     if not ok:
         sys.exit(9)
