@@ -16,7 +16,7 @@ globalThis.OVERLAY = (b, t) => { if (/^hook_|^cta$/.test(b.id)) return; const l 
   at(X, 1400, .86 + .14 * out3(p), 0, () => { c.textAlign = 'center'; c.lineJoin = 'round'; c.strokeStyle = ink; c.lineWidth = 22; c.strokeText(s, 0, 30); c.fillStyle = white; c.fillText(s, 0, 30); }); };
 const SCENES = {
   cta(B) { const p = B.on(0, 0, .4), q = B.on(0, 1.5); HL('5 battery myths, tested', p); at(X, 860, back(p), -.03, () => { rr(-400, -225, 800, 450, 40, yellow, ink, 12); [0, 1, 2, 3, 4].forEach(i => bat(-280 + i * 138, -70, 110, 1, { col: white, label: String(i + 1), lsz: 44 })); bat(0, 90, 300, .3 + .2 * Math.sin(B.t * 3), { mood: 'worry', t: B.t }); });
-    if (q > 0) { tag('Full video linked below', X, 1220, 62, q, { bg: INK, col: BG }); const y = Math.sin(B.t * 7) * 14; alpha(q, () => arrow(300, 1310 + y, 300, 1460 + y, INK, 24)); } },
+    if (q > 0) { tag(/linked below/.test(B.b.lines[0].text) ? 'Full video linked below' : 'Tap our name: full video', X, 1220, 62, q, { bg: INK, col: BG }); const y = Math.sin(B.t * 7) * 14; alpha(q, () => arrow(300, 1310 + y, 300, 1460 + y, INK, 24)); } },
   // ---- drain
   hook_drain(B) { hook('Stop draining your phone to zero'); const l = clamp(.7 - B.lt * .4, .02); bat(X - 20 + Math.sin(B.t * 40) * 5, 1000, 720, l, { mood: l < .15 ? 'dead' : 'worry', t: B.t, r: Math.sin(B.t * 5) * .04 }); },
   old(B) { const b = B.on(1); HL(b > 0 ? 'Lithium has no memory' : 'A trick from\nthe 90s', b > 0 ? b : B.on(0)); if (b > 0) { bat(X, 940, 720, .7, { mood: 'happy', t: B.t, s: back(b) }); return; }

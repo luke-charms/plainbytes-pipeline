@@ -4,6 +4,8 @@
 3. The slider that beats dark mode
 
 ===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
 Purdue University researchers measured six popular apps on real phones. At normal indoor brightness, dark mode saved only 3 to 9% of power. At full brightness it saved 39 to 47%. The brightness slider matters more than the color.
 
 Full video, 5 Phone Battery Myths, Tested: https://www.youtube.com/watch?v=aZmHl85X2m8
@@ -23,7 +25,7 @@ Audience: Not made for kids
 Altered/synthetic content disclosure: ON
 Category: Science & Technology
 Format: Shorts
-Related video: 5 Phone Battery Myths, Tested (set in Studio)
+Related video: optional extra, only possible by hand in Studio
 
 ===== SOURCES =====
 https://www.purdue.edu/newsroom/releases/2021/Q3/dark-mode-may-not-save-your-phones-battery-life-as-much-as-you-think,-but-there-are-a-few-silver-linings.html

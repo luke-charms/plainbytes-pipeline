@@ -25,6 +25,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           if [ -f check_only.txt ]; then python3 youtube_upload.py --check; exit $?; fi
+          if [ -f manage.txt ]; then python3 youtube_upload.py --manage manage.txt; exit $?; fi
           if [ -f batch.txt ]; then   # several scheduled Shorts: "slug publish-time" per line, with slug.mp4 and slug.txt
             while read -r SLUG WHEN; do
               python3 youtube_upload.py "$SLUG.mp4" "$SLUG.txt" --publish-at "$WHEN" 2>&1 | tee -a result.txt || true

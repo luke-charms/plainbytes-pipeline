@@ -4,6 +4,8 @@
 3. The battery habit left over from the 90s
 
 ===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
 Draining your phone to zero was a trick for old nickel batteries. Lithium batteries have no memory like that, and full drains wear them out sooner. Battery University estimates about 300 full drains, against about 1,000 charges if you only use 40% each time.
 
 Full video, 5 Phone Battery Myths, Tested: https://www.youtube.com/watch?v=aZmHl85X2m8
@@ -23,7 +25,7 @@ Audience: Not made for kids
 Altered/synthetic content disclosure: ON
 Category: Science & Technology
 Format: Shorts
-Related video: 5 Phone Battery Myths, Tested (set in Studio)
+Related video: optional extra, only possible by hand in Studio
 
 ===== SOURCES =====
 https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries (cycle life estimates)

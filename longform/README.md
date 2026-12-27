@@ -18,5 +18,8 @@ node longform/render.js $V $W full 4                    # about 3.5 minutes on 4
 - Supertonic 3 weights use the OpenRAIL-M licence: commercial use is allowed, and the narration must be disclosed as AI-generated.
 - The deep male voice (`supertonic:9`) is the channel voice.
 - Shorts cut from a long video: `longform/battery_shorts/` has one script per Short and vertical scenes. Use `tts_long.py ... --speed 1.12 --short`, then `SIZE=1080x1920 node longform/render.js ...`, then `sound_long.py`. `publish_batch.sh` uploads them all, each scheduled for its own day. `pause_until.txt` stops the daily Short while they run.
-- The "Related video" link on a Short can only be set in YouTube Studio, not by the uploader.
+- Sending Short viewers to the long video, without manual steps: web addresses can't be tapped in a Short, but an @mention can. So each Short's
+  description starts with "Full video: tap @plainbytes1, it is at the top of the channel.", its last line says "Tap our name for the full video.",
+  and `youtube_upload.py --long` makes the new long video the channel trailer (needs the wider login, see YOUTUBE_SETUP.md).
+- The "Related video" link can only be set by hand in YouTube Studio; YouTube's API has no field for it. The owner doesn't want to do that per Short.
 - Nothing in this folder publishes. A push to the `outbox` branch (`publish_outbox.sh`, `publish_batch.sh`) uploads to YouTube.

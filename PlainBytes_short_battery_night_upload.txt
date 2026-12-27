@@ -4,6 +4,8 @@
 3. Your phone has a bedtime trick
 
 ===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
 Your phone isn't broken when it pauses at around 80% overnight. A full battery ages a little faster, so the phone waits and tops up just before you wake. It's called Optimized Battery Charging on iPhone and Sleep time protection on Samsung.
 
 Full video, 5 Phone Battery Myths, Tested: https://www.youtube.com/watch?v=aZmHl85X2m8
@@ -23,7 +25,7 @@ Audience: Not made for kids
 Altered/synthetic content disclosure: ON
 Category: Science & Technology
 Format: Shorts
-Related video: 5 Phone Battery Myths, Tested (set in Studio)
+Related video: optional extra, only possible by hand in Studio
 
 ===== SOURCES =====
 https://support.apple.com/108055 (Optimized Battery Charging)

@@ -4,6 +4,7 @@
 # youtube_upload.py using the title/description/tags in upload.txt (repo secrets hold the YouTube login).
 # Usage:  bash publish_outbox.sh final.mp4 "Video title" description.txt PlainBytes_<slug>_upload.txt
 #         For a long video, prefix with:  LONG=1 THUMB=thumbnail_A.jpg SUBS=subtitles.srt
+#         bash publish_outbox.sh --manage DIR   # change videos already up; DIR holds manage.txt and the files it names
 #         bash publish_outbox.sh --check        # only test the YouTube login (no video)
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
@@ -15,6 +16,9 @@ cp "$HERE/youtube_upload.py" "$W/"
 if [ "${1:-}" = "--check" ]; then
   TITLE="login check $(date -u +%FT%TZ)"
   echo "check" > "$W/check_only.txt"
+elif [ "${1:-}" = "--manage" ]; then
+  TITLE="channel update $(date -u +%FT%TZ)"
+  cp "$2"/* "$W/"
 else
   MP4="$(readlink -f "$1")"; TITLE="$2"; DESC="$(readlink -f "$3")"; UPL="$(readlink -f "${4:?give the PlainBytes_<slug>_upload.txt file as 4th argument}")"
   cp "$MP4" "$W/latest.mp4"; cp "$DESC" "$W/description.txt"; cp "$UPL" "$W/upload.txt"

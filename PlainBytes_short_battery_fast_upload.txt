@@ -4,6 +4,8 @@
 3. Fast vs slow charging after 500 cycles
 
 ===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
 HTX Studio tested charging on 40 phones over two years. After 500 cycles, slow-charged iPhones had lost 11.8% of their capacity and fast-charged ones 12.3%. On Android, 120W and 18W ended in a tie. It's a small test, but nothing got ruined.
 
 Full video, 5 Phone Battery Myths, Tested: https://www.youtube.com/watch?v=aZmHl85X2m8
@@ -23,7 +25,7 @@ Audience: Not made for kids
 Altered/synthetic content disclosure: ON
 Category: Science & Technology
 Format: Shorts
-Related video: 5 Phone Battery Myths, Tested (set in Studio)
+Related video: optional extra, only possible by hand in Studio
 
 ===== SOURCES =====
 https://www.iphoneincanada.ca/2025/11/08/they-tested-40-phones-for-2-years-the-fast-charging-debate-is-finally-over/ (report on the HTX Studio test)

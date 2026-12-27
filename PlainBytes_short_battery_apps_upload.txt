@@ -4,6 +4,8 @@
 3. Stop swiping your apps away
 
 ===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
 A customer asked Apple if quitting apps helps battery life, and software chief Craig Federighi answered: no and no. Your phone already freezes the apps you leave, and reloading a closed app takes extra work.
 
 Full video, 5 Phone Battery Myths, Tested: https://www.youtube.com/watch?v=aZmHl85X2m8
@@ -23,7 +25,7 @@ Audience: Not made for kids
 Altered/synthetic content disclosure: ON
 Category: Science & Technology
 Format: Shorts
-Related video: 5 Phone Battery Myths, Tested (set in Studio)
+Related video: optional extra, only possible by hand in Studio
 
 ===== SOURCES =====
 https://www.macrumors.com/2016/03/10/force-quitting-apps-doesnt-help-battery/ (Craig Federighi's reply)

@@ -4,6 +4,8 @@
 3. Full and hot: the worst thing for a battery
 
 ===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
 Heat is what really wears a phone battery out. Stored for a year at room temperature and partly charged, a battery keeps about 96% of its capacity. Stored full at 40°C (104°F), it drops to about 65%.
 
 Full video, 5 Phone Battery Myths, Tested: https://www.youtube.com/watch?v=aZmHl85X2m8
@@ -23,7 +25,7 @@ Audience: Not made for kids
 Altered/synthetic content disclosure: ON
 Category: Science & Technology
 Format: Shorts
-Related video: 5 Phone Battery Myths, Tested (set in Studio)
+Related video: optional extra, only possible by hand in Studio
 
 ===== SOURCES =====
 https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries (storage table)

@@ -23,6 +23,7 @@ TOKEN_URL = "https://oauth2.googleapis.com/token"
 API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3/videos"
 CATEGORY_SCI_TECH = "28"
+SCOPES = ""
 
 
 def die(msg, code=1):
@@ -44,6 +45,8 @@ def access_token():
             hint = (" The refresh token was revoked or expired. If the OAuth consent screen is still in"
                     " 'Testing', tokens die after 7 days: publish the app (YOUTUBE_SETUP.md step 3) and make a new token.")
         die(f"token refresh failed ({r.status_code}): {r.text[:300]}.{hint}", 3)
+    global SCOPES
+    SCOPES = r.json().get("scope", "")
     return r.json()["access_token"]
 
 
@@ -60,6 +63,48 @@ def check_channel(tok):
     if want.lower() not in title.lower():
         die(f"token belongs to channel '{title}' ({cid}), expected '{want}'. Refusing to upload.", 5)
     return title, cid
+
+
+def can_manage():
+    """True if the login may edit the channel (scope youtube.force-ssl), not only upload."""
+    return any(x.endswith(("/auth/youtube", "/auth/youtube.force-ssl")) for x in SCOPES.split())
+
+
+def set_trailer(tok, vid):
+    """Show this long video at the top of the channel page, where viewers land when they tap the name in a Short."""
+    h = {"Authorization": f"Bearer {tok}"}
+    r = requests.get(f"{API}/channels", params={"part": "brandingSettings", "mine": "true"}, headers=h, timeout=30)
+    if not r.ok:
+        print(f"WARNING: trailer not set ({r.status_code}): {r.text[:300]}"); return False
+    ch = r.json()["items"][0]
+    settings = ch["brandingSettings"]                 # the update replaces this whole part, so send back what is there
+    settings.setdefault("channel", {})["unsubscribedTrailer"] = vid
+    r = requests.put(f"{API}/channels", params={"part": "brandingSettings"}, headers=h, timeout=30,
+                     json={"id": ch["id"], "brandingSettings": settings})
+    print(f"channel trailer set to {vid}" if r.ok else f"WARNING: trailer not set ({r.status_code}): {r.text[:300]}")
+    return r.ok
+
+
+def update_text(tok, vid, path):
+    """Rewrite title, description and tags of an uploaded video. Its schedule and visibility are not touched."""
+    title, desc, tags = parse_upload_file(path)
+    r = requests.put(f"{API}/videos", params={"part": "snippet"}, headers={"Authorization": f"Bearer {tok}"}, timeout=30,
+                     json={"id": vid, "snippet": {"title": title, "description": desc, "tags": tags, "categoryId": CATEGORY_SCI_TECH,
+                                                  "defaultLanguage": "en", "defaultAudioLanguage": "en"}})
+    print(f"text updated: {vid}" if r.ok else f"WARNING: text not updated for {vid} ({r.status_code}): {r.text[:300]}")
+    return r.ok
+
+
+def manage(tok, path):
+    """Follow a small to-do file: "trailer VIDEO", "text VIDEO file.txt" or "subtitles VIDEO file.srt" per line."""
+    if not can_manage():
+        die("this login can only upload. Redo the login with the youtube.force-ssl scope (YOUTUBE_SETUP.md)", 8)
+    ok = True
+    for f in (l.split() for l in open(path, encoding="utf-8") if l.strip()):
+        ok &= {"trailer": lambda: set_trailer(tok, f[1]), "text": lambda: update_text(tok, f[1], f[2]),
+               "subtitles": lambda: add_extras(tok, f[1], None, f[2])}[f[0]]()
+    if not ok:
+        sys.exit(9)
 
 
 def parse_upload_file(path):
@@ -129,9 +174,11 @@ def upload(tok, mp4, title, desc, tags, privacy, publish_at=None):
 def add_extras(tok, vid, thumbnail, subtitles):
     """Optional thumbnail and English subtitles. The video is already up, so a refusal is only a warning."""
     h = {"Authorization": f"Bearer {tok}"}
+    ok = True
     if thumbnail:
         r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": vid},
                           headers={**h, "Content-Type": "image/jpeg"}, data=open(thumbnail, "rb").read(), timeout=120)
+        ok = r.ok
         print("thumbnail set" if r.ok else f"WARNING: thumbnail not set ({r.status_code}): {r.text[:300]}")
     if subtitles:
         meta = json.dumps({"snippet": {"videoId": vid, "language": "en", "name": "", "isDraft": False}})
@@ -139,7 +186,9 @@ def add_extras(tok, vid, thumbnail, subtitles):
                           params={"part": "snippet", "uploadType": "multipart"}, headers=h, timeout=120,
                           files={"metadata": (None, meta, "application/json; charset=UTF-8"),
                                  "media": ("subtitles.srt", open(subtitles, "rb"), "application/octet-stream")})
+        ok &= r.ok
         print("subtitles added" if r.ok else f"WARNING: subtitles not added ({r.status_code}): {r.text[:300]}")
+    return ok
 
 
 def main():
@@ -153,10 +202,15 @@ def main():
     ap.add_argument("--long", action="store_true", help="a long video: print a watch link instead of a Shorts link")
     ap.add_argument("--dry-run", action="store_true", help="parse metadata only; no network")
     ap.add_argument("--check", action="store_true", help="verify credentials and channel only")
+    ap.add_argument("--manage", metavar="FILE", help="change videos that are already up: see manage()")
     a = ap.parse_args()
     if a.check:
-        title, cid = check_channel(access_token())
-        print(f"OK: credentials work, channel '{title}' ({cid})"); return
+        tok = access_token(); title, cid = check_channel(tok)
+        r = requests.get(f"{API}/channels", params={"part": "snippet", "mine": "true"}, headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+        print(f"OK: credentials work, channel '{title}' ({cid}), handle {r.json()['items'][0]['snippet'].get('customUrl')}")
+        print("login may manage the channel" if can_manage() else "login may only upload (no trailer, subtitles or text changes)"); return
+    if a.manage:
+        tok = access_token(); check_channel(tok); manage(tok, a.manage); return
     if not (a.video and a.upload_txt):
         ap.error("give VIDEO and UPLOAD_TXT")
     if not os.path.isfile(a.video):
@@ -176,6 +230,8 @@ def main():
     print(f"Studio: https://studio.youtube.com/video/{vid}/edit")
     print(f"VIDEO_ID={vid}")
     add_extras(tok, vid, a.thumbnail, a.subtitles)
+    if a.long and status == "public":
+        set_trailer(tok, vid) if can_manage() else print("WARNING: trailer not set: this login can only upload (YOUTUBE_SETUP.md)")
 
 
 if __name__ == "__main__":

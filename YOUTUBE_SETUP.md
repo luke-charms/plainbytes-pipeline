@@ -10,6 +10,8 @@
   `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. This repo is public: never commit them, never echo them.
   (Claude's scheduled task runs in a built-in cloud environment that can't hold secrets, so the upload runs in
   GitHub Actions: publish_outbox.sh pushes `outbox` -> .github/workflows/youtube-upload.yml -> youtube_upload.py.)
+- Scopes: `youtube.upload` can only upload. `https://www.googleapis.com/auth/youtube.force-ssl` is also needed to set the channel
+  trailer, add subtitles and edit descriptions. `--check` says which kind of login is stored.
 - Check without uploading: `bash publish_outbox.sh --check`, then look at the Actions run.
 - Quota: default 10,000 units/day and 100 videos.insert calls/day; one Short a day is far inside it.
 - New token needed if: Lukas changes his Google password, revokes access, or the app goes back to Testing.
