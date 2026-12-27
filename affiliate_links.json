@@ -1,0 +1,11 @@
+{
+  "note": "Affiliate links for long videos. An empty url means the item is skipped. This repo is public: links only, no logins. See longform/README.md.",
+  "items": {
+    "usb_c_charger":  {"label": "USB-C wall charger", "url": ""},
+    "usb_c_cable":    {"label": "USB-C charging cable", "url": ""},
+    "power_bank":     {"label": "Power bank", "url": ""},
+    "magnetic_charger": {"label": "Magnetic wireless charger (snaps into the right spot)", "url": ""},
+    "ethernet_cable": {"label": "Ethernet cable", "url": ""},
+    "usb_c_ethernet": {"label": "USB-C to Ethernet adapter", "url": ""}
+  }
+}

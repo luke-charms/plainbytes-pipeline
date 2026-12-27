@@ -23,3 +23,7 @@ node longform/render.js $V $W full 4                    # about 3.5 minutes on 4
   and `youtube_upload.py --long` makes the new long video the channel trailer (needs the wider login, see YOUTUBE_SETUP.md).
 - The "Related video" link can only be set by hand in YouTube Studio; YouTube's API has no field for it. The owner doesn't want to do that per Short.
 - Nothing in this folder publishes. A push to the `outbox` branch (`publish_outbox.sh`, `publish_batch.sh`) uploads to YouTube.
+- Affiliate links (long videos only; links in Shorts descriptions can't be tapped): add a `===== GEAR =====` block to the upload text with
+  up to three item keys from `affiliate_links.json`, one per line, that truly fit the video. The uploader puts the advertisement label first
+  and the links above the sources. Items with an empty `url` are skipped, and with no links the description is unchanged.
+  Never write prices, or claim that we tested or recommend a product. Check with `python3 youtube_upload.py x.mp4 FILE --dry-run`.
