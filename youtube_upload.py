@@ -124,11 +124,30 @@ def upload(tok, mp4, title, desc, tags, privacy):
     die(f"upload failed after retries: {r.text[:300] if r is not None else err}", 7)
 
 
+def add_extras(tok, vid, thumbnail, subtitles):
+    """Optional thumbnail and English subtitles. The video is already up, so a refusal is only a warning."""
+    h = {"Authorization": f"Bearer {tok}"}
+    if thumbnail:
+        r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": vid},
+                          headers={**h, "Content-Type": "image/jpeg"}, data=open(thumbnail, "rb").read(), timeout=120)
+        print("thumbnail set" if r.ok else f"WARNING: thumbnail not set ({r.status_code}): {r.text[:300]}")
+    if subtitles:
+        meta = json.dumps({"snippet": {"videoId": vid, "language": "en", "name": "", "isDraft": False}})
+        r = requests.post("https://www.googleapis.com/upload/youtube/v3/captions",
+                          params={"part": "snippet", "uploadType": "multipart"}, headers=h, timeout=120,
+                          files={"metadata": (None, meta, "application/json; charset=UTF-8"),
+                                 "media": ("subtitles.srt", open(subtitles, "rb"), "application/octet-stream")})
+        print("subtitles added" if r.ok else f"WARNING: subtitles not added ({r.status_code}): {r.text[:300]}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video", nargs="?")
     ap.add_argument("upload_txt", nargs="?")
     ap.add_argument("--privacy", default="public", choices=["private", "unlisted", "public"])
+    ap.add_argument("--thumbnail", help="JPEG to set as the custom thumbnail")
+    ap.add_argument("--subtitles", help="English .srt file to add")
+    ap.add_argument("--long", action="store_true", help="a long video: print a watch link instead of a Shorts link")
     ap.add_argument("--dry-run", action="store_true", help="parse metadata only; no network")
     ap.add_argument("--check", action="store_true", help="verify credentials and channel only")
     a = ap.parse_args()
@@ -146,12 +165,14 @@ def main():
     ch, _ = check_channel(tok)
     res = upload(tok, a.video, title, desc, tags, a.privacy)
     vid = res["id"]; status = res.get("status", {}).get("privacyStatus")
-    print(f"uploaded to {ch}: https://youtube.com/shorts/{vid} (privacy: {status})")
+    link = f"https://www.youtube.com/watch?v={vid}" if a.long else f"https://youtube.com/shorts/{vid}"
+    print(f"uploaded to {ch}: {link} (privacy: {status})")
     if status and status != a.privacy:
         print(f"WARNING: asked for {a.privacy} but YouTube set {status} (project may be locked to private"
               " until the API compliance audit; publish it in Studio)")
     print(f"Studio: https://studio.youtube.com/video/{vid}/edit")
     print(f"VIDEO_ID={vid}")
+    add_extras(tok, vid, a.thumbnail, a.subtitles)
 
 
 if __name__ == "__main__":

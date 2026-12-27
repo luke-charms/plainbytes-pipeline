@@ -3,6 +3,7 @@
 # The push starts the GitHub Actions workflow .github/workflows/youtube-upload.yml, which uploads latest.mp4 with
 # youtube_upload.py using the title/description/tags in upload.txt (repo secrets hold the YouTube login).
 # Usage:  bash publish_outbox.sh final.mp4 "Video title" description.txt PlainBytes_<slug>_upload.txt
+#         For a long video, prefix with:  LONG=1 THUMB=thumbnail_A.jpg SUBS=subtitles.srt
 #         bash publish_outbox.sh --check        # only test the YouTube login (no video)
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
@@ -17,6 +18,9 @@ if [ "${1:-}" = "--check" ]; then
 else
   MP4="$(readlink -f "$1")"; TITLE="$2"; DESC="$(readlink -f "$3")"; UPL="$(readlink -f "${4:?give the PlainBytes_<slug>_upload.txt file as 4th argument}")"
   cp "$MP4" "$W/latest.mp4"; cp "$DESC" "$W/description.txt"; cp "$UPL" "$W/upload.txt"
+  if [ -n "${THUMB:-}" ]; then cp "$THUMB" "$W/thumbnail.jpg"; fi
+  if [ -n "${SUBS:-}" ]; then cp "$SUBS" "$W/subtitles.srt"; fi
+  if [ "${LONG:-0}" = "1" ]; then echo long > "$W/long.txt"; fi
 fi
 printf 'Daily video hand-off. Contents are replaced on every run.\n' > "$W/README.txt"
 cd "$W"

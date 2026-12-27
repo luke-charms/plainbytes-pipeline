@@ -25,5 +25,9 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           if [ -f check_only.txt ]; then python3 youtube_upload.py --check; exit $?; fi
-          python3 youtube_upload.py latest.mp4 upload.txt | tee result.txt
+          X=()
+          if [ -f thumbnail.jpg ]; then X+=(--thumbnail thumbnail.jpg); fi
+          if [ -f subtitles.srt ]; then X+=(--subtitles subtitles.srt); fi
+          if [ -f long.txt ]; then X+=(--long); fi
+          python3 youtube_upload.py latest.mp4 upload.txt "${X[@]}" | tee result.txt
           echo "### $(grep -m1 '^uploaded' result.txt)" >> "$GITHUB_STEP_SUMMARY"
