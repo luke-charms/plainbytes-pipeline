@@ -85,6 +85,40 @@ def set_trailer(tok, vid):
     return r.ok
 
 
+def sync_trailer(tok):
+    """Make the newest public long video (over 3 minutes) the channel trailer. Run by .github/workflows/channel-trailer.yml."""
+    h = {"Authorization": f"Bearer {tok}"}
+    c = requests.get(f"{API}/channels", params={"part": "contentDetails,brandingSettings", "mine": "true"}, headers=h, timeout=30)
+    if not c.ok:
+        print(f"WARNING: channel not read ({c.status_code}): {c.text[:300]}"); return False
+    ch = c.json()["items"][0]
+    p = requests.get(f"{API}/playlistItems", headers=h, timeout=30, params={
+        "part": "contentDetails", "maxResults": 50, "playlistId": ch["contentDetails"]["relatedPlaylists"]["uploads"]})
+    ids = [i["contentDetails"]["videoId"] for i in p.json().get("items", [])] if p.ok else []
+    v = requests.get(f"{API}/videos", params={"part": "contentDetails,status,snippet", "id": ",".join(ids)}, headers=h, timeout=30)
+    if not (ids and v.ok):
+        print(f"WARNING: uploads not read ({p.status_code}, {v.status_code})"); return False
+    def seconds(d):
+        n = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$", d or "")
+        return sum(int(x or 0) * k for x, k in zip(n.groups(), (3600, 60, 1))) if n else 0
+    longs = [i for i in v.json()["items"] if i["status"]["privacyStatus"] == "public" and seconds(i["contentDetails"].get("duration")) > 180]
+    if not longs:
+        print("no public long video found"); return True
+    new = max(longs, key=lambda i: i["snippet"]["publishedAt"])["id"]
+    if ch["brandingSettings"]["channel"].get("unsubscribedTrailer") == new:
+        print(f"channel trailer is already the newest long video, {new}"); return True
+    return set_trailer(tok, new)
+
+
+def reschedule(tok, vid, when):
+    """Move a still-private scheduled video to another UTC time."""
+    r = requests.put(f"{API}/videos", params={"part": "status"}, headers={"Authorization": f"Bearer {tok}"}, timeout=30,
+                     json={"id": vid, "status": {"privacyStatus": "private", "publishAt": when, "selfDeclaredMadeForKids": False,
+                                                 "containsSyntheticMedia": True, "embeddable": True}})
+    print(f"rescheduled: {vid} {r.json()['status'].get('publishAt')}" if r.ok else f"WARNING: not rescheduled {vid} ({r.status_code}): {r.text[:300]}")
+    return r.ok
+
+
 def update_text(tok, vid, path):
     """Rewrite title, description and tags of an uploaded video. Its schedule and visibility are not touched."""
     title, desc, tags = parse_upload_file(path)
@@ -111,12 +145,14 @@ def show(tok, vids):
 
 
 def manage(tok, path):
-    """Follow a small to-do file: "trailer VIDEO", "text VIDEO file.txt", "subtitles VIDEO file.srt" or "show VIDEO..." per line."""
+    """Follow a small to-do file: "trailer VIDEO", "text VIDEO file.txt", "subtitles VIDEO file.srt",
+    "time VIDEO 2026-12-28T16:00:00Z", "sync-trailer" or "show VIDEO..." per line."""
     if not can_manage():
         die("this login can only upload. Redo the login with the youtube.force-ssl scope (YOUTUBE_SETUP.md)", 8)
     ok = True
     for f in (l.split() for l in open(path, encoding="utf-8") if l.strip()):
-        ok &= {"trailer": lambda: set_trailer(tok, f[1]), "text": lambda: update_text(tok, f[1], f[2]), "show": lambda: show(tok, f[1:]),
+        ok &= {"trailer": lambda: set_trailer(tok, f[1]), "text": lambda: update_text(tok, f[1], f[2]), "time": lambda: reschedule(tok, f[1], f[2]),
+               "sync-trailer": lambda: sync_trailer(tok), "show": lambda: show(tok, f[1:]),
                "subtitles": lambda: add_extras(tok, f[1], None, f[2])}[f[0]]()
     if not ok:
         sys.exit(9)

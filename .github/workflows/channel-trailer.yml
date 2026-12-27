@@ -1,0 +1,25 @@
+# After a scheduled long video goes public (Mon and Thu 16:00 Copenhagen), put it at the top of the channel page.
+# Several tries, because GitHub can start scheduled runs late. It does nothing when the trailer is already right.
+name: Channel trailer
+on:
+  schedule:
+    - cron: '7,22,37,52 14,15 * * 1,4'
+  workflow_dispatch:
+jobs:
+  trailer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Newest long video on top
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          echo sync-trailer > manage.txt
+          python3 youtube_upload.py --manage manage.txt

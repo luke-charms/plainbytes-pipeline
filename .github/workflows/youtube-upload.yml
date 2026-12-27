@@ -37,5 +37,6 @@ jobs:
           if [ -f thumbnail.jpg ]; then X+=(--thumbnail thumbnail.jpg); fi
           if [ -f subtitles.srt ]; then X+=(--subtitles subtitles.srt); fi
           if [ -f long.txt ]; then X+=(--long); fi
+          if [ -f publish_at.txt ]; then X+=(--publish-at "$(cat publish_at.txt)"); fi
           python3 youtube_upload.py latest.mp4 upload.txt "${X[@]}" | tee result.txt
           echo "### $(grep -m1 '^uploaded' result.txt)" >> "$GITHUB_STEP_SUMMARY"

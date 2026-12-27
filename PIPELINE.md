@@ -19,6 +19,12 @@ Studio data (15 Dec): most Shorts get 10-320 views. The only two hits (~1,045 vi
 6. **Loop ending:** drop the "Next up: ..." teaser (it promised videos that never came). End on a payoff line that calls back to the hook so the loop feels seamless, e.g. "...so next time you swipe your apps away, just don't." Then at most 2 words: "Follow PlainBytes." End card hold max 1.0s.
 7. **Titles:** the hook claim itself, <=50 chars, e.g. "Airplane mode doesn't turn off Wi-Fi". Recommended title = the on-screen hook.
 
+## SCHEDULE (28 Dec 2026): overrides older upload notes
+Every day has two Shorts, and Monday and Thursday also have a long video (times in Copenhagen):
+- 16:00 Mon and Thu: long video. 17:00 daily: a Short cut from the newest long video. Both come from the long-form runs (`longform/README.md`), not from this one.
+- **23:00 daily: the separate myth Short that THIS run makes.** Run it in the morning as before; `publish_outbox.sh` uploads it right away as private and schedules it for the next 23:00. Say that time in the reply.
+- Never pick a topic that is in `used_topics.txt`, including the parts of long videos listed there and the lines marked RESERVED.
+
 ## VOICE (27 Dec 2026): overrides step 4 and older voice notes
 The owner chose a new voice: Supertonic 3, voice 9 (deep male, offline). Write one sentence per line in `script_<slug>_lines.txt` and run
 `./venv_v1/bin/python tts_voice.py script_<slug>_lines.txt voiceover_<slug>.wav`. It also writes `voiceover_<slug>.wav.json` with the start and end time of each sentence, so use those times for the scenes and captions (no silencedetect needed). It reads every word, so there is no UNKNOWN WORDS step. Write `Myth{Mith}` whenever the word "myth" is spoken, or it sounds like "meth"; the same `Word{sounds like}` form fixes other names. Kokoro (`tts_v1.py`) is only the fallback if this fails.
