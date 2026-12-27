@@ -2,12 +2,12 @@
 // node longform/render.js VIDEO_DIR WORK_DIR full [workers=4]    -> WORK_DIR/silent.mp4 (1080p30)
 const fs = require('fs'), path = require('path'), { spawn, execSync } = require('child_process');
 let pw; try { pw = require('playwright'); } catch { pw = require(path.join(execSync('npm root -g').toString().trim(), 'playwright')); }
-const [vid, work, mode, ...rest] = process.argv.slice(2), FPS = 30;
+const [vid, work, mode, ...rest] = process.argv.slice(2), FPS = 30, SIZE = (process.env.SIZE || '1920x1080').split('x').map(Number);   // SIZE=1080x1920 for a Short
 const cues = JSON.parse(fs.readFileSync(path.join(work, 'cues.json'))), I = '/usr/share/fonts/opentype/inter/Inter-';
 const face = [[600, 'SemiBold'], [700, 'Bold'], [800, 'ExtraBold']].map(([w, n]) => `@font-face{font-family:Inter;font-weight:${w};src:url(data:font/otf;base64,${fs.readFileSync(I + n + '.otf').toString('base64')})}`).join('');
 async function page(br) { const p = await br.newPage(); p.on('pageerror', e => { console.error('PAGE ERROR', e.message || e); process.exit(1); });
-  await p.setContent(`<style>${face}</style><canvas id=c width=1920 height=1080></canvas>`);
-  await p.addScriptTag({ content: fs.readFileSync(path.join(__dirname, 'engine.js'), 'utf8') + fs.readFileSync(path.join(vid, 'scenes.js'), 'utf8') + ';window.boot=q=>{c=document.getElementById("c").getContext("2d",{alpha:false,willReadFrequently:true});window.draw=setup(q,SCENES,THEME)};window.shot=(t,k)=>{draw(t);return document.getElementById("c").toDataURL("image/jpeg",k)};' });
+  await p.setContent(`<style>${face}</style><canvas id=c width=${SIZE[0]} height=${SIZE[1]}></canvas>`);
+  await p.addScriptTag({ content: `globalThis.SIZE=[${SIZE}];` + fs.readFileSync(path.join(__dirname, 'engine.js'), 'utf8') + fs.readFileSync(path.join(vid, 'scenes.js'), 'utf8') + ';window.boot=q=>{c=document.getElementById("c").getContext("2d",{alpha:false,willReadFrequently:true});window.draw=setup(q,SCENES,THEME)};window.shot=(t,k)=>{draw(t);return document.getElementById("c").toDataURL("image/jpeg",k)};' });
   await p.evaluate(async q => { await Promise.all([600, 700, 800].map(w => document.fonts.load(w + ' 40px Inter'))); boot(q); }, cues); return p; }
 (async () => { const br = await pw.chromium.launch();
   if (mode === 'frames') { const p = await page(br); fs.mkdirSync(path.join(work, 'prev'), { recursive: true }); for (const t of rest) fs.writeFileSync(path.join(work, 'prev', String(Math.round(t * 100)).padStart(6, '0') + '.jpg'), Buffer.from((await p.evaluate(t => shot(t, .85), +t)).split(',')[1], 'base64')); }

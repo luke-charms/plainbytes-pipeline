@@ -93,13 +93,15 @@ def parse_upload_file(path):
     return title[:100], desc.encode("utf-8")[:4900].decode("utf-8", "ignore"), out
 
 
-def upload(tok, mp4, title, desc, tags, privacy):
+def upload(tok, mp4, title, desc, tags, privacy, publish_at=None):
     body = {
         "snippet": {"title": title, "description": desc, "tags": tags,
                     "categoryId": CATEGORY_SCI_TECH, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
         "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
                    "containsSyntheticMedia": True, "embeddable": True},
     }
+    if publish_at:  # YouTube only accepts a publish time on a private video, and makes it public then
+        body["status"].update(privacyStatus="private", publishAt=publish_at)
     size = os.path.getsize(mp4)
     h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
          "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)}
@@ -147,6 +149,7 @@ def main():
     ap.add_argument("--privacy", default="public", choices=["private", "unlisted", "public"])
     ap.add_argument("--thumbnail", help="JPEG to set as the custom thumbnail")
     ap.add_argument("--subtitles", help="English .srt file to add")
+    ap.add_argument("--publish-at", help="schedule: UTC time such as 2026-12-28T16:00:00Z")
     ap.add_argument("--long", action="store_true", help="a long video: print a watch link instead of a Shorts link")
     ap.add_argument("--dry-run", action="store_true", help="parse metadata only; no network")
     ap.add_argument("--check", action="store_true", help="verify credentials and channel only")
@@ -163,11 +166,11 @@ def main():
         print(json.dumps({"title": title, "description": desc, "tags": tags}, indent=2, ensure_ascii=False)); return
     tok = access_token()
     ch, _ = check_channel(tok)
-    res = upload(tok, a.video, title, desc, tags, a.privacy)
+    res = upload(tok, a.video, title, desc, tags, a.privacy, a.publish_at)
     vid = res["id"]; status = res.get("status", {}).get("privacyStatus")
     link = f"https://www.youtube.com/watch?v={vid}" if a.long else f"https://youtube.com/shorts/{vid}"
-    print(f"uploaded to {ch}: {link} (privacy: {status})")
-    if status and status != a.privacy:
+    print(f"uploaded to {ch}: {link} (privacy: {status}{', goes public ' + a.publish_at if a.publish_at else ''})")
+    if status and status != a.privacy and not a.publish_at:
         print(f"WARNING: asked for {a.privacy} but YouTube set {status} (project may be locked to private"
               " until the API compliance audit; publish it in Studio)")
     print(f"Studio: https://studio.youtube.com/video/{vid}/edit")

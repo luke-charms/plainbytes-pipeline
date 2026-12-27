@@ -1,0 +1,30 @@
+===== TITLE (pick one) =====
+1. Stop draining your phone to zero   <- RECOMMENDED (on-screen hook)
+2. Draining your phone battery to 0% is a mistake
+3. The battery habit left over from the 90s
+
+===== DESCRIPTION =====
+Draining your phone to zero was a trick for old nickel batteries. Lithium batteries have no memory like that, and full drains wear them out sooner. Battery University estimates about 300 full drains, against about 1,000 charges if you only use 40% each time.
+
+Full video, 5 Phone Battery Myths, Tested: https://www.youtube.com/watch?v=aZmHl85X2m8
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #Battery #TechMyths
+
+===== TAGS =====
+drain battery to zero, should you drain your phone battery, battery memory effect, lithium-ion battery, phone battery health, battery myths, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+The full video tests all five battery myths. Which one did you believe?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Related video: 5 Phone Battery Myths, Tested (set in Studio)
+
+===== SOURCES =====
+https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries (cycle life estimates)
+https://www.apple.com/batteries/why-lithium-ion (charge whenever you want)

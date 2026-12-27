@@ -1,0 +1,30 @@
+===== TITLE (pick one) =====
+1. This kills your battery, not your charger   <- RECOMMENDED (on-screen hook)
+2. What really kills your phone battery
+3. Full and hot: the worst thing for a battery
+
+===== DESCRIPTION =====
+Heat is what really wears a phone battery out. Stored for a year at room temperature and partly charged, a battery keeps about 96% of its capacity. Stored full at 40°C (104°F), it drops to about 65%.
+
+Full video, 5 Phone Battery Myths, Tested: https://www.youtube.com/watch?v=aZmHl85X2m8
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #Battery #TechMyths
+
+===== TAGS =====
+what kills phone battery, phone overheating, battery heat damage, phone under pillow, lithium-ion battery, phone battery health, battery myths, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+The full video tests all five battery myths. Which one did you believe?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Related video: 5 Phone Battery Myths, Tested (set in Studio)
+
+===== SOURCES =====
+https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries (storage table)
+https://www.apple.com/batteries/maximizing-performance/ (35°C / 95°F limit)

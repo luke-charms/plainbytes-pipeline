@@ -1,6 +1,6 @@
 // PlainBytes long-form drawing kit (1920x1080 canvas). Every frame is a pure function of time, so any frame can be
 // rendered on its own and the animation follows cues.json: re-voice the script and the picture re-syncs itself.
-const W = 1920, H = 1080, TAU = Math.PI * 2;
+const [W, H] = globalThis.SIZE || [1920, 1080], TAU = Math.PI * 2;
 let c, CUES, BG, INK, HI, SOFT, DARK;
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, p) => a + (b - a) * p;
@@ -85,10 +85,10 @@ function setup(cues, SCENES, pal) { CUES = cues; const beats = []; for (const s 
   const theme = id => { [BG, INK, HI, SOFT] = pal[id]; };
   const paint = (b, t) => { theme(b.sec); c.fillStyle = BG; c.fillRect(0, 0, W, H); };
   const draw = (b, t) => { theme(b.sec); const B = { t, b, lt: t - b.start, L: i => b.lines[i].start, E: i => b.lines[i].end, P: (t0, d = .45) => clamp((t - t0) / d), on: (i, dl = 0, d = .45) => clamp((t - b.lines[i].start - dl) / d),
-    w: (i, s) => { const l = b.lines[i], k = l.text.toLowerCase().indexOf(s.toLowerCase()); if (k < 0) throw `"${s}" not in line ${i} of ${b.id}`; return lerp(l.start, l.end, k / l.text.length); } };
+    w: (i, s) => { const l = b.lines[i], k = l.text.toLowerCase().indexOf(s.toLowerCase()); if (k < 0) throw `"${s}" not in line ${i} of ${b.id}`; if (l.words) { let n = 0, a = 0, sum = 0; for (const [q, v] of l.words) { if (n < k) a += v + 1; n += q.length + 1; sum += v + 1; } return lerp(l.start, l.end, a / sum); } return lerp(l.start, l.end, k / l.text.length); } };
     const z = 1 + .022 * clamp((t - b.start) / (b.end - b.start)); c.save(); c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-W / 2, -H / 2); SCENES[b.id](B); c.restore(); };
-  const chrome = (b, t) => { theme(b.sec); const m = /^m(\d)$/.exec(b.sec); if (!m) return; const s = cues.sections.find(q => q.id === b.sec), n = +m[1], e = cues.sections[cues.sections.indexOf(s) + 1].start; for (let i = 1; i <= 5; i++) { const x = W - 80 - (6 - i) * 62; rr(x, 1008, 50, 26, 8, null, INK, 5); const f = i < n ? 1 : i > n ? 0 : (t - s.start) / (e - s.start); if (f > 0) rr(x + 5, 1013, 40 * clamp(f), 16, 4, INK); } };
+  const chrome = (b, t) => { theme(b.sec); if (globalThis.OVERLAY) return OVERLAY(b, t); const m = /^m(\d)$/.exec(b.sec); if (!m) return; const s = cues.sections.find(q => q.id === b.sec), n = +m[1], e = cues.sections[cues.sections.indexOf(s) + 1].start; for (let i = 1; i <= 5; i++) { const x = W - 80 - (6 - i) * 62; rr(x, 1008, 50, 26, 8, null, INK, 5); const f = i < n ? 1 : i > n ? 0 : (t - s.start) / (e - s.start); if (f > 0) rr(x + 5, 1013, 40 * clamp(f), 16, 4, INK); } };
   return t => { t = Math.min(t, cues.duration - .001); let i = beats.findIndex(b => t < b.end); const b = beats[i], pr = beats[i - 1], k = (t - b.start) / .42; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1;
     if (pr && k < 1 && pr.sec === b.sec) { const e = io(k); paint(b, t); c.save(); c.translate(-W * e, 0); draw(pr, t); c.restore(); c.save(); c.translate(W * (1 - e), 0); draw(b, t); c.restore(); chrome(b, t); }
-    else if (pr && k < 1.4 && pr.sec !== b.sec) { const e = io(k / 1.4); paint(pr, t); draw(pr, t); c.save(); c.beginPath(); c.arc(W / 2, H / 2, e * 1150, 0, TAU); c.clip(); paint(b, t); draw(b, t); chrome(b, t); c.restore(); }
+    else if (pr && k < 1.4 && pr.sec !== b.sec) { const e = io(k / 1.4); paint(pr, t); draw(pr, t); c.save(); c.beginPath(); c.arc(W / 2, H / 2, e * Math.hypot(W, H) * .53, 0, TAU); c.clip(); paint(b, t); draw(b, t); chrome(b, t); c.restore(); }
     else { paint(b, t); draw(b, t); chrome(b, t); } }; }

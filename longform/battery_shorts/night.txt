@@ -1,0 +1,17 @@
+== night
+-- hook_night
+Why does your phone wait at 80%{eighty percent} overnight?
+-- fine
+It isn't broken. It's protecting your battery.
+-- band
+A full battery is like a stretched rubber band. It holds just fine, but it's under tension.
+-- wait
+So your phone learns when you wake up, waits at around 80%{eighty percent}, and tops up just before your alarm.
+-- names
+On an iPhone it's called optimized charging. On a Samsung, it's sleep time protection.
+-- chip
+And no, it can't overcharge. A chip stops it when it's full.
+-- sleep
+So switch that setting on, and sleep well.
+-- cta
+We checked five battery myths. The full video is linked below.

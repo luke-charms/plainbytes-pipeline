@@ -1,0 +1,29 @@
+===== TITLE (pick one) =====
+1. Forget dark mode. Use this instead.   <- RECOMMENDED (on-screen hook)
+2. Dark mode vs brightness: what saves battery?
+3. The slider that beats dark mode
+
+===== DESCRIPTION =====
+Purdue University researchers measured six popular apps on real phones. At normal indoor brightness, dark mode saved only 3 to 9% of power. At full brightness it saved 39 to 47%. The brightness slider matters more than the color.
+
+Full video, 5 Phone Battery Myths, Tested: https://www.youtube.com/watch?v=aZmHl85X2m8
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #DarkMode #TechMyths
+
+===== TAGS =====
+does dark mode save battery, dark mode battery, screen brightness battery, OLED battery, phone battery tips, battery myths, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+The full video tests all five battery myths. Which one did you believe?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Related video: 5 Phone Battery Myths, Tested (set in Studio)
+
+===== SOURCES =====
+https://www.purdue.edu/newsroom/releases/2021/Q3/dark-mode-may-not-save-your-phones-battery-life-as-much-as-you-think,-but-there-are-a-few-silver-linings.html

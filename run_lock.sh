@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Once-per-day guard so a repeated prompt/turn never makes a second video.
-#   bash run_lock.sh check   -> exit 3 if a run already started/finished today (Copenhagen date)
+#   bash run_lock.sh check   -> exit 3 if a run already started/finished today (Copenhagen date), or pause_until.txt covers today
 #   bash run_lock.sh start   -> write the lock (status started) and push it to main
 #   bash run_lock.sh done    -> mark today's lock done and push it
 # A "started" lock older than 90 minutes counts as stale (crashed run) and does not block.
@@ -17,6 +17,10 @@ push_lock() {
 }
 case "$cmd" in
   check)
+    # pause_until.txt holds the last date (YYYY-MM-DD) that already has Shorts scheduled on YouTube; runs resume the day after
+    if [ -f pause_until.txt ] && [[ ! "$TODAY" > "$(head -c 10 pause_until.txt)" ]]; then
+      echo "ALREADY RAN TODAY: Shorts are already scheduled on YouTube through $(head -c 10 pause_until.txt)"; exit 3
+    fi
     if [ -f "$F" ]; then
       read -r D S E < "$F"
       if [ "$D" = "$TODAY" ]; then

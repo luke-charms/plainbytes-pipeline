@@ -1,0 +1,31 @@
+===== TITLE (pick one) =====
+1. Does closing apps save battery? Apple answered   <- RECOMMENDED (on-screen hook)
+2. Apple's answer: closing apps doesn't save battery
+3. Stop swiping your apps away
+
+===== DESCRIPTION =====
+A customer asked Apple if quitting apps helps battery life, and software chief Craig Federighi answered: no and no. Your phone already freezes the apps you leave, and reloading a closed app takes extra work.
+
+Full video, 5 Phone Battery Myths, Tested: https://www.youtube.com/watch?v=aZmHl85X2m8
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #iPhone #TechMyths
+
+===== TAGS =====
+does closing apps save battery, force quit apps, Craig Federighi, iPhone battery, Android battery, phone battery tips, battery myths, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+The full video tests all five battery myths. Which one did you believe?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Related video: 5 Phone Battery Myths, Tested (set in Studio)
+
+===== SOURCES =====
+https://www.macrumors.com/2016/03/10/force-quitting-apps-doesnt-help-battery/ (Craig Federighi's reply)
+https://support.apple.com/109359 (close an app only if it's unresponsive)
+https://source.android.com/docs/core/perf/cached-apps-freezer (cached apps are frozen after 10 seconds)

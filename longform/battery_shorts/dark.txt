@@ -1,0 +1,16 @@
+== dark
+-- hook_dark
+Forget dark mode. Use this slider instead.
+-- lab
+Researchers at Purdue University measured six popular apps, on real phones.
+-- inout
+At normal indoor brightness, dark mode saved just 3–9%{three to nine percent}.
+At full brightness, it saved up to 47%{forty seven percent}.
+-- lever
+So the big lever isn't the color. It's the brightness.
+-- same
+Light mode at 20%{twenty percent} brightness used about as much power as dark mode at 50%{fifty}.
+-- low
+Battery low? Drag the brightness down first.
+-- cta
+We checked five battery myths. The full video is linked below.

@@ -71,7 +71,9 @@ def clean(a, sr):
 ap = argparse.ArgumentParser()
 ap.add_argument('script'); ap.add_argument('outdir'); ap.add_argument('--voice', default='supertonic:9')
 ap.add_argument('--speed', type=float, default=1.08); ap.add_argument('--threads', type=int, default=4)
+ap.add_argument('--short', action='store_true', help='tight pauses for a Short')
 ARGS = ap.parse_args()
+if ARGS.short: GAP_LINE, GAP_BEAT, LEAD, TAIL = 0.10, 0.16, 0.0, 0.9
 os.makedirs(os.path.join(ARGS.outdir, 'lines'), exist_ok=True)
 engine, sid = ARGS.voice.split(':')
 say = None
@@ -82,7 +84,7 @@ for si, s in enumerate(secs):
     for bi, b in enumerate(s['beats']):
         cb = dict(id=b['id'], start=round(t, 3), lines=[]); cs['beats'].append(cb)
         for li, raw in enumerate(b['lines']):
-            text = re.sub(r"[A-Za-z']+\{([^}]*)\}", r'\1', raw)   # spoken form; Word{sounds like} fixes a pronunciation
+            text = re.sub(r"[^\s{]+\{([^}]*)\}", r'\1', raw)   # spoken form; Word{sounds like} fixes a pronunciation or a number
             shown = re.sub(r'\{[^}]*\}', '', raw)                 # written form for cues and subtitles
             key = hashlib.md5(f'{ARGS.voice}|{ARGS.speed}|{text}'.encode()).hexdigest()[:12]
             f = os.path.join(ARGS.outdir, 'lines', key + '.wav')
@@ -90,7 +92,8 @@ for si, s in enumerate(secs):
                 say = say or dict(supertonic=supertonic, kokoro=kokoro)[engine](int(sid), ARGS.speed, ARGS.threads)
                 sf.write(f, clean(*say(text)), SR)
             a = sf.read(f, dtype='float32')[0]
-            cb['lines'].append(dict(text=shown, start=round(t, 3), end=round(t + len(a) / SR, 3)))
+            words = [(re.sub(r'\{[^}]*\}', '', w), len(re.sub(r'^[^\s{]+\{([^}]*)\}', r'\1', w))) for w in re.findall(r'[^\s{]+(?:\{[^}]*\}\S*)?', raw)]
+            cb['lines'].append(dict(text=shown, words=words, start=round(t, 3), end=round(t + len(a) / SR, 3)))
             last_l, last_b, last_s = li == len(b['lines']) - 1, bi == len(s['beats']) - 1, si == len(secs) - 1
             gap = GAP_LINE if not last_l else GAP_BEAT if not last_b else GAP_SECTION if not last_s else TAIL
             out += [a, np.zeros(int(gap * SR), 'float32')]; t += len(a) / SR + int(gap * SR) / SR

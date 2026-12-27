@@ -30,7 +30,8 @@ A = [(57, 60, 64, 69), (53, 60, 65, 69), (48, 60, 64, 67), (55, 59, 62, 67)]
 B = [(50, 57, 62, 65), (55, 59, 62, 67), (48, 60, 64, 67), (57, 60, 64, 69)]
 C = [(53, 60, 65, 69), (55, 59, 62, 67), (52, 59, 64, 67), (57, 60, 64, 69)]
 D = [(57, 60, 64, 69), (57, 60, 64, 69), (53, 60, 65, 69), (52, 56, 59, 64)]
-STYLE = dict(intro=(A, 104, 'pkhb', 0), m1=(C, 100, 'pkhb', 0), m2=(B, 92, 'pb', -2), m3=(A, 108, 'pkhb', 2), m4=(C, 88, 'pb', -3), m5=(B, 100, 'pkhb', 0), heat=(D, 84, 'b', -2), fix=(C, 104, 'pkhb', 3))
+STYLE = dict(intro=(A, 104, 'pkhb', 0), m1=(C, 100, 'pkhb', 0), m2=(B, 92, 'pb', -2), m3=(A, 108, 'pkhb', 2), m4=(C, 88, 'pb', -3), m5=(B, 100, 'pkhb', 0), heat=(D, 84, 'b', -2), fix=(C, 104, 'pkhb', 3),
+  drain=(B, 108, 'pkhb', 0), hot=(D, 96, 'pkb', -2), apps=(C, 108, 'pkhb', 0), dark=(B, 100, 'pkhb', -2), night=(C, 92, 'pb', -3), fast=(A, 112, 'pkhb', 2))   # Shorts
 secs = cues['sections']
 for i, s in enumerate(secs):
     a = s['start'] - .2 if i else 0; b = secs[i + 1]['start'] - .35 if i + 1 < len(secs) else T
@@ -65,7 +66,7 @@ for i, s in enumerate(secs):
         if j: put(fx, soft, bt['start'] - .02, .075)
         if bt['id'].endswith('verdict'): put(fx, ding, bt['lines'][0]['start'] + .98, .13)
         for l in bt['lines'][1:]: put(fx, popn, l['start'] - .02, .07)
-fade = np.ones(N, 'float32'); k = int(3.5 * SR); e = int(T * SR); fade[e - k:e] = np.linspace(1, 0, k) ** 1.5; fade[e:] = 0
+fade = np.ones(N, 'float32'); k = int((3.5 if T > 120 else .8) * SR); e = int(T * SR); fade[e - k:e] = np.linspace(1, 0, k) ** 1.5; fade[e:] = 0
 sf.write(f'{work}/music.wav', mus / np.abs(mus).max() * .8 * fade, SR); sf.write(f'{work}/fx.wav', fx, SR)
 mix = (f'[0:a]apad=whole_dur={T},asplit[v][k];[1:a]volume=0.20[m];[m][k]sidechaincompress=threshold=0.03:ratio=3:attack=25:release=380[md];'
        f'[v][md][2:a]amix=inputs=3:duration=first:normalize=0,atrim=0:{T}')

@@ -19,6 +19,10 @@ Studio data (15 Dec): most Shorts get 10-320 views. The only two hits (~1,045 vi
 6. **Loop ending:** drop the "Next up: ..." teaser (it promised videos that never came). End on a payoff line that calls back to the hook so the loop feels seamless, e.g. "...so next time you swipe your apps away, just don't." Then at most 2 words: "Follow PlainBytes." End card hold max 1.0s.
 7. **Titles:** the hook claim itself, <=50 chars, e.g. "Airplane mode doesn't turn off Wi-Fi". Recommended title = the on-screen hook.
 
+## VOICE (27 Dec 2026): overrides step 4 and older voice notes
+The owner chose a new voice: Supertonic 3, voice 9 (deep male, offline). Write one sentence per line in `script_<slug>_lines.txt` and run
+`./venv_v1/bin/python tts_voice.py script_<slug>_lines.txt voiceover_<slug>.wav`. It also writes `voiceover_<slug>.wav.json` with the start and end time of each sentence, so use those times for the scenes and captions (no silencedetect needed). It reads every word, so there is no UNKNOWN WORDS step. Write `Myth{Mith}` whenever the word "myth" is spoken, or it sounds like "meth"; the same `Word{sounds like}` form fixes other names. Kokoro (`tts_v1.py`) is only the fallback if this fails.
+
 ## Run steps
 
 1. **Setup.** Copy this folder to a working directory in the container, `bash setup.sh`. Create `TaskCreate` tasks for the steps below.

@@ -1,0 +1,18 @@
+== hot
+-- hook_hot
+This kills your battery, and it's not your charger.
+-- cool
+Leave a battery alone for one year, at room temperature, a bit under half full.
+It keeps 96%{ninety six percent}.
+-- warm
+Now leave one full, at 40°C{forty degrees Celsius}.
+It drops to 65%{sixty five percent}. And nobody even used it.
+-- heat
+The killer is heat.
+Apple says anything above 35°C{thirty five degrees} can shrink your battery for good.
+-- where
+So watch out for hot dashboards, sunny windows, and charging under your pillow.
+-- case
+If it feels hot, take the case off, and move it somewhere cool.
+-- cta
+We checked five battery myths. The full video is linked below.

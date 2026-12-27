@@ -1,0 +1,17 @@
+== drain
+-- hook_drain
+Stop draining your phone to zero.
+-- old
+That was a trick for old nickel batteries, back in the 90s{nineties}.
+Your phone runs on lithium, and it has no memory like that.
+-- bars
+Drain it completely every time, and it's worn after about 300{three hundred} cycles.
+Use just 40%{forty percent} each time, and you get about 1,000{a thousand}.
+-- third
+Even counting the smaller cycles, that's a third more power, from the same battery.
+-- half
+And topping up doesn't waste a charge. Two half charges only count as one.
+-- plug
+So plug in whenever you like.
+-- cta
+We checked five battery myths. The full video is linked below.

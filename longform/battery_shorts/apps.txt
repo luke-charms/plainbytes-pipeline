@@ -1,0 +1,16 @@
+== apps
+-- hook_apps
+A customer asked Apple if closing apps saves battery.
+-- reply
+Apple's software chief, Craig Federighi{Federeeghee}, wrote back.
+No, and no.
+-- freeze
+Because when you leave an app, your phone freezes it.
+On recent Android phones, that takes about 10{ten} seconds.
+-- reload
+Swipe it away, and next time, the phone has to load the whole app again.
+And loading is the expensive part.
+-- list
+So stop swiping. Open your battery settings instead, and look for the one app that's eating too much.
+-- cta
+We checked five battery myths. The full video is linked below.

@@ -1,0 +1,16 @@
+== fast
+-- hook_fast
+Does fast charging ruin your battery? 40{Forty} phones, two years.
+-- setup
+The YouTube channel HTX Studio charged some iPhones slowly, and others fast.
+-- iph
+After 500{five hundred} cycles, slow charging had lost 11.8%{eleven point eight percent}. Fast charging, 12.3%{twelve point three}.
+That's half a percent apart.
+-- andr
+Android phones on a monster 120{hundred and twenty} watt charger lost 8.5%{eight point five percent}. Slow ones lost 8.8%{eight point eight}. That's a tie.
+-- why
+Because your phone slows the charge down as it fills up.
+-- use
+So use the fast charger. Just don't let the phone get hot.
+-- cta
+We checked five battery myths. The full video is linked below.
