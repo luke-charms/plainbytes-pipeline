@@ -1,0 +1,29 @@
+===== TITLE (pick one) =====
+1. Fast charging doesn't fry your battery   <- RECOMMENDED (on-screen hook)
+2. What actually kills your phone battery
+3. Fast charger myth: heat is the real problem
+
+===== DESCRIPTION =====
+Fast charging doesn't fry your battery. Heat does.
+Phones fast-charge hardest while the battery is low, then slow down on purpose as it fills (Apple says recent iPhones can reach about 50% in 30 minutes). The real long-term threat is heat: Apple warns that ambient temperatures above 95°F (35°C) can permanently damage battery capacity, and some cases can trap heat while charging.
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+Sources: https://www.apple.com/batteries/maximizing-performance/ and https://www.howtoisolve.com/does-fast-charging-damage-the-iphone/
+#Shorts #TechMyths #Battery
+
+===== TAGS =====
+fast charging, does fast charging damage battery, phone battery health, battery myths, lithium-ion battery, battery heat, iPhone fast charge, charging myths, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Which tech belief do you want me to fact-check next? Drop it below!
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+Visibility: Public after a quick watch-through
+
+===== SOURCES =====
+https://www.apple.com/batteries/maximizing-performance/ (Apple: avoid ambient temperatures above 95°F / 35°C, which can permanently damage battery capacity; charging in high temperatures can damage it further; some cases can generate excess heat while charging)
+https://www.howtoisolve.com/does-fast-charging-damage-the-iphone/ (secondary: up to 50% in 30 minutes with a 20W+ USB-C adapter; iOS slows the charge rate if the phone gets too hot; heat, not charging speed itself, is the main enemy)

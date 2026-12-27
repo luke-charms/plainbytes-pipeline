@@ -5,7 +5,6 @@ Your phone isn't listening for ads | wake-word detection runs locally on a tiny 
 ChatGPT doesn't remember you | each chat is stateless unless a memory feature saves notes
 AI chatbots don't look things up (unless they search) | answers come from training patterns; search is a separate tool
 Your microwave doesn't heat from the inside out | microwaves penetrate a few cm; the rest heats by conduction
-Fast charging doesn't fry your battery | the phone only fast-charges at low %, then slows down
 More RAM won't make your phone faster | beyond what apps need, unused RAM does nothing
 Your Wi-Fi isn't slow, your router spot is | walls, distance and 2.4 vs 5 GHz matter more than plan speed
 USED 2026-12-24: Smart speakers don't record everything | they buffer a few seconds locally until the wake word
@@ -25,3 +24,4 @@ USED 2026-12-22: Magnets won't wipe your phone | flash stores charge not magneti
 USED 2026-12-25: Five bars don't mean fast internet | bars show signal strength, not how crowded the cell is; T-Mobile https://www.t-mobile.com/dialed-in/wireless/what-do-cell-phone-bars-mean
 
 USED 2026-12-26: Deleting a file doesn't erase it | OS forgets the file's location, data stays until overwritten; SSD TRIM varies; EFF https://ssd.eff.org/module/how-delete-your-data-securely-windows ; CISA https://us-cert.cisa.gov/ncas/tips/ST05-011
+USED 2026-12-27: Fast charging doesn't fry your battery | charges fastest at low %, then tapers; heat is the real threat; Apple https://www.apple.com/batteries/maximizing-performance/
