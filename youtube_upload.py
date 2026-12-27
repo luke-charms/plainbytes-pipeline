@@ -96,7 +96,8 @@ def update_text(tok, vid, path):
 
 
 def show(tok, vids):
-    """Print what YouTube has stored: schedule and first description line per video, and the channel trailer."""
+    """Print what YouTube has stored: schedule and first description line per video, and the channel trailer.
+    The AI disclosure is sent on upload, but videos.list never returns it."""
     h = {"Authorization": f"Bearer {tok}"}
     v = requests.get(f"{API}/videos", params={"part": "snippet,status", "id": ",".join(vids)}, headers=h, timeout=30)
     c = requests.get(f"{API}/channels", params={"part": "brandingSettings", "mine": "true"}, headers=h, timeout=30)
@@ -104,7 +105,7 @@ def show(tok, vids):
         print(f"WARNING: could not read back ({v.status_code}, {c.status_code})"); return False
     for i in v.json()["items"]:
         print("stored:", i["id"], i["status"]["privacyStatus"], i["status"].get("publishAt", "-"),
-              "AI label", i["status"].get("containsSyntheticMedia"), "|", i["snippet"]["title"], "|", i["snippet"]["description"].split("\n")[0][:70])
+              "|", i["snippet"]["title"], "|", i["snippet"]["description"].split("\n")[0][:70])
     print("stored: channel trailer", c.json()["items"][0]["brandingSettings"]["channel"].get("unsubscribedTrailer"))
     return True
 
