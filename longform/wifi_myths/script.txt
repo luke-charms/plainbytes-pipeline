@@ -1,0 +1,174 @@
+# Format: "== section" starts a chapter, "-- beat" starts a visual beat, every other line is one narrated sentence.
+== intro
+-- open
+Your Wi-Fi is slow, and you're probably blaming the wrong thing.
+You might even be paying extra every month to fix a problem you don't have.
+-- habits
+Chasing full bars.
+Buying a faster plan.
+Forcing the five gigahertz network.
+Hiding your network name.
+-- promise
+Today, we check five Wi-Fi myths against real measurements, and against what the experts say.
+Each one gets a verdict. Forget it. Small effect. Or, big deal.
+-- tease
+And stay for the end, because the thing that really slows most homes down costs nothing to fix.
+It might be sitting next to your fish tank.
+-- name
+Here's a warm-up. What does Wi-Fi stand for?
+Not wireless fidelity. One of the founders of the group behind it says it stands for nothing at all.
+A branding company made it up, because the real name was I triple E, eight oh two, dot eleven.
+
+== m1
+-- m1card
+Myth{Mith} number one. Full bars mean fast internet.
+-- room
+Think of your Wi-Fi as a conversation in a room.
+The bars only tell you how loudly your router is talking.
+They don't tell you how noisy the room is, or whether it has anything to say.
+-- party
+In a quiet room, you catch every word.
+At a crowded party, the same voice, just as loud, has to repeat itself over and over.
+That's what happens when your neighbors' networks, and all your own gadgets, share the same air.
+-- road
+And even a perfect signal only covers the trip from your phone to the router.
+After that comes the line out of your house. If that's jammed, you get five beautiful bars, and a spinning circle.
+-- bars2
+Now, weak bars do matter. If you're down to one, distance or walls are your problem.
+But if the bars are full and it's still slow, walking closer to the router won't help.
+-- m1verdict
+Verdict? Forget it. Bars show loudness, not speed.
+
+== m2
+-- m2card
+Myth{Mith} number two. A faster plan will fix your slow Wi-Fi.
+-- pitch
+This is the one that costs real money.
+Two hundred and fifty megabits. Five hundred. A full thousand. Bigger must be better, right?
+-- study
+The Wall Street Journal tested that, with researchers from Princeton and the University of Chicago.
+They measured the internet use inside the homes of fifty three of its own journalists.
+-- seven
+One of them had a hundred and fifty megabit plan, and played seven video streams at the same time.
+Guess how much of that was in use, on average.
+About eight.
+-- needs
+That sounds impossible, until you see what video really needs.
+Netflix recommends five megabits for full HD, and fifteen for four K.
+Video loads in short bursts, so the average stays low.
+-- hundred
+The researchers' conclusion? For a typical household, paying for more than a hundred megabits brings marginal benefits, at best.
+-- pipe
+Think of a garden hose with a kink in it.
+Turning up the tap doesn't help, because the water is stuck at the kink.
+And in most homes, the kink is the Wi-Fi, not the plan.
+-- plantest
+Here's how to find out. Run a speed test right next to the router. Then run it again where it feels slow.
+Fast near the router, but slow on the sofa? Then a bigger plan won't fix it.
+Slow in both places? Now it's worth calling your provider.
+-- m2verdict
+Verdict? Small effect, unless you download huge files, or your plan is really small.
+
+== m3
+-- m3card
+Myth{Mith} number three. Five gigahertz is always better.
+-- two
+Most routers talk on two channels at once. Two point four gigahertz, and five.
+And no, that five has nothing to do with five G on your phone.
+-- speed
+Five gigahertz is the sports car. Intel puts it at up to a thousand megabits, against about a hundred for the older one.
+-- range
+But the slower one is the off-road truck. It reaches further, and gets through walls better.
+So near the router, five wins. Two rooms away, the old one may be the only one that arrives.
+-- crowd
+The downside is traffic. Two point four is also where microwaves, Bluetooth, and cordless phones live.
+-- six
+Newer routers add a third channel, six gigahertz. Think of it as a brand new motorway, with hardly any cars on it yet.
+It's the fastest of the three, but it struggles with walls even more, and both your router and your phone have to support it.
+-- steer
+So which one should you pick? Ideally, none of them.
+Apple's advice is to give them all the same name. Then your phone can move between them by itself.
+-- m3verdict
+Verdict? Small effect. Use one name, and let your devices choose.
+
+== m4
+-- m4card
+Myth{Mith} number four. Hiding your network name keeps you safe.
+-- hide
+It feels clever. If nobody can see your network, nobody can break into it.
+-- sign
+But hiding the name is like taking the number off your front door.
+The house is still there. The lights are on. And anyone looking for it will find it.
+-- shout
+It gets worse. When a network doesn't say its name, your devices have to say it instead.
+And they say it without any encryption, so a nearby snoop can simply listen.
+-- street
+Researchers in Hamburg listened in on a busy shopping street, for three hours.
+They caught over two hundred and fifty thousand of these little calls from passing phones.
+Almost one in four gave away the name of a network the phone was looking for.
+-- apple
+Apple's advice is to leave hiding switched off. It doesn't conceal the network from detection, and it doesn't secure it.
+-- lock
+What does protect you is the lock on the door. In your router settings, that's called WPA{W P A} three.
+If you don't have it, WPA{W P A} two still works. But if yours says WEP{W E P}, change it today.
+-- m4verdict
+Verdict? Forget it. Show the name, and lock the door.
+
+== m5
+-- m5card
+Myth{Mith} number five. On public Wi-Fi, hackers can read everything.
+-- postcard
+Fifteen years ago, this was good advice.
+Most websites sent your data like a postcard. Anyone along the way could read it.
+-- envelope
+Today, almost everything travels in a sealed envelope. That's what the S in H T T P S means.
+-- chart
+In twenty fifteen, less than half of the pages opened in Chrome were protected like that.
+By twenty twenty, it was ninety five to ninety nine percent.
+-- ftc
+So America's consumer watchdog, the FTC{F T C}, now says that connecting to public Wi-Fi is usually safe.
+-- scam
+But here's the catch. The envelope only protects the trip. It doesn't tell you who opens it.
+A scam site can have the same little lock.
+So the danger isn't the café. It's typing your password into a fake page, and that can happen on any network.
+-- m5verdict
+Verdict? Forget it, mostly. Check the address, not just the lock.
+
+== slow
+-- killer
+So if it isn't the bars, and it isn't the plan, what's really slowing you down?
+Where you put the box.
+-- bulb
+Think of your router as a light bulb. It shines in every direction.
+Put it in a corner by the window, and half of the light goes out into the street.
+Put it in a cupboard, and, well, you've got a very bright cupboard.
+-- walls
+The UK's telecoms regulator, Ofcom, says brick walls block Wi-Fi more than hollow ones.
+Metal blocks it. Glass blocks it. Even water does. So yes, keep it away from the fish tank.
+-- micro
+Then there's the kitchen. A microwave oven runs on almost the same frequency as two point four gigahertz Wi-Fi.
+A tiny bit leaks out. It's far below the level that harms people, but to your Wi-Fi, it's a foghorn.
+-- calgary
+At the University of Calgary, researchers switched one on, close to an older Wi-Fi setup.
+The data rate dropped to zero.
+Even at twenty five meters, that's eighty feet, it was down by a quarter.
+-- slowverdict
+Verdict on where you put the router? Big deal. And moving it is free.
+
+== fix
+-- three
+So here's everything you actually need to do.
+-- fix1
+One. Move the router. Middle of your home, up high, out in the open, and away from the microwave.
+-- fix2
+Two. Test before you pay. Next to the router first, then where it's slow.
+-- fix3
+Three. Plug in what never moves. A TV or a game console on a cable leaves more air for everything else.
+-- mesh
+And if your home is just too big, or the walls are too thick? Then a mesh system, with a second box halfway, will do more than a faster plan.
+-- board
+That's the whole list. No chasing bars, no hidden names, and no panic at the café.
+-- outro
+So tonight, take a look at where your router lives. If it's on the floor, behind the TV, you know what to do.
+Which of these five did you believe? Tell us in the comments. The sources are in the description.
+This was PlainBytes. Tech, explained simply.

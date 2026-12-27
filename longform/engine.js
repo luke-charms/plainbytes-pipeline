@@ -76,7 +76,7 @@ function mythCard(B, n, claim, art) { const p = B.P(B.b.start, .5), q = B.P(B.L(
   alpha(q * 3, () => tx(claim, 1000 + (1 - out3(q)) * 60, 540, 118, { a: 'left', max: 800, lh: 1.06 })); }
 function verdict(B, k, line, mood) { const p = B.P(B.b.start, .4), sp = B.P(B.L(0) + .55, .75), v = [1 / 6, .5, 5 / 6][k]; const wob = Math.sin(B.t * 6) * .006;
   at(560, 690, back(p), 0, () => gauge(0, 0, 330, lerp(.02, v, back(sp)) + wob, { lit: sp > .7 ? k : null }));
-  bat(560, 900, 260, [.95, .62, .16][k], { mood: sp > .7 ? mood : 'flat', t: B.t, s: out3(p) });
+  if (globalThis.MASCOT) MASCOT(560, 900, 260 * out3(p), k, sp > .7 ? mood : 'flat', B.t); else bat(560, 900, 260, [.95, .62, .16][k], { mood: sp > .7 ? mood : 'flat', t: B.t, s: out3(p) });
   if (sp > .6) { pop(VERD[k][0], 1010, 480, 138, B.P(B.L(0) + 1.0, .35), { a: 'left' }); alpha(B.P(B.L(0) + 1.5, .4), () => tx(line, 1016, 645, 58, { a: 'left', max: 780, w: 700, lh: 1.25 })); } }
 
 // ---- timeline
