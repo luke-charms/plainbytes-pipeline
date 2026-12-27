@@ -1,0 +1,32 @@
+===== TITLE (pick one) =====
+1. Stop paying for faster internet. Test this first.   <- RECOMMENDED (on-screen hook)
+2. Do you really need faster internet?
+3. 7 streams, 150 Mbps. Guess how much was used.
+
+===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
+In a 2019 Wall Street Journal test, seven streams at once on a 150 Mbps plan used about 8 Mbps on average. Before you pay for a bigger plan, run a speed test next to your router, then again where it feels slow. If only the second one is slow, it's your Wi-Fi.
+
+Full video, 5 Wi-Fi Myths, Checked: https://www.youtube.com/watch?v=7hG_wSf_fcY
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #WiFi #Internet
+
+===== TAGS =====
+do I need faster internet, internet speed test, slow wifi fix, how much internet speed do I need, why is my wifi slow, netflix 4k speed, wifi myths, tech tips, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+How many Mbps do you pay for?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+
+===== SOURCES =====
+https://tech.slashdot.org/story/19/08/20/1450204/the-truth-about-faster-internet-its-not-worth-it
+https://benton.org/headlines/truth-about-faster-internet-it%E2%80%99s-not-worth-it-just-streaming
+https://help.netflix.com/en/node/306

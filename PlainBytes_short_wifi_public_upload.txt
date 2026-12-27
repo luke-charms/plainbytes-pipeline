@@ -1,0 +1,31 @@
+===== TITLE (pick one) =====
+1. Is public Wi-Fi still dangerous?   <- RECOMMENDED (on-screen hook)
+2. Public Wi-Fi: what changed in 15 years
+3. Public Wi-Fi is usually safe now. Except for this.
+
+===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
+Years ago, most websites sent your data unencrypted. Today almost all pages use HTTPS, and the US Federal Trade Commission says connecting to public Wi-Fi is usually safe. The catch: scam sites can have the lock too, so check the address before you log in.
+
+Full video, 5 Wi-Fi Myths, Checked: https://www.youtube.com/watch?v=7hG_wSf_fcY
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #WiFi #OnlineSafety
+
+===== TAGS =====
+is public wifi safe, public wifi hackers, https explained, airport wifi safe, hotel wifi safe, online safety, phishing, wifi myths, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Do you use public Wi-Fi?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+
+===== SOURCES =====
+https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know
+https://security.googleblog.com/2025/10

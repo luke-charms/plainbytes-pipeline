@@ -44,7 +44,7 @@ https://news.uchicago.edu/story/do-pricier-faster-internet-plans-improve-streami
 https://help.netflix.com/en/node/306 (recommended speeds)
 https://www.intel.com/content/www/us/en/products/docs/wireless/2-4-vs-5ghz.html (2.4 vs 5 GHz)
 https://support.google.com/googlehome/answer/6293481?hl=en (band ranges)
-https://support.microsoft.com/sk-sk/windows/experience/connectivity-networking/wi-fi-and-your-home-layout (bands, interference, placement)
+https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout (bands, interference, placement)
 https://support.apple.com/102766 (router settings, hidden networks, WPA3)
 https://support.apple.com/guide/security/sec31e483abf/web (hidden networks and probe requests)
 https://www.kaspersky.com/blog/hidden-ssid-dangers-wifi-security-explained/56449/ (hidden names, Hamburg study)

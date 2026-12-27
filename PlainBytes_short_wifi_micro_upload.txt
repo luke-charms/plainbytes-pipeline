@@ -1,0 +1,32 @@
+===== TITLE (pick one) =====
+1. Your microwave can kill your Wi-Fi   <- RECOMMENDED (on-screen hook)
+2. Why your Wi-Fi drops when you heat your lunch
+3. Microwave vs Wi-Fi: the test result
+
+===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
+Microwave ovens run on almost the same frequency as 2.4 GHz Wi-Fi. In a University of Calgary test on an older 2.4 GHz network, a microwave close by dropped the data rate to zero, and it was still down by about 25% at 25 meters. The leak is far below the level that harms people.
+
+Full video, 5 Wi-Fi Myths, Checked: https://www.youtube.com/watch?v=7hG_wSf_fcY
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #WiFi #Microwave
+
+===== TAGS =====
+microwave wifi interference, why does microwave affect wifi, slow wifi fix, 2.4 ghz vs 5 ghz, wifi keeps dropping, wifi myths, tech facts, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Does your Wi-Fi drop when the microwave is on?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+
+===== SOURCES =====
+https://cspages.ucalgary.ca/~cwill/papers/2010/Aniket-Networking2010.pdf
+https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm
+https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout

@@ -1,17 +1,24 @@
 # PlainBytes myth backlog (RETUNE, 15 Dec 2026). Format: hook claim | the true fact to verify with a source.
 # Use one when nothing trending fits. Move used lines to the bottom with "USED <date>". Verify every fact before scripting.
+Your browser tabs aren't all eating your memory | browsers put background tabs to sleep (Chrome Memory Saver)
+Charging your phone in airplane mode barely helps | the time saved is small; find a published test
+Bluetooth version numbers don't mean better sound | the codec and the headphones decide
+A higher refresh rate isn't always on | adaptive screens drop to save power
+Emoji look different on every phone | each company draws its own from a shared code
+USB-C cables aren't all the same | same plug, very different power and data limits
+Your location isn't only GPS | phones also use Wi-Fi and cell towers
 USED 2026-12-23: More megapixels don't mean better photos | sensor size, pixel size and processing matter more
-Your phone isn't listening for ads | wake-word detection runs locally on a tiny chip; ad targeting comes from tracking data
-ChatGPT doesn't remember you | each chat is stateless unless a memory feature saves notes
-AI chatbots don't look things up (unless they search) | answers come from training patterns; search is a separate tool
+RESERVED for a long video: Your phone isn't listening for ads | wake-word detection runs locally on a tiny chip; ad targeting comes from tracking data
+RESERVED for a long video: ChatGPT doesn't remember you | each chat is stateless unless a memory feature saves notes
+RESERVED for a long video: AI chatbots don't look things up (unless they search) | answers come from training patterns; search is a separate tool
 Your microwave doesn't heat from the inside out | microwaves penetrate a few cm; the rest heats by conduction
-More RAM won't make your phone faster | beyond what apps need, unused RAM does nothing
-Your Wi-Fi isn't slow, your router spot is | walls, distance and 2.4 vs 5 GHz matter more than plan speed
+RESERVED for a long video: More RAM won't make your phone faster | beyond what apps need, unused RAM does nothing
+USED 2026-12-31 (long video): Your Wi-Fi isn't slow, your router spot is | walls, distance and 2.4 vs 5 GHz matter more than plan speed
 USED 2026-12-24: Smart speakers don't record everything | they buffer a few seconds locally until the wake word
-Turning it off and on really does fix it | a restart clears memory leaks and stuck processes
-Your phone's zoom isn't really zoom | digital zoom just crops; only telephoto lenses add detail
-Screen protectors don't stop your screen cracking from drops | they protect against scratches; impacts crack the glass beneath
-Night mode photos aren't one photo | the phone stacks many short exposures and merges them
+RESERVED for a long video: Turning it off and on really does fix it | a restart clears memory leaks and stuck processes
+RESERVED for a long video: Your phone's zoom isn't really zoom | digital zoom just crops; only telephoto lenses add detail
+RESERVED for a long video: Screen protectors don't stop your screen cracking from drops | they protect against scratches; impacts crack the glass beneath
+RESERVED for a long video: Night mode photos aren't one photo | the phone stacks many short exposures and merges them
 "Unlimited" data isn't unlimited | carriers deprioritize you after a usage threshold
 Bluetooth doesn't drain your battery | Bluetooth Low Energy uses tiny amounts of power
 USED 2026-12-16: Closing your apps doesn't save battery | iOS/Android freeze background apps; relaunching from cold costs more energy
