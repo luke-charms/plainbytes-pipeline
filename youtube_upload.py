@@ -13,7 +13,7 @@ Usage:
     python3 youtube_upload.py final.mp4 PlainBytes_<slug>_upload.txt [--privacy public|unlisted|private] [--dry-run]
     python3 youtube_upload.py --check          # verify credentials + channel, no upload
 Title = the line marked RECOMMENDED in the TITLE block (else option 1); description = DESCRIPTION block,
-plus a Sources list from the SOURCES block; tags = TAGS block. Prints VIDEO_ID=<id> on success.
+plus affiliate links for the items in an optional GEAR block and a Sources list from the SOURCES block; tags = TAGS block. Prints VIDEO_ID=<id> on success.
 Only depends on `requests`.
 """
 import argparse, json, os, re, sys, time
@@ -158,6 +158,34 @@ def manage(tok, path):
         sys.exit(9)
 
 
+LINKS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "affiliate_links.json")
+AD_LABEL = "Advertisement: this description has affiliate links. If you buy through them, PlainBytes earns a commission."
+
+
+def affiliate_block(gear, path=None):
+    """Turn a GEAR block (one key from affiliate_links.json per line) into text. Items without a link are skipped,
+    so a video goes up without any ad text until links exist. A bad links file must never stop an upload."""
+    keys = [k.strip() for k in gear.splitlines() if k.strip()]
+    if not keys:
+        return ""
+    try:
+        with open(path or LINKS_FILE, encoding="utf-8") as f:
+            items = json.load(f)["items"]
+        rows = []
+        for k in keys:
+            url = items.get(k, {}).get("url", "").strip()
+            if k not in items:
+                print(f"WARNING: unknown GEAR item '{k}' skipped", file=sys.stderr)
+            elif url.startswith("https://"):
+                rows.append(f"{items[k]['label']}: {url}")
+            elif url:
+                print(f"WARNING: GEAR item '{k}' skipped, its link must start with https://", file=sys.stderr)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+        print(f"WARNING: affiliate links left out ({e!r})", file=sys.stderr)
+        return ""
+    return "Gear that fits this video (affiliate links):\n" + "\n".join(rows) if rows else ""
+
+
 def parse_upload_file(path):
     text = open(path, encoding="utf-8").read()
     blocks, cur = {}, None
@@ -174,6 +202,9 @@ def parse_upload_file(path):
     pick = next((l for l in titles if "RECOMMENDED" in l.upper()), titles[0])
     title = re.sub(r"\s*<-.*$", "", re.sub(r"^\s*\d+[.)]\s*", "", pick)).strip()
     desc = get("DESCRIPTION")
+    gear = affiliate_block(get("GEAR"))
+    if desc and gear:   # Danish rules: the ad label comes first, in words like "Advertisement" ("Ad" is not enough)
+        desc = f"{AD_LABEL}\n\n{desc}\n\n{gear}"
     sources = [l.strip() for l in get("SOURCES").splitlines() if l.strip().startswith("http")]
     if sources:
         desc += "\n\nSources:\n" + "\n".join(sources)

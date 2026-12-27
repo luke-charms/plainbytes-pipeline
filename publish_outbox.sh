@@ -13,7 +13,7 @@ REMOTE="$(git -C "$HERE" remote get-url origin)"
 W="$(mktemp -d)"
 mkdir -p "$W/.github/workflows"
 cp "$HERE/.github/workflows/youtube-upload.yml" "$W/.github/workflows/"
-cp "$HERE/youtube_upload.py" "$W/"
+cp "$HERE/youtube_upload.py" "$HERE/affiliate_links.json" "$W/"
 if [ "${1:-}" = "--check" ]; then
   TITLE="login check $(date -u +%FT%TZ)"
   echo "check" > "$W/check_only.txt"
