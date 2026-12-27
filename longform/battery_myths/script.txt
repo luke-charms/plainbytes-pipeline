@@ -1,0 +1,191 @@
+# Format: "== section" starts a chapter, "-- beat" starts a visual beat, every other line is one narrated sentence.
+== intro
+-- open
+Your phone battery is dying a little, every single day.
+And most of what you've been told about saving it is wrong.
+-- habits
+Closing all your apps.
+Avoiding fast chargers.
+Never charging overnight.
+Draining it down to zero.
+-- promise
+Today, we check five battery myths against real tests, and against what the phone makers say themselves.
+Each one gets a verdict. Forget it. Small effect. Or, big deal.
+-- tease
+And stay for the end, because the thing that really kills batteries isn't on that list.
+It might be happening under your pillow tonight.
+
+== m1
+-- m1card
+Myth{Mith} number one. Closing your apps saves battery.
+-- swipe
+You know the move. Swipe up, then flick, flick, flick, until every app is gone.
+It feels like turning off the lights in empty rooms.
+But here's the thing. Those rooms are already dark.
+-- freeze
+When you leave an app, your phone puts it on ice.
+It stays in memory, but it's cut off from the processor.
+On recent Android phones, that freeze kicks in about ten seconds after an app goes idle in the background.
+And iPhones suspend background apps in much the same way.
+-- book
+Think of a book with a bookmark in it.
+Leaving an app keeps the bookmark in place.
+Swiping it away pulls the bookmark out, so next time, you start again from page one.
+And page one is the expensive part, because the phone has to load the whole app again.
+-- email
+A customer once emailed Apple to ask if quitting apps helps battery life.
+Apple's software chief, Craig Federighi{Federeeghee}, wrote back.
+His answer? No, and no.
+Apple's support page agrees. Only close an app if it's unresponsive.
+-- exception
+There is one exception. Some apps really do keep working in the background, like maps, or music, or an app that's just badly behaved.
+So don't guess. Open your battery settings, and look at the list.
+If one app is eating far more than its share, that's the one to deal with.
+-- m1verdict
+Verdict? Forget it. You can stop swiping.
+
+== m2
+-- m2card
+Myth{Mith} number two. Dark mode is a huge battery saver.
+-- pixels
+This one starts with something true.
+On an OLED screen, every pixel makes its own light. So a black pixel is simply switched off.
+On an older LCD screen, one big backlight shines behind the whole picture, so dark mode saves next to nothing.
+-- purdue
+But most phones have OLED now. So how much do you actually save?
+Researchers at Purdue University measured it, with six popular apps, on real phones.
+-- indoor
+At thirty to fifty percent brightness, a normal indoor setting, switching to dark mode saved between three and nine percent.
+That's it. You'd barely notice.
+-- outdoor
+Then they turned the brightness all the way up, like you would on a sunny day.
+Now dark mode saved between thirty nine and forty seven percent.
+-- lever
+Did you catch that? The big lever was never the color. It was the brightness.
+In one test, light mode at twenty percent brightness used about as much power as dark mode at fifty.
+-- slider
+So use dark mode if you like how it looks.
+But when your battery is low, drag the brightness slider down first.
+-- m2verdict
+Verdict? Small effect indoors. It only gets big in bright sun.
+
+== m3
+-- m3card
+Myth{Mith} number three. Fast charging destroys your battery.
+-- logic
+It sounds logical. Push in more power, do more damage.
+-- htx
+So the YouTube channel HTX Studio spent two years testing it, on forty phones.
+-- iphones
+Some iPhones charged slowly, at five watts. Others charged fast, at twenty.
+After five hundred cycles, the slow group had lost eleven point eight percent of its capacity.
+The fast group had lost twelve point three.
+That's a gap of just half a percent.
+-- androids
+Then they tried Android phones, with a monster charger. A hundred and twenty watts, against eighteen.
+The slow ones lost eight point eight percent. The fast ones lost eight point five.
+That's a tie. It's a small test, so don't read too much into the decimals. But nothing got destroyed.
+-- cinema
+Why not? Picture a cinema, just before the movie starts.
+When it's empty, everyone rushes in and grabs a seat.
+When it's nearly full, they have to squeeze past knees, so everything slows down.
+-- curve
+Your battery works the same way. It charges fast while it's low, and then the phone slows things down on purpose.
+Apple says its phones charge quickly up to eighty percent, then switch to a gentle trickle.
+So a bigger charger only offers more power. Your phone decides how much to take.
+-- clue
+The same test found one more thing. Phones kept between thirty and eighty percent held on to a few more points of capacity.
+Remember that clue. We'll need it.
+-- m3verdict
+Verdict? Forget it. As long as the phone doesn't get hot.
+
+== m4
+-- m4card
+Myth{Mith} number four. Charging overnight will overcharge your phone.
+-- danger
+This fear isn't silly. Overcharging a lithium battery really is dangerous.
+That's exactly why your phone has a chip whose job is to stop it.
+-- tap
+Think of a bathtub, with a tap that shuts itself off when the water reaches the top.
+On a Samsung phone, for example, charging stops at a hundred percent, and only starts again when it drops to ninety five.
+So nothing is being pumped in all night.
+-- band
+But there is a grain of truth in here.
+A full battery is like a stretched rubber band. It holds just fine, but it's under tension.
+Hours and hours at a hundred percent, night after night, does age it a little faster.
+-- hold
+So your phone has a trick for that. It learns when you wake up, waits at around eighty percent, and tops up the rest just before your alarm.
+On an iPhone it's called optimized charging. On a Samsung, it's sleep time protection.
+-- limit
+Many newer phones also let you set a hard limit, as low as eighty percent.
+Should you? If you easily make it through the day, sure.
+If you need the full battery, use the full battery. That's what you paid for.
+-- m4verdict
+Verdict? Small effect. Switch that setting on, and sleep well.
+
+== m5
+-- m5card
+Myth{Mith} number five. Always drain it to zero before you charge.
+-- nineties
+This used to be good advice, back in the nineteen nineties.
+Old nickel batteries could seem to forget part of their capacity if you kept topping them up.
+-- nomemory
+But your phone runs on lithium, and lithium has no memory like that.
+Apple puts it plainly. Charge whenever you want. There's no need to run it down first.
+-- cycles
+And draining it is actually the worst habit on this list.
+Battery University estimates that a cell drained completely, every time, lasts about three hundred cycles before it's badly worn.
+Use only forty percent before you plug in, and it lasts about a thousand.
+-- maths
+Now, those are smaller cycles, so let's be fair, and do the math.
+Three hundred full drains gives you three hundred batteries' worth of power.
+A thousand smaller ones gives you four hundred. That's a third more, from the same battery.
+-- topup
+And no, topping up at lunch doesn't waste a charge.
+Two half charges count as one cycle, not two.
+-- m5verdict
+Verdict? This one is a big deal. The myth itself is what wears your battery out.
+
+== heat
+-- killer
+So if it isn't your apps, and it isn't your charger, what's really killing your battery?
+Heat.
+-- storage
+Look at what happens to two batteries left alone for one year.
+This one was kept at room temperature, a bit under half full. It still holds ninety six percent.
+This one was kept full, at forty degrees Celsius. That's a hundred and four Fahrenheit.
+It's down to sixty five.
+Nobody even used it.
+-- apple35
+Apple warns that anything above thirty five degrees, or ninety five Fahrenheit, can shrink your battery for good.
+-- clues
+Now the clues fit together.
+Fast charging is fine, until the phone gets hot.
+Charging overnight is fine, unless it's buried under your pillow.
+And being full is fine. But full and hot, at the same time, is the worst combination there is.
+-- wireless
+Wireless charging adds a little heat too.
+In a British lab test, a phone on a cable stayed below twenty seven degrees. On a wireless pad, it reached about thirty.
+And when it was placed off center, it stayed that warm for more than two hours.
+That's not dangerous. But it's a good reason to line it up properly.
+-- places
+The real danger zones are the car dashboard, a sunny window, and a long gaming session while you're plugged in.
+
+== fix
+-- three
+So here's everything you actually need to do.
+-- fix1
+One. Keep it cool. If it feels hot while it's charging, take the case off, and get it out of the sun.
+-- fix2
+Two. Switch on optimized charging, or set a limit, and then forget about it.
+-- fix3
+Three. Plug in whenever it suits you, and try not to live down at zero.
+-- board
+That's the whole list. No swiping, no rituals, no fear of the fast charger.
+-- lifespan
+Apple says the iPhone fifteen is designed to keep eighty percent of its capacity after a thousand full cycles.
+For a lot of people, that's around three years of daily charging. So treat it decently, and it'll be fine.
+-- outro
+So tonight, plug it in, leave it on the nightstand, not under the pillow, and stop worrying about it.
+Which of these five did you believe? Tell us in the comments. The sources are in the description.
+This was PlainBytes. Tech, explained simply.

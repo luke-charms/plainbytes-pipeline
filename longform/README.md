@@ -1,0 +1,19 @@
+# Long-form videos (1920x1080, about 8 minutes)
+
+Everything runs offline and free. Run from the repo root:
+
+```bash
+LONG=1 bash setup.sh                                    # once per machine
+V=longform/battery_myths; W=work/battery_myths          # keep W out of git
+./venv_v1/bin/python longform/tts_long.py $V/script.txt $W --voice supertonic:9
+node longform/render.js $V $W frames 3 60 200           # preview stills in $W/prev
+node longform/render.js $V $W full 4                    # about 3.5 minutes on 4 cores
+./venv_v1/bin/python longform/sound_long.py $W $W/final.mp4
+```
+
+- `script.txt` holds the narration: `== section`, `-- beat`, one sentence per line. `Word{sounds like}` fixes a pronunciation (`Myth{Mith}`) without changing the subtitles.
+- `scenes.js` draws each beat. Timing comes from the narration (`cues.json`), so changing the voice or script re-syncs the picture.
+- Voices: `supertonic:0-4` female, `supertonic:5-9` male, `kokoro:3 --speed 1.0` is the daily Shorts voice.
+- `sound_long.py` prints the chapter times and writes `subtitles.srt`. Copy new chapter times into the upload text.
+- Supertonic 3 weights use the OpenRAIL-M licence: commercial use is allowed, and the narration must be disclosed as AI-generated.
+- Nothing here publishes. Only a push to the `outbox` branch uploads to YouTube.

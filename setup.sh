@@ -13,6 +13,14 @@ if [ ! -d kokoro-multi-lang-v1_0 ]; then
   curl -sSL -m 300 -o kokoro_v1.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2
   tar xjf kokoro_v1.tar.bz2 && rm kokoro_v1.tar.bz2
 fi
+if [ "${LONG:-0}" = "1" ]; then   # long-form videos (longform/README.md): Supertonic 3 voice, and librosa for resampling Kokoro
+  ./venv_v1/bin/pip install -q librosa 2>&1 | grep -v WARNING || true
+  S=sherpa-onnx-supertonic-3-tts-int8-2026-05-11
+  if [ ! -d $S ]; then
+    curl -sSL -m 300 -o supertonic.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$S.tar.bz2
+    tar xjf supertonic.tar.bz2 && rm supertonic.tar.bz2
+  fi
+fi
 if [ "${OLD:-0}" = "1" ] && [ ! -d kokoro-en-v0_19 ]; then
   pip install -q --break-system-packages "sherpa-onnx==1.10.46" 2>&1 | grep -v WARNING || true
   curl -sSL -m 300 -o kokoro.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-en-v0_19.tar.bz2

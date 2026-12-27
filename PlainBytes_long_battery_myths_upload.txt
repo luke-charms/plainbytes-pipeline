@@ -1,0 +1,49 @@
+===== TITLE (pick one) =====
+1. 5 Phone Battery Myths, Tested (And What Really Kills It)   <- RECOMMENDED
+2. Stop Doing This to Your Phone Battery: 5 Myths Checked
+3. What Actually Kills Your Phone Battery
+
+===== DESCRIPTION =====
+Closing your apps, avoiding fast chargers, never charging overnight: most phone battery advice is wrong. We check five popular myths against published tests and what Apple, Google and Samsung say themselves, then look at the one thing that really wears a battery out.
+
+0:00 Most battery advice is wrong
+0:31 Myth 1: Closing apps saves battery
+1:47 Myth 2: Dark mode saves a lot
+2:53 Myth 3: Fast charging ruins it
+4:18 Myth 4: Overnight charging
+5:27 Myth 5: Drain it to zero
+6:29 What really kills your battery
+7:37 3 things to do instead
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Battery #TechMyths #Smartphone
+
+===== TAGS =====
+phone battery myths, battery health, how to make phone battery last longer, does closing apps save battery, does dark mode save battery, is fast charging bad, charging phone overnight, should you drain your battery, iPhone battery health, Android battery, optimized battery charging, lithium-ion battery, tech myths, tech explained, PlainBytes
+
+===== PINNED COMMENT =====
+Which of these five did you believe? And which tech myth should we check next?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: long video (16:9)
+Subtitles: upload subtitles.srt (English)
+Thumbnail: thumbnail_A.jpg, test against thumbnail_B.jpg
+
+===== SOURCES =====
+https://support.apple.com/109359 (Apple: close an app only if it's unresponsive)
+https://www.macrumors.com/2016/03/10/force-quitting-apps-doesnt-help-battery/ (Craig Federighi: "No and no")
+https://source.android.com/docs/core/perf/cached-apps-freezer (Android freezes cached apps after 10 seconds)
+https://www.purdue.edu/newsroom/releases/2021/Q3/dark-mode-may-not-save-your-phones-battery-life-as-much-as-you-think,-but-there-are-a-few-silver-linings.html (dark mode savings)
+https://www.iphoneincanada.ca/2025/11/08/they-tested-40-phones-for-2-years-the-fast-charging-debate-is-finally-over/ (HTX Studio test results)
+https://www.notebookcheck.net/Long-term-battery-test-Does-fast-charging-actually-harm-smartphone-battery-life.1158534.0.html (HTX Studio, 30 to 80% group)
+https://www.apple.com/batteries/why-lithium-ion (charge whenever you want; fast to 80%, then trickle)
+https://support.apple.com/108055 (Optimized Battery Charging and charge limit)
+https://www.samsung.com/uk/support/galaxy-battery/battery-protection-tips/ (stops at 100%, restarts at 95%; sleep time protection)
+https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries (cycle life and storage tables)
+https://www.apple.com/batteries/maximizing-performance/ (35°C / 95°F limit)
+https://www.eurekalert.org/news-releases/633957 (University of Warwick wireless charging test)
+https://www.apple.com/batteries/service-and-recycling/ (iPhone 15: 80% after 1,000 cycles)
