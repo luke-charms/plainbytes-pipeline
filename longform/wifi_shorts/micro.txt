@@ -1,0 +1,15 @@
+== micro
+-- hook_micro
+Your microwave can kill your Wi-Fi.
+-- same
+It runs on almost the same frequency as 2.4{two point four} gigahertz Wi-Fi.
+-- leak
+A tiny bit leaks out. Too little to hurt you, but your router hears a foghorn.
+-- zero
+In a university test on an older network, the data rate dropped to zero.
+-- quarter
+Even 25{twenty five} meters away, it was down by a quarter.
+-- fix
+So keep your router out of the kitchen, and use 5{five} gigahertz when you're close to it.
+-- cta
+We checked five Wi-Fi myths. Tap our name for the full video.

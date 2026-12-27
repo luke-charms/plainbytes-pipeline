@@ -1,0 +1,17 @@
+== router
+-- hook_router
+Don't put your Wi-Fi router here.
+-- bulb
+Your router is like a light bulb. It shines in every direction.
+-- corner
+In a corner by the window, half of it lights up the street.
+-- walls
+Brick walls block it. So do metal, glass, and even water.
+-- tank
+So yes, the fish tank is a bad neighbor.
+-- best
+Put it in the middle of your home, up high, and out in the open.
+-- free
+It costs nothing, so try it before you pay for a faster plan.
+-- cta
+We checked five Wi-Fi myths. Tap our name for the full video.

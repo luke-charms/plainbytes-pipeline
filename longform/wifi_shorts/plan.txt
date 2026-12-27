@@ -1,0 +1,17 @@
+== plan
+-- hook_plan
+Stop paying for faster internet. Test this first.
+-- seven
+The Wall Street Journal had 7{seven} streams playing at once, on a 150{hundred and fifty} megabit plan.
+-- eight
+They used about 8{eight}, on average.
+-- needs
+Netflix recommends just 15{fifteen} for 4K{four K}.
+-- test
+So run a speed test next to your router. Then run it where it feels slow.
+-- far
+Fast here, slow there? That's your Wi-Fi, and a bigger plan won't fix it.
+-- both
+Slow in both places? Now call your provider.
+-- cta
+We checked five Wi-Fi myths. Tap our name for the full video.

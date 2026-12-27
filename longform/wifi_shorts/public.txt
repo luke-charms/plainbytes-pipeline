@@ -1,0 +1,15 @@
+== public
+-- hook_public
+Is public Wi-Fi still dangerous?
+-- postcard
+Fifteen years ago, your data traveled like a postcard. Anyone along the way could read it.
+-- sealed
+Today, almost all of it travels in a sealed envelope. That's the S in https{H T T P S}.
+-- ftc
+Even America's consumer watchdog says public Wi-Fi is usually safe.
+-- catch
+But here's the catch. A scam site can have the same little lock.
+-- check
+So before you log in, check the address, not just the lock.
+-- cta
+We checked five Wi-Fi myths. Tap our name for the full video.

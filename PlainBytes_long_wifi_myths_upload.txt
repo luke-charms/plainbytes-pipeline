@@ -1,0 +1,55 @@
+===== TITLE (pick one) =====
+1. 5 Wi-Fi Myths, Checked (And What Really Slows You Down)   <- RECOMMENDED
+2. Your Wi-Fi Is Slow, and It's Probably Not Your Plan
+3. Stop Paying for Faster Internet: 5 Wi-Fi Myths Checked
+
+===== DESCRIPTION =====
+Full bars, a faster plan, 5 GHz, a hidden network name, "never use public Wi-Fi": most Wi-Fi advice is wrong or out of date. We check five popular myths against published measurements and what Apple, Intel, Netflix and the FTC say, then look at the one thing that really slows most homes down. Fixing it is free.
+
+0:00 You're blaming the wrong thing
+0:47 Myth 1: Full bars mean fast internet
+1:38 Myth 2: A faster plan fixes slow Wi-Fi
+2:59 Myth 3: 5 GHz is always better
+4:04 Myth 4: Hiding your network name
+5:07 Myth 5: Public Wi-Fi and hackers
+6:00 What really slows your Wi-Fi
+6:58 3 things to do instead
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#WiFi #TechMyths #Internet
+
+===== GEAR =====
+ethernet_cable
+
+===== TAGS =====
+wifi myths, slow wifi fix, why is my wifi so slow, how to make wifi faster, best place for router, 2.4 ghz vs 5 ghz, 6 ghz wifi, is public wifi safe, hide wifi network name, do I need faster internet, microwave wifi interference, mesh wifi, home wifi tips, tech myths, tech explained, PlainBytes
+
+===== PINNED COMMENT =====
+Where does your router live right now? Be honest.
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: long video (16:9)
+Subtitles: upload subtitles.srt (English)
+Thumbnail: thumbnail_A.jpg, test against thumbnail_B.jpg
+
+===== SOURCES =====
+https://boingboing.net/2005/11/08/wifi-isnt-short-for.html (Phil Belanger on the name Wi-Fi)
+https://benton.org/headlines/truth-about-faster-internet-it%E2%80%99s-not-worth-it-just-streaming (Wall Street Journal test, 53 journalists)
+https://tech.slashdot.org/story/19/08/20/1450204/the-truth-about-faster-internet-its-not-worth-it (WSJ figures: seven streams, 8.1 Mbps)
+https://news.uchicago.edu/story/do-pricier-faster-internet-plans-improve-streaming-video-quality (University of Chicago on the same study)
+https://help.netflix.com/en/node/306 (recommended speeds)
+https://www.intel.com/content/www/us/en/products/docs/wireless/2-4-vs-5ghz.html (2.4 vs 5 GHz)
+https://support.google.com/googlehome/answer/6293481?hl=en (band ranges)
+https://support.microsoft.com/sk-sk/windows/experience/connectivity-networking/wi-fi-and-your-home-layout (bands, interference, placement)
+https://support.apple.com/102766 (router settings, hidden networks, WPA3)
+https://support.apple.com/guide/security/sec31e483abf/web (hidden networks and probe requests)
+https://www.kaspersky.com/blog/hidden-ssid-dangers-wifi-security-explained/56449/ (hidden names, Hamburg study)
+https://security.googleblog.com/2025/10 (HTTPS in Chrome)
+https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know (public Wi-Fi)
+https://ofcom.org.uk/phones-and-broadband/coverage-and-speeds/improving-your-wifi-experience (what blocks Wi-Fi, mesh)
+https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm (microwave ovens)
+https://cspages.ucalgary.ca/~cwill/papers/2010/Aniket-Networking2010.pdf (University of Calgary interference test)
