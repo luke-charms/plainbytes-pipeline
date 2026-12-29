@@ -1,0 +1,174 @@
+# Format: "== section" starts a chapter, "-- beat" starts a visual beat, every other line is one narrated sentence.
+== intro
+-- open
+Your phone used to be fast. Now it thinks before it does anything.
+And most of the tricks people use to fix that do nothing at all.
+-- habits
+Installing a cleaner app.
+Wishing for more memory.
+Restarting it every single day.
+Blaming the latest update.
+-- promise
+Today, we check five slow phone myths against lab data, and against what Apple, Google and Samsung say themselves.
+Each one gets a verdict. Forget it. Small effect. Or, big deal.
+-- tease
+And stay for the end, because one worn out part can make your whole phone slow.
+It isn't the processor. And it can be replaced.
+
+== m1
+-- m1card
+Myth{Mith} number one. A cleaner app will speed up your phone.
+-- pitch
+You've seen the ads. Your phone has two thousand junk files. Tap here to boost.
+It feels like tidying your room. So does it work?
+-- digit
+The tech site Digit tried three popular cleaners on a loaded Android phone, back in twenty sixteen.
+The best one raised the speed score by about three percent.
+You'd never feel that. And Digit found that the tools already built into Android do the same job.
+-- fridge
+Here's why. Your phone keeps recent files close by on purpose, like milk in the fridge.
+Empty the fridge, and yes, it looks clean. But now you walk to the shop every time you want coffee.
+-- pc
+A German consumer site, Mobilsicher, looked into these apps too. Its answer was that most of their cleaning was invented for old computers, and phones simply don't need it.
+And the button that promises to cool your processor? They call that implausible.
+-- fake
+And some cleaners make things worse.
+In twenty twenty two, the security company McAfee found thirteen cleaner apps on Google's own store that were really adware.
+They started by themselves, showed ads all day, and changed their icon so you couldn't find them.
+Several of them had more than a million installs.
+-- m1verdict
+Verdict? Forget it. If you have a cleaner app, the best thing to clean is the cleaner.
+
+== m2
+-- m2card
+Myth{Mith} number two. More memory makes your phone faster.
+-- desk
+Think of memory, or RAM{ram}, as your desk.
+A bigger desk lets you keep more things open. It doesn't make you write any faster.
+-- games
+The site Android Authority showed this nicely. They opened heavy games, one after another, until the phone had to close one.
+A phone with twelve gigabytes kept all ten games open.
+An older one, with four gigabytes, managed three.
+-- reload
+So with too little memory, your apps start from scratch each time you come back.
+That does feel slow. But once nothing gets thrown off the desk, extra space just sits there.
+-- wasted
+And if your phone says its memory is nearly full? Good. That's the plan.
+Google's own guide for developers says it in four words. Free memory is wasted memory.
+-- enough
+So how much is enough? Android Authority suggests at least eight gigabytes for most people.
+Above that, you're mostly paying for a bigger number.
+-- m2verdict
+Verdict? Small effect. It matters if you have very little, and then it stops mattering.
+
+== m3
+-- m3card
+Myth{Mith} number three. You should restart your phone every day.
+-- itworks
+Now, turning it off and on again isn't nonsense.
+Samsung says a restart clears temporary files, refreshes the system, and fixes small glitches.
+-- whiteboard
+Think of a whiteboard at the end of a long meeting. A restart wipes it clean.
+But tomorrow there's another meeting, and it fills up again.
+-- how
+So it's a fix for a bad day, not a daily vitamin.
+Engadget looked into it this year, and found no required schedule. The usual advice is once a week, at most.
+-- threedays
+Your phone may even do it without asking. iPhones and Google's Pixels restart themselves after three days without being touched.
+That's not about speed, though. It locks your data more tightly, in case the phone falls into the wrong hands.
+-- auto
+If you'd rather not think about it, a Samsung phone can do it for you, at night, while you sleep.
+Look for auto restart, in the device care settings.
+-- m3verdict
+Verdict? Small effect. Great when something is stuck. Pointless as a daily ritual.
+
+== m4
+-- m4card
+Myth{Mith} number four. Storage only matters when it's completely full.
+-- almost
+You have two gigabytes left, so you're fine. Right?
+-- google
+Google says a phone can start having problems when less than ten percent of its storage is free.
+On a phone with a hundred and twenty eight gigabytes, that's about thirteen.
+-- library
+Think of a library. When there's plenty of space, a new book goes onto one shelf.
+When it's packed, you tear the book into pieces, and squeeze the pages in wherever there's a gap.
+Now try to read it.
+-- study
+Researchers in South Korea saw exactly that. They looked inside fourteen used Android phones.
+Up to a third of the files were in pieces.
+-- twitter
+Then they tidied up a phone, used it normally for a week, and timed how long it took to open Twitter.
+With the storage seventy percent full, it took one point six times as long.
+At ninety percent full, it took about twice as long.
+-- chrome
+A second study, two years later, found the same thing with Chrome.
+On a phone with a messy, well used storage, it took seventy nine percent longer to open.
+-- fair
+That test is from twenty seventeen, and newer phones handle this better. But the advice hasn't changed.
+Even Apple tells you to keep some space free.
+-- m4verdict
+Verdict? This one is a big deal. Leave your phone some room to breathe.
+
+== m5
+-- m5card
+Myth{Mith} number five. Updates slow down old phones, so you'll buy a new one.
+-- suspicion
+Everyone has felt this one. The new model comes out, and suddenly yours feels ancient.
+-- ul
+So the benchmark company behind 3DMark{three D mark} went through more than a hundred thousand speed tests, from seven iPhone models.
+Across three big updates, graphics speed stayed the same.
+The processor scores dropped a tiny bit. So little that you wouldn't notice.
+-- feel
+So why does it feel slower? The same company had a few ideas.
+New features need more power. New apps are built for newer phones. And simply knowing that a faster phone exists makes yours feel old.
+-- twist
+Case closed? Not quite.
+Just two months later, another benchmark maker looked at the iPhone six S, and found something strange.
+After one small update, some of those phones were suddenly much slower than others. Same model. Same software.
+-- fine
+Apple confirmed it, and apologized. The update was slowing some phones down, and nobody had been told.
+In twenty twenty, France fined Apple twenty five million euros for keeping quiet about it.
+-- why
+But look at which phones it was. It wasn't all the old ones.
+It was the ones with a worn out battery.
+-- m5verdict
+Verdict on updates? Forget it. Install them. The real story is the battery.
+
+== slow
+-- killer
+And that's the part we promised you.
+An old battery can make your whole phone slow.
+-- shower
+Think of a shower, in a house with weak water pressure.
+It's fine, until somebody turns on the kitchen tap.
+-- peak
+When you open a big app, the processor suddenly asks for a lot of power.
+A tired battery can't always deliver it. And without help, the phone would simply switch off.
+-- manage
+So iPhones hold the processor back, to stop that from happening.
+Apple lists the side effects itself. Apps take longer to open, and scrolling gets less smooth.
+-- cure
+And here's the good news. Apple also says that a new battery can restore full performance.
+That's a lot cheaper than a new phone.
+-- slowverdict
+Verdict on a worn out battery? Big deal. And you can fix it.
+
+== fix
+-- three
+So here's everything you actually need to do.
+-- fix1
+One. Free up space. Aim for ten percent. Start with old videos, they're the biggest.
+-- fix2
+Two. Check your battery. On an iPhone, open settings, then battery, then battery health.
+-- fix3
+Three. Update, and restart when it acts up. And delete that cleaner app.
+-- free
+Two more things that cost nothing. Low power mode slows an iPhone down on purpose, so check that you didn't leave it on.
+And if your phone is very hot, or very cold, let it recover first. That slows it down too.
+-- board
+That's the whole list. No boosters, no daily rituals, and no new phone just yet.
+-- outro
+So before you spend a thousand on a new one, look at the storage, and look at the battery.
+Which of these five did you believe? Tell us in the comments. The sources are in the description.
+This was PlainBytes. Tech, explained simply.

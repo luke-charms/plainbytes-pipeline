@@ -1,0 +1,31 @@
+===== TITLE (pick one) =====
+1. Your phone is slow because it's nearly full   <- RECOMMENDED (on-screen hook)
+2. Keep 10% of your phone's storage free
+3. Why a full phone gets slow
+
+===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
+Google says a phone can start having problems when less than 10% of its storage is free. One reason: a nearly full phone has to split new files into pieces. In a 2017 study on older Android phones, Twitter took about twice as long to open at 90% full, one week after a clean-up.
+
+Full video, Why Your Phone Got Slow: https://www.youtube.com/watch?v=hyyZtXKl5NQ
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #Android #PhoneTips
+
+===== TAGS =====
+phone storage full, slow phone fix, why is my phone so slow, free up phone storage, android storage, iphone storage, phone myths, tech tips, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+How much free space does your phone have right now?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+
+===== SOURCES =====
+https://support.google.com/android/answer/7667018?hl=en
+https://usenix.org/system/files/conference/atc17/atc17-hahn.pdf

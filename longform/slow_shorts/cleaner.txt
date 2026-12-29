@@ -1,0 +1,15 @@
+== cleaner
+-- hook_cleaner
+Delete the cleaner app on your phone.
+-- three
+The site Digit tested three of them. The best one raised the speed score by about three percent.
+-- fridge
+Your phone keeps files close by on purpose, like milk in the fridge.
+-- shop
+Empty the fridge, and you walk to the shop for every coffee.
+-- fake
+And in twenty twenty two, McAfee found thirteen cleaners on Google's store that were really adware.
+-- builtin
+Need space? Use the tools already in your settings.
+-- cta
+We checked five slow phone myths. Tap our name for the full video.

@@ -45,3 +45,4 @@ node longform/render.js $V $W full 4                    # about 3.5 minutes on 4
   up to three item keys from `affiliate_links.json`, one per line, that truly fit the video. The uploader puts the advertisement label first
   and the links above the sources. Items with an empty `url` are skipped, and with no links the description is unchanged.
   Never write prices, or claim that we tested or recommend a product. Check with `python3 youtube_upload.py x.mp4 FILE --dry-run`.
+- Channel trailer: GitHub's timer for `channel-trailer.yml` can run many hours late (seen 28 Dec 2026). A scheduled Claude task, "PlainBytes channel page check" (Mon + Thu 16:06), starts the same workflow by hand and checks the result.

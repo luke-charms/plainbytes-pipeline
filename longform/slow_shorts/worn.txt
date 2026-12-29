@@ -1,0 +1,17 @@
+== worn
+-- hook_worn
+Your phone isn't old. Its battery is.
+-- burst
+When you open a big app, the processor suddenly asks for a lot of power.
+-- tired
+A tired battery can't always deliver it.
+-- brake
+So an iPhone may slow itself down, to stop it from switching off.
+-- list
+Apple says apps then take longer to open, and scrolling gets less smooth.
+-- check
+Look in settings, then battery, then battery health.
+-- new
+A new battery can bring the full speed back, for a lot less than a new phone.
+-- cta
+We checked five slow phone myths. Tap our name for the full video.

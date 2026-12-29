@@ -1,0 +1,15 @@
+== full
+-- hook_full
+Your phone is slow because it's nearly full.
+-- ten
+Google says problems can start when less than ten percent is free.
+-- book
+A nearly full phone tears new files into pieces, to fit them into the gaps.
+-- twitter
+In a twenty seventeen study, researchers filled a phone to ninety percent. A week later, Twitter took about twice as long to open.
+-- newer
+Newer phones handle this better, but the advice is the same.
+-- videos
+So start with your old videos. They're the biggest.
+-- cta
+We checked five slow phone myths. Tap our name for the full video.

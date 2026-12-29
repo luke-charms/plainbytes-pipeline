@@ -1,0 +1,51 @@
+===== TITLE (pick one) =====
+1. Why Your Phone Got Slow: 5 Myths, Checked   <- RECOMMENDED
+2. Your Phone Isn't Old. Its Battery Is. (5 Slow Phone Myths)
+3. Delete Your Cleaner App: 5 Slow Phone Myths Checked
+
+===== DESCRIPTION =====
+Cleaner apps, more RAM, a restart every day, blaming the update: most slow phone advice does very little. We check five popular myths against published tests and what Apple, Google and Samsung say, then look at the one worn out part that can make a whole phone slow. It can be replaced.
+
+0:00 Your phone used to be fast
+0:33 Myth 1: Cleaner apps speed it up
+1:50 Myth 2: More memory makes it faster
+2:48 Myth 3: Restart it every day
+3:46 Myth 4: Storage only matters when it's full
+4:58 Myth 5: Updates slow down old phones
+6:14 What really makes a phone slow
+6:56 3 things to do instead
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#SlowPhone #TechMyths #PhoneTips
+
+===== TAGS =====
+why is my phone so slow, slow phone fix, how to make phone faster, speed up android phone, speed up iphone, phone cleaner apps, do cleaner apps work, how much ram do I need, restart phone every day, phone storage full, apple slows down iphones, iphone battery health, battery replacement, phone myths, tech myths, tech explained, PlainBytes
+
+===== PINNED COMMENT =====
+Which of these five did you believe?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: long video (16:9)
+Subtitles: upload subtitles.srt (English)
+Thumbnail: thumbnail_A.jpg, test against thumbnail_B.jpg
+
+===== SOURCES =====
+https://www.digit.in/features/mobile-phones/tested-do-memory-cleaning-apps-really-work-30612.html (cleaner apps test, 2016)
+https://www.thestar.com.my/tech/tech-news/2018/02/04/smartphone-optimization-apps-barely-do-anything-experts-say (Mobilsicher on cleaner apps)
+https://www.mcafee.com/blogs/other-blogs/mcafee-labs/new-hiddenads-malware-that-runs-automatically-and-hides-on-google-play-1m-users-affected/ (13 adware cleaners, 2022)
+https://www.androidauthority.com/how-much-ram-do-i-need-phone-3086661/ (RAM test)
+https://developer.android.com/topic/performance/memory-management (free memory is wasted memory)
+https://www.engadget.com/2222566/benefits-restarting-phone-more-often (restarting, 2026)
+https://support.google.com/android/answer/7667018?hl=en (10% free storage)
+https://usenix.org/system/files/conference/atc17/atc17-hahn.pdf (file fragmentation, 14 used phones, 2017)
+https://dgist.elsevierpure.com/en/publications/file-fragmentation-in-mobile-devices-measurement-evaluation-and-t-2/ (Chrome launch test, 2019)
+https://support.apple.com/102598 (slow iPhone: storage, Low Power Mode, temperature)
+https://benchmarks.ul.com/en/news/is-it-true-that-iphones-get-slower-over-time (100,000 benchmark results, 2017)
+https://www.geekbench.com/blog/2017/12/iphone-performance-and-battery-age/ (iPhone 6s results, 2017)
+https://techcrunch.com/2017/12/28/apple-apologizes-for-not-being-clearer-about-slowing-down-iphones-with-older-batteries (Apple's apology)
+https://techcrunch.com/2020/02/07/apple-fined-27-million-for-throttling-old-iphones-without-telling-users (French fine)
+https://support.apple.com/en-sa/101575 (iPhone battery and performance)
