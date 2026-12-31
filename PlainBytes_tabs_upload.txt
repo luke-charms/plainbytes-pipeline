@@ -1,0 +1,29 @@
+===== TITLE (pick one) =====
+1. Inactive tabs aren't eating your memory   <- RECOMMENDED (on-screen hook)
+2. Why 40 open tabs aren't a problem
+3. Chrome puts your tabs to sleep
+
+===== DESCRIPTION =====
+Your inactive tabs aren't eating your memory.
+
+With Chrome's Memory Saver on, tabs you aren't using are put to sleep: the tab stays in your tab strip, but its page is unloaded and the memory is freed for other things. When you click it, the page reloads. Tabs you are actively using stay awake.
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #Chrome #TechTips
+
+===== TAGS =====
+chrome memory saver, too many tabs, chrome tabs memory, browser tabs ram, speed up chrome, chrome tips, tech myths, tech tips, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+How many tabs do you have open right now? Be honest.
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+
+===== SOURCES =====
+https://blog.google/products/chrome/new-chrome-features-to-save-battery-and-make-browsing-smoother/
+https://developer.chrome.com/blog/tab-discarding/

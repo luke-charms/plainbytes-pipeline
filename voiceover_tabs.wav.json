@@ -1,0 +1,38 @@
+{
+ "starts": [
+  0.0,
+  2.166,
+  4.221,
+  9.443,
+  12.215,
+  14.691,
+  17.941,
+  19.886,
+  21.903,
+  23.726
+ ],
+ "ends": [
+  2.006,
+  4.061,
+  9.283,
+  12.055,
+  14.531,
+  17.781,
+  19.726,
+  21.743,
+  23.566,
+  24.783
+ ],
+ "lines": [
+  "Your inactive tabs aren't eating your memory.",
+  "Chrome's Memory Saver puts them to sleep.",
+  "The tab stays on your screen, but the page is unloaded, and the memory goes back to your computer.",
+  "It's like a shop switching off the lights in empty rooms.",
+  "Click the tab, and the page reloads in a moment.",
+  "Your scroll spot and typed text are usually restored too.",
+  "Tabs you're actually using stay awake.",
+  "So next time you see forty tabs, don't panic.",
+  "They're asleep, not eating your memory.",
+  "Follow PlainBytes."
+ ]
+}

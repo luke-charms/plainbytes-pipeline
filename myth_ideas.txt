@@ -1,6 +1,5 @@
 # PlainBytes myth backlog (RETUNE, 15 Dec 2026). Format: hook claim | the true fact to verify with a source.
 # Use one when nothing trending fits. Move used lines to the bottom with "USED <date>". Verify every fact before scripting.
-Your browser tabs aren't all eating your memory | browsers put background tabs to sleep (Chrome Memory Saver)
 Charging your phone in airplane mode barely helps | the time saved is small; find a published test
 Bluetooth version numbers don't mean better sound | the codec and the headphones decide
 A higher refresh rate isn't always on | adaptive screens drop to save power
@@ -32,3 +31,4 @@ USED 2026-12-25: Five bars don't mean fast internet | bars show signal strength,
 
 USED 2026-12-26: Deleting a file doesn't erase it | OS forgets the file's location, data stays until overwritten; SSD TRIM varies; EFF https://ssd.eff.org/module/how-delete-your-data-securely-windows ; CISA https://us-cert.cisa.gov/ncas/tips/ST05-011
 USED 2026-12-27: Fast charging doesn't fry your battery | charges fastest at low %, then tapers; heat is the real threat; Apple https://www.apple.com/batteries/maximizing-performance/
+USED 2026-12-31: Your browser tabs aren't all eating your memory | Chrome Memory Saver unloads inactive tabs; https://blog.google/products/chrome/new-chrome-features-to-save-battery-and-make-browsing-smoother/

@@ -1,0 +1,10 @@
+Your inactive tabs aren't eating your memory.
+Chrome's Memory Saver puts them to sleep.
+The tab stays on your screen, but the page is unloaded, and the memory goes back to your computer.
+It's like a shop switching off the lights in empty rooms.
+Click the tab, and the page reloads in a moment.
+Your scroll spot and typed text are usually restored too.
+Tabs you're actually using stay awake.
+So next time you see forty tabs, don't panic.
+They're asleep, not eating your memory.
+Follow PlainBytes.
