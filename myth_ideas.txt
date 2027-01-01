@@ -1,7 +1,7 @@
 # PlainBytes myth backlog (RETUNE, 15 Dec 2026). Format: hook claim | the true fact to verify with a source.
 # Use one when nothing trending fits. Move used lines to the bottom with "USED <date>". Verify every fact before scripting.
 Charging your phone in airplane mode barely helps | the time saved is small; find a published test
-Bluetooth version numbers don't mean better sound | the codec and the headphones decide
+USED 2027-01-01: Bluetooth version numbers don't mean better sound | the codec and the headphones decide
 A higher refresh rate isn't always on | adaptive screens drop to save power
 Emoji look different on every phone | each company draws its own from a shared code
 USB-C cables aren't all the same | same plug, very different power and data limits

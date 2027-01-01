@@ -1,0 +1,29 @@
+===== TITLE (pick one) =====
+1. Bluetooth 5.3 doesn't mean better sound   <- RECOMMENDED (on-screen hook)
+2. Why your Bluetooth version doesn't matter
+3. The codec decides your Bluetooth sound
+
+===== DESCRIPTION =====
+Bluetooth 5.3 doesn't mean better sound.
+
+The Bluetooth version adds range and features, but the audio codec is what shapes sound quality. Your phone and headphones must both support the same codec, or they fall back to the basic SBC codec that every device has.
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #Bluetooth #TechMyths
+
+===== TAGS =====
+bluetooth codec, bluetooth 5.3, bluetooth version, bluetooth sound quality, SBC AAC LDAC, wireless headphones, bluetooth headphones, tech myths, tech tips, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Do you know which Bluetooth codec your headphones use? Tell me your model and I'll tell you what to look for.
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+
+===== SOURCES =====
+https://www.yahoo.com/tech/best-bluetooth-codecs-aptx-aac-155722904.html
+https://hardwired.pbtech.co.nz/article/2684/bluetooth-versions-explained

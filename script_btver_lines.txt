@@ -1,0 +1,11 @@
+Bluetooth 5.3 doesn't mean better sound.
+The version number isn't what decides your audio quality.
+The codec does.
+It's how your phone squeezes music into a wireless signal.
+Your phone and headphones must both support the same one.
+If they don't, they fall back to S-B-C{ess bee see}, the basic codec every device has.
+So brand new Bluetooth can still sound basic.
+Version numbers add range and features.
+Codecs shape the sound.
+So next time a box shouts Bluetooth 5.3, check the codec instead.
+Follow PlainBytes.
