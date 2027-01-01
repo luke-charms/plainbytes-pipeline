@@ -1,7 +1,7 @@
-Your inactive tabs aren't eating your memory.
+Bluetooth 5.3 doesn't mean better sound.
 
-With Chrome's Memory Saver on, tabs you aren't using are put to sleep: the tab stays in your tab strip, but its page is unloaded and the memory is freed for other things. When you click it, the page reloads. Tabs you are actively using stay awake.
+The Bluetooth version adds range and features, but the audio codec is what shapes sound quality. Your phone and headphones must both support the same codec, or they fall back to the basic SBC codec that every device has.
 
 Subscribe to PlainBytes for tech explained simply.
 Visuals and narration in this video are AI-generated.
-#Shorts #Chrome #TechTips
+#Shorts #Bluetooth #TechMyths
