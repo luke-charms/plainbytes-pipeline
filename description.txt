@@ -1,7 +1,7 @@
-Bluetooth 5.3 doesn't mean better sound.
+Your 120Hz screen isn't always 120Hz.
 
-The Bluetooth version adds range and features, but the audio codec is what shapes sound quality. Your phone and headphones must both support the same codec, or they fall back to the basic SBC codec that every device has.
+Adaptive-refresh screens like Apple's ProMotion change their refresh rate on the fly, anywhere from 10Hz to 120Hz. They run fast when you scroll and slow down on still content, which saves battery.
 
 Subscribe to PlainBytes for tech explained simply.
 Visuals and narration in this video are AI-generated.
-#Shorts #Bluetooth #TechMyths
+#Shorts #Display #TechMyths

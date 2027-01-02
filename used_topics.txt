@@ -65,3 +65,4 @@ Shorts from it: delete the cleaner app (2027-01-04), worn out battery slows the 
 RESERVED for coming long videos (daily Shorts: don't use): phone listening for ads, tracking, VPN; rice, waterproof, screen protectors, cold; AI chatbots remembering, looking things up, detectors; camera zoom, night mode, portrait mode; laptop battery, antivirus, fans
 Myth: inactive tabs aren't eating your memory (published 2026-12-31)
 Myth: Bluetooth version numbers don't decide sound quality, the codec does (published 2027-01-01)
+Myth: your 120Hz screen isn't always 120Hz (published 2027-01-02)

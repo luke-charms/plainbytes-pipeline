@@ -1,0 +1,44 @@
+{
+ "starts": [
+  0.0,
+  2.962,
+  5.06,
+  9.819,
+  11.684,
+  13.982,
+  15.226,
+  17.357,
+  19.557,
+  22.203,
+  24.351,
+  26.348
+ ],
+ "ends": [
+  2.802,
+  4.9,
+  9.659,
+  11.524,
+  13.822,
+  15.066,
+  17.197,
+  19.397,
+  22.043,
+  24.191,
+  26.188,
+  27.367
+ ],
+ "lines": [
+  "Your 120 hertz screen isn't always at 120.",
+  "It changes speed many times a second.",
+  "Adaptive screens, like Apple's ProMotion, slide between 10 and 120 hertz.",
+  "Scroll fast, and it speeds up.",
+  "Read a still page, and it slows right down.",
+  "Think of a flipbook.",
+  "You only flip fast when something moves.",
+  "Fewer refreshes means less power used.",
+  "So it feels smooth, and the battery lasts longer.",
+  "Your screen is quietly slacking all day.",
+  "So it's only 120 when it has to be.",
+  "Follow PlainBytes."
+ ]
+}

@@ -1,0 +1,12 @@
+Your 120 hertz screen isn't always at 120.
+It changes speed many times a second.
+Adaptive screens, like Apple's ProMotion, slide between 10 and 120 hertz.
+Scroll fast, and it speeds up.
+Read a still page, and it slows right down.
+Think of a flipbook.
+You only flip fast when something moves.
+Fewer refreshes means less power used.
+So it feels smooth, and the battery lasts longer.
+Your screen is quietly slacking all day.
+So it's only 120 when it has to be.
+Follow PlainBytes.

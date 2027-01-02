@@ -1,0 +1,28 @@
+===== TITLE (pick one) =====
+1. Your 120Hz screen isn't always 120Hz   <- RECOMMENDED (on-screen hook)
+2. Why your 120Hz phone screen slows down
+3. The screen trick that saves your battery
+
+===== DESCRIPTION =====
+Your 120Hz screen isn't always 120Hz.
+
+Adaptive-refresh screens like Apple's ProMotion change their refresh rate on the fly, anywhere from 10Hz to 120Hz. They run fast when you scroll and slow down on still content, which saves battery.
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #Display #TechMyths
+
+===== TAGS =====
+120Hz, refresh rate, ProMotion, adaptive refresh rate, LTPO, phone screen, battery saving, iPhone display, tech myths, tech tips, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Does your phone have a 60Hz, 90Hz or 120Hz screen? Tell me the model and what topic you want next.
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+
+===== SOURCES =====
+https://www.apple.com/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before/
