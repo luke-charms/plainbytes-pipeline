@@ -1,0 +1,42 @@
+# Uploads the daily Short to YouTube when publish_outbox.sh pushes the `outbox` branch.
+# publish_outbox.sh copies this file and youtube_upload.py into each outbox commit, so the run uses them.
+# Needs repository secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (Settings > Secrets and variables > Actions).
+name: YouTube upload
+on:
+  push:
+    branches: [outbox]
+concurrency:
+  group: youtube-upload
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Upload to YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -f check_only.txt ]; then python3 youtube_upload.py --check; exit $?; fi
+          if [ -f manage.txt ]; then python3 youtube_upload.py --manage manage.txt; exit $?; fi
+          if [ -f batch.txt ]; then   # several scheduled Shorts: "slug publish-time" per line, with slug.mp4 and slug.txt
+            while read -r SLUG WHEN; do
+              python3 youtube_upload.py "$SLUG.mp4" "$SLUG.txt" --publish-at "$WHEN" 2>&1 | tee -a result.txt || true
+            done < batch.txt
+            grep '^uploaded' result.txt >> "$GITHUB_STEP_SUMMARY" || true
+            [ "$(grep -c '^VIDEO_ID=' result.txt)" -eq "$(wc -l < batch.txt)" ]; exit $?
+          fi
+          X=()
+          if [ -f thumbnail.jpg ]; then X+=(--thumbnail thumbnail.jpg); fi
+          if [ -f subtitles.srt ]; then X+=(--subtitles subtitles.srt); fi
+          if [ -f long.txt ]; then X+=(--long); fi
+          if [ -f publish_at.txt ]; then X+=(--publish-at "$(cat publish_at.txt)"); fi
+          python3 youtube_upload.py latest.mp4 upload.txt "${X[@]}" | tee result.txt
+          echo "### $(grep -m1 '^uploaded' result.txt)" >> "$GITHUB_STEP_SUMMARY"
