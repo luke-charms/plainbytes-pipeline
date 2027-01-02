@@ -32,6 +32,7 @@ C = [(53, 60, 65, 69), (55, 59, 62, 67), (52, 59, 64, 67), (57, 60, 64, 69)]
 D = [(57, 60, 64, 69), (57, 60, 64, 69), (53, 60, 65, 69), (52, 56, 59, 64)]
 STYLE = dict(intro=(A, 104, 'pkhb', 0), m1=(C, 100, 'pkhb', 0), m2=(B, 92, 'pb', -2), m3=(A, 108, 'pkhb', 2), m4=(C, 88, 'pb', -3), m5=(B, 100, 'pkhb', 0), heat=(D, 84, 'b', -2), slow=(D, 84, 'b', -2), fix=(C, 104, 'pkhb', 3),
   drain=(B, 108, 'pkhb', 0), hot=(D, 96, 'pkb', -2), apps=(C, 108, 'pkhb', 0), dark=(B, 100, 'pkhb', -2), night=(C, 92, 'pb', -3), fast=(A, 112, 'pkhb', 2), router=(D, 100, 'pkhb', -2), plan=(B, 108, 'pkhb', 0), micro=(C, 108, 'pkhb', 0), public=(A, 104, 'pkhb', 0),
+  listen=(C, 104, 'pkhb', 0), goodbye=(A, 108, 'pkhb', 0), vpn=(D, 96, 'pkb', -2), spot=(B, 104, 'pkhb', 0), leak=(D, 84, 'b', -2),
   cleaner=(A, 108, 'pkhb', 0), worn=(D, 92, 'pkb', -2), full=(C, 104, 'pkhb', 0))   # Shorts
 secs = cues['sections']
 for i, s in enumerate(secs):

@@ -1,0 +1,31 @@
+===== TITLE (pick one) =====
+1. A VPN doesn't make you anonymous   <- RECOMMENDED (on-screen hook)
+2. What a VPN really hides
+3. Who owns your free VPN?
+
+===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
+A VPN hides where you go from your internet provider, but the company that runs the VPN can see it instead. In 2023, an Australian court fined two Meta companies 20 million Australian dollars for not properly telling people how data from the free VPN app Onavo Protect was used. A VPN is still useful on networks you don't trust.
+
+Full video, Your Phone Isn't Listening. It's Worse: https://www.youtube.com/watch?v=hbPJERgZmpA
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #VPN #Privacy
+
+===== TAGS =====
+does a vpn make you anonymous, vpn explained, what does a vpn do, free vpn, onavo protect, are free vpns safe, phone privacy, privacy myths, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Do you use a VPN? What for?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+
+===== SOURCES =====
+https://ssd.eff.org/en/module/choosing-vpn-thats-right-you
+https://www.accc.gov.au/media-release/20m-penalty-for-meta-companies-for-conduct-liable-to-mislead-consumers-about-use-of-their-data

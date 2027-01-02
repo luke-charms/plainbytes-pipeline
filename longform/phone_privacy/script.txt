@@ -1,0 +1,154 @@
+# Format: "== section" starts a chapter, "-- beat" starts a visual beat, every other line is one narrated sentence.
+== intro
+-- open
+You talk about dog food once. Then you see an ad for dog food.
+So your phone must be listening, right?
+-- twist
+Probably not. And the real answer is a little bit worse.
+-- promise
+Today, we check five phone privacy myths against university studies, court cases, and what Apple and Google say themselves.
+Each one gets a verdict. Forget it. Small effect. Or, big deal.
+-- tease
+And stay for the end, because there's one setting on your phone that was worth real money to people you've never heard of.
+It takes about two minutes to fix.
+
+== m1
+-- m1card
+Myth{Mith} number one. Your phone secretly listens to your conversations, to show you ads.
+-- seventeen
+Researchers at Northeastern University went looking for this. They ran more than seventeen thousand popular Android apps, and watched what the apps did.
+The number of apps that secretly switched on the microphone? Zero.
+-- petfood
+In twenty nineteen, the security company Wandera tried it another way.
+They put two phones in a room, and played pet food ads to them, for half an hour a day, three days in a row.
+Two more phones sat in a silent room.
+The result? No pet food ads on any of them, and barely any extra data.
+-- siri
+Now, voice assistants do sometimes wake up by mistake. Apple paid ninety five million dollars to settle a case about exactly that.
+It denied doing anything wrong, and there's no evidence that those recordings went to advertisers.
+-- why
+So why did you see that ad? Because nobody needs to listen.
+Consumer Reports asked seven hundred and nine people for their Facebook data. On average, more than two thousand companies had sent Facebook information about each person.
+Shops, apps and websites. You told them about the dog yourself, when you bought the leash.
+-- dot
+And you can check. On an iPhone, an orange dot means that an app is using the microphone. Newer Android phones show a sign in the corner too.
+-- m1verdict
+Verdict? Forget it. They don't need your voice. They have your receipts.
+
+== m2
+-- m2card
+Myth{Mith} number two. A VPN makes you anonymous.
+-- tunnel
+A VPN is like a private tunnel. Your internet provider can see that you drove in, but not where you went.
+-- owner
+But somebody owns that tunnel. And the owner can see every car.
+-- eff
+The Electronic Frontier Foundation, a digital rights group, says it in one line. A VPN is not a tool for anonymity.
+Websites can still know you by your cookies. And the moment you log in, you've told them your name.
+-- onavo
+And sometimes, the tunnel belongs to the wrong people.
+Facebook once had a free VPN app, called Onavo Protect. It promised to keep your data safe.
+In twenty twenty three, a court in Australia fined two Meta companies twenty million Australian dollars, because people weren't properly told that Facebook used that data for its own business.
+-- free
+Be careful with unknown free ones, too. When researchers checked two hundred and eighty three VPN apps for Android, eighteen percent didn't encrypt anything at all.
+That's not a tunnel. That's a road with a sign that says tunnel. The study is from around twenty sixteen, but the lesson still holds.
+-- good
+A good VPN is still useful. It hides your traffic from the network you're on, and it hides your rough location from websites.
+-- m2verdict
+Verdict? Small effect. It's a tunnel, not an invisibility cloak.
+
+== m3
+-- m3card
+Myth{Mith} number three. Delete the app, and your data is gone.
+-- gym
+Imagine that you cancel the gym by throwing away your gym bag.
+It feels great. But they still have your name, your address, and your card.
+-- server
+It's the same with apps. Deleting one clears your phone. Your account lives on the company's computers, and it stays there.
+-- rules
+The good news is that Apple and Google both changed the rules.
+If an app lets you create an account, it must also let you delete that account.
+Apple says that just pausing the account isn't enough.
+-- link
+And on Google Play, there has to be a link on the web too. So you can do it even after the app is gone.
+-- keep
+A company may still keep a few things, if the law says so. Like a receipt, for example. But it has to tell you.
+-- order
+So do it in the right order. First delete the account. Then delete the app.
+-- m3verdict
+Verdict on just deleting the app? Small effect. Deleting the account is the part that counts.
+
+== m4
+-- m4card
+Myth{Mith} number four. If you turn off location, nobody knows where you are.
+-- ip
+Switching it off really does help. But your location leaks in other ways.
+Every website sees your IP address, and that often gives away your city.
+-- photos
+And then there are sneaky apps.
+In twenty nineteen, researchers checked eighty eight thousand Android apps. More than thirteen hundred of them found a way around the permissions.
+One photo app, for example, read the location that was hidden inside your pictures.
+-- princeton
+At Princeton, researchers went even further. They followed phones with the GPS switched off.
+They used things like air pressure, the compass and the time zone, and compared them with public maps and timetables.
+It was a tiny test, just three people for one day. But it worked, on foot, by car, by train and by plane.
+-- newer
+Newer versions of Android made those tricks harder. That's a good reason to install your updates.
+-- m4verdict
+Verdict? Small effect on its own. But keep that switch in mind, because we're coming back to it.
+
+== m5
+-- m5card
+Myth{Mith} number five. Ask App Not to Track means that nobody tracks you.
+-- button
+You know this one. The little box on an iPhone, with the very polite question.
+-- number
+When you say no, the app loses your advertising number. Think of it as a license plate, that lets different companies recognize the same phone.
+That part really works.
+-- oxford
+Researchers at Oxford checked almost seventeen hundred iPhone apps, before and after the change.
+Before, a quarter of them shared that number. After? None.
+-- still
+But the trackers inside the apps were still there. About three and a half per app, almost the same as before.
+And nine apps had found another way to recognize your phone.
+-- own
+It also doesn't stop a company from remembering what you do inside its own app.
+-- m5verdict
+Verdict? Small effect. Always press no. Just don't think that it makes you invisible.
+
+== leak
+-- card
+So what should you worry about? This one. The apps that you allowed to see your location.
+-- weather
+A weather app, a coupon app, a simple game. You tapped allow once, years ago.
+-- sold
+Some apps pass that location on. And companies called data brokers buy it, mix it, and sell it again.
+-- drunk
+One broker, X Mode, got locations from a piece of its own code, hidden inside other companies' apps.
+And it got more from two apps of its own. One of them was called Drunk Mode.
+-- billion
+One of them, Gravy Analytics, claimed to handle seventeen billion location signals, from about a billion phones. Every single day.
+-- places
+In twenty twenty four, American regulators accused it of selling data that showed who had visited clinics and places of worship.
+And in twenty twenty six, they announced a deal to stop another broker, Kochava, from selling sensitive locations without a clear yes.
+-- home
+Think about it. A dot that sleeps at your house every night, and works at your office every day, doesn't need a name.
+-- leakverdict
+Verdict? Big deal. And luckily, this is the setting that you control.
+
+== fix
+-- three
+So here are your two minutes.
+-- fix1
+One. Open your location settings, and go down the list. Most apps should say never, or only while using the app.
+And turn off precise location for the weather. It only needs your city.
+-- fix2
+Two. Remove your advertising number. On Android, look for delete advertising ID{I D}. On an iPhone, turn off allow apps to request to track.
+-- fix3
+Three. Pick one old app that you never open. Delete the account first, and then the app.
+-- board
+That's it. No tape on the microphone, and no whispering about dog food.
+-- outro
+Your phone isn't listening to you. It doesn't have to.
+Which of these five did you believe? Tell us in the comments. The sources are in the description.
+This was PlainBytes. Tech, explained simply.

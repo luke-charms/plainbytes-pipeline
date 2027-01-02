@@ -2,9 +2,9 @@
 # A run builds the first PLANNED line, then changes it to SCHEDULED with the video ids. Add new PLANNED lines when fewer than 3 are left.
 # date | status | folder | topic | ids and dates of the Shorts
 2026-12-27 | PUBLISHED | battery_myths | 5 phone battery myths | long aZmHl85X2m8; Shorts 28-30 Dec at 17:00 and 23:00
-2026-12-31 | SCHEDULED | wifi_myths | 5 Wi-Fi myths | long 7hG_wSf_fcY; Shorts router AIWBeh5EZDA 31 Dec, plan iWcZ34lS43s 1 Jan, micro 6_5MtKaO3z0 2 Jan, public GmDai7L4TzY 3 Jan
+2026-12-31 | PUBLISHED | wifi_myths | 5 Wi-Fi myths | long 7hG_wSf_fcY; Shorts router AIWBeh5EZDA 31 Dec, plan iWcZ34lS43s 1 Jan, micro 6_5MtKaO3z0 2 Jan, public GmDai7L4TzY 3 Jan
 2027-01-04 | SCHEDULED | slow_phone | 5 myths about why your phone gets slow | long hyyZtXKl5NQ; Shorts cleaner ZSW5bUktVy8 4 Jan, worn wjoeXRmh_Rw 5 Jan, full kJi3tmoMEOo 6 Jan
-2027-01-07 | PLANNED | phone_privacy | 5 phone privacy myths (listening for ads, VPN makes you anonymous, app permissions, deleted means gone, tracking off means untracked)
+2027-01-07 | SCHEDULED | phone_privacy | 5 phone privacy myths | long hbPJERgZmpA; Shorts listen A_0uVkyvBNs 7 Jan, goodbye _xYD2l_BJz4 8 Jan, vpn FXPh2SXpGkk 9 Jan, spot GbLAuywfYlc 10 Jan
 2027-01-11 | PLANNED | phone_damage | 5 phone damage myths (rice, "waterproof", screen protectors, cold weather, cheap cables)
 2027-01-14 | PLANNED | ai_chatbots | 5 AI chatbot myths (it looks things up, it remembers you, it learns from you live, it knows when it's wrong, detectors can spot it)
 2027-01-18 | PLANNED | phone_camera | 5 phone camera myths (zoom, night mode, megapixels, portrait blur, wiping the lens)

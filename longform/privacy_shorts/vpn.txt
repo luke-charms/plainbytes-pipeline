@@ -1,0 +1,15 @@
+== vpn
+-- hook_vpn
+A VPN doesn't make you anonymous.
+-- tunnel
+It's a private tunnel. Your internet provider can't see where you go.
+-- owner
+But somebody owns that tunnel, and the owner can see every car.
+-- onavo
+Facebook once had a free VPN. An Australian court fined two Meta companies twenty million dollars, for not properly telling people how their data was used.
+-- login
+And the moment you log in somewhere, they know it's you.
+-- good
+It's still useful on networks you don't trust. Just pick the owner carefully.
+-- cta
+We checked five phone privacy myths. Tap our name for the full video.

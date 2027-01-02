@@ -1,0 +1,17 @@
+== spot
+-- hook_spot
+Check this phone setting today.
+-- apps
+A weather app, a coupon app, a simple game. Which ones can see your location?
+-- sold
+Some apps pass it on, and data brokers buy it and sell it again.
+-- billion
+One broker claimed seventeen billion location signals, from about a billion phones. Every day.
+-- home
+And a dot that sleeps at your house every night doesn't need a name.
+-- never
+So open your location settings. Most apps should say never, or only while using the app.
+-- precise
+And for the weather, turn off precise location. It only needs your city.
+-- cta
+We checked five phone privacy myths. Tap our name for the full video.

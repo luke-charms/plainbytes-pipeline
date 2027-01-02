@@ -19,7 +19,7 @@ node longform/render.js $V $W full 4                    # about 3.5 minutes on 4
 3. Write `NAME/script.txt`: 1,450 to 1,600 words gives about 8 minutes. Hook, 5 myths (m1 to m5) with a card, one everyday comparison, a real number and a verdict each, then the thing that really matters, 3 things to do, a scoreboard and the outro. Copy the shape of `wifi_myths`.
 4. Write `NAME/scenes.js` (one function per beat) and `NAME/thumbs.js`. New look per video: another colour order and its own mascot (`globalThis.MASCOT`). Shared drawings are in `engine.js` and `props.js`; add reusable ones to `props.js`.
    `B.on(i)` counts script LINES, not sentences: two sentences on one line are one line, so use `B.w(0, 'words')` inside it.
-5. `tools/stills.sh`, look at every sheet, fix overlaps, then the full render, sound, `tools/speech_check.py`, loudness (about -14 LUFS) and about 20 stills from the finished file.
+5. `python3 longform/tools/line_check.py SCENES.js WORK_DIR` (finds wrong line numbers and words), then `tools/stills.sh`, look at every sheet, fix overlaps, then the full render, sound, `tools/speech_check.py`, loudness (about -14 LUFS) and about 20 stills from the finished file.
 6. Shorts: 3 for a Monday video (Mon, Tue, Wed), 4 for a Thursday video (Thu to Sun). `NAME_shorts/SLUG.txt` plus `scenes.js`, 25 to 32 seconds, helpers in `short.js`. Last beat: "We checked five X myths. Tap our name for the full video."
 7. Upload texts like the Wi-Fi ones (chapters from `sound_long.py`, sources, optional GEAR block). Check with `--dry-run`.
 8. Schedule the long video first: `LONG=1 THUMB=... SUBS=... PUBLISH_AT="YYYY-MM-DD 16:00" bash publish_outbox.sh final.mp4 "Title" desc.txt upload.txt`. ALWAYS set PUBLISH_AT, or it takes the 23:00 slot.

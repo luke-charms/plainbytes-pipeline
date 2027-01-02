@@ -1,0 +1,56 @@
+===== TITLE (pick one) =====
+1. Your Phone Isn't Listening. It's Worse: 5 Privacy Myths, Checked   <- RECOMMENDED
+2. Is Your Phone Listening to You? 5 Privacy Myths, Checked
+3. Check This Phone Setting Today: 5 Privacy Myths
+
+===== DESCRIPTION =====
+You talk about dog food, then you see an ad for dog food. Is your phone listening? We check five popular phone privacy myths against university studies, court cases and what Apple, Google and regulators say. Then we look at the one setting that was worth real money to data brokers, and three things to change today.
+
+0:00 Is your phone listening?
+0:30 Myth 1: It listens so it can show you ads
+1:53 Myth 2: A VPN makes you anonymous
+3:11 Myth 3: Delete the app and your data is gone
+4:06 Myth 4: Location off means nobody knows where you are
+5:07 Myth 5: Ask App Not to Track stops all tracking
+5:57 What really gives you away
+7:02 3 things to do today
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Privacy #TechMyths #PhoneTips
+
+===== TAGS =====
+is my phone listening to me, phone listening for ads, phone privacy, phone privacy settings, does a vpn make you anonymous, delete account vs delete app, ask app not to track, location settings, precise location, data brokers, advertising id, iphone privacy, android privacy, phone myths, tech myths, tech explained, PlainBytes
+
+===== PINNED COMMENT =====
+Which app on your phone had a location permission it didn't need?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: long video (16:9)
+Subtitles: upload subtitles.srt (English)
+Thumbnail: thumbnail_A.jpg, test against thumbnail_B.jpg
+
+===== SOURCES =====
+https://news.northeastern.edu/2018/07/06/is-your-smartphone-spying-on-you/ (17,000 Android apps, 2018)
+https://www.helpnetsecurity.com/2019/09/09/smartphone-secretly-listening/ (Wandera pet food test, four phones, 2019)
+https://www.macrumors.com/2025/01/02/apple-settles-siri-spying-lawsuit/ (Siri settlement; Apple denies wrongdoing)
+https://themarkup.org/privacy/2024/01/17/each-facebook-user-is-monitored-by-thousands-of-companies-study-indicates (Consumer Reports, 709 volunteers)
+https://support.apple.com/108331 (orange dot on iPhone)
+https://source.android.com/docs/core/permissions/privacy-indicators (microphone sign on Android)
+https://ssd.eff.org/en/module/choosing-vpn-thats-right-you (EFF on VPNs)
+https://www.accc.gov.au/media-release/20m-penalty-for-meta-companies-for-conduct-liable-to-mislead-consumers-about-use-of-their-data (Onavo Protect, 2023)
+https://icsi.berkeley.edu/study-many-free-android-vpn-apps-not-secure/ (283 VPN apps)
+https://developer.apple.com/support/offering-account-deletion-in-your-app (Apple's account deletion rule)
+https://support.google.com/googleplay/android-developer/answer/13327111?hl=en (Google Play's account deletion rule)
+https://www.usenix.org/conference/usenixsecurity19/presentation/reardon (88,000 Android apps, 2019)
+https://engineering.princeton.edu/news/2017/11/28/phones-vulnerable-location-tracking-even-when-gps-services (PinMe, a small test, 2017)
+https://support.apple.com/en-kz/102420 (Ask App Not to Track)
+https://arxiv.org/abs/2204.03556v2 (1,685 iPhone apps, University of Oxford, 2022)
+https://ftc.gov/news-events/news/press-releases/2024/01/ftc-order-prohibits-data-broker-x-mode-social-outlogic-selling-sensitive-location-data (X-Mode)
+https://www.federalregister.gov/documents/2024/12/06/2024-28738/gravy-analytics-inc-analysis-of-proposed-consent-order-to-aid-public-comment (Gravy Analytics)
+https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-ban-kochava-subsidiary-selling-sensitive-location-data-settle-charges-they-sold-location-data (Kochava)
+https://support.apple.com/102647 (Precise Location)
+https://eff.org/deeplinks/2022/05/how-disable-ad-id-tracking-ios-and-android-and-why-you-should-do-it-now (advertising ID)

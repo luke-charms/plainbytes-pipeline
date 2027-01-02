@@ -1,0 +1,15 @@
+== listen
+-- hook_listen
+Your phone isn't secretly listening to you.
+-- zero
+Researchers ran seventeen thousand Android apps, and looked for one that secretly used the microphone. They found zero.
+-- petfood
+Another test played pet food ads to phones, for three days. No pet food ads showed up.
+-- why
+So how do they know? In one study, over two thousand companies had sent Facebook data about the average person.
+-- shops
+Shops, apps and websites. They don't need your voice. They have your receipts.
+-- dot
+Want to check? On an iPhone, an orange dot means the microphone is on.
+-- cta
+We checked five phone privacy myths. Tap our name for the full video.

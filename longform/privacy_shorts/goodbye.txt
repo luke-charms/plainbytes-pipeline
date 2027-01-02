@@ -1,0 +1,17 @@
+== goodbye
+-- hook_goodbye
+Deleting an app doesn't delete your data.
+-- gym
+It's like canceling the gym by throwing away your gym bag.
+-- server
+The app leaves your phone. Your account stays on the company's computers.
+-- rules
+But Apple and Google both have a rule. If an app lets you create an account, it must let you delete it too.
+-- pause
+Apple says that just pausing it isn't enough.
+-- order
+So delete the account first. And then the app.
+-- late
+Already deleted an app? On Google Play, there should be a link on the web, too.
+-- cta
+We checked five phone privacy myths. Tap our name for the full video.

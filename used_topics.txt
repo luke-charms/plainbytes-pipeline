@@ -62,7 +62,9 @@ LONG VIDEO: 5 Wi-Fi myths, checked: full bars, faster plan, 5 GHz, hidden networ
 Shorts from it: router placement (12-31), faster plan (2027-01-01), microwave vs Wi-Fi (01-02), public Wi-Fi (01-03)
 LONG VIDEO: Why your phone got slow, 5 myths, checked: cleaner apps, more RAM, daily restarts, nearly full storage, updates and worn out batteries (goes public 2027-01-04, youtube hyyZtXKl5NQ)
 Shorts from it: delete the cleaner app (2027-01-04), worn out battery slows the phone (01-05), nearly full storage (01-06)
-RESERVED for coming long videos (daily Shorts: don't use): phone listening for ads, tracking, VPN; rice, waterproof, screen protectors, cold; AI chatbots remembering, looking things up, detectors; camera zoom, night mode, portrait mode; laptop battery, antivirus, fans
+LONG VIDEO: 5 phone privacy myths, checked: listening for ads, VPN, deleting apps, location off, Ask App Not to Track, data brokers (goes public 2027-01-07, youtube hbPJERgZmpA)
+Shorts from it: phone isn't listening (2027-01-07), delete the account before the app (01-08), VPN isn't anonymous (01-09), location settings (01-10)
+RESERVED for coming long videos (daily Shorts: don't use): rice, waterproof, screen protectors, cold; AI chatbots remembering, looking things up, detectors; camera zoom, night mode, portrait mode; laptop battery, antivirus, fans
 Myth: inactive tabs aren't eating your memory (published 2026-12-31)
 Myth: Bluetooth version numbers don't decide sound quality, the codec does (published 2027-01-01)
 Myth: your 120Hz screen isn't always 120Hz (published 2027-01-02)

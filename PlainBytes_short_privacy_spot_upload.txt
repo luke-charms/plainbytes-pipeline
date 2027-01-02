@@ -1,0 +1,31 @@
+===== TITLE (pick one) =====
+1. Check this phone setting today   <- RECOMMENDED (on-screen hook)
+2. Which apps can see your location?
+3. Turn this off for your weather app
+
+===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
+Open your location settings and go down the list. Most apps should say never, or only while using the app. In a 2024 US Federal Trade Commission case, the data broker Gravy Analytics was said to claim over 17 billion location signals a day, from about a billion devices. For the weather, turn off precise location.
+
+Full video, Your Phone Isn't Listening. It's Worse: https://www.youtube.com/watch?v=hbPJERgZmpA
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #Privacy #PhoneTips
+
+===== TAGS =====
+location settings, precise location, which apps see my location, turn off location, data brokers, phone privacy settings, iphone privacy, android privacy, tech tips, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Which app had your location and didn't need it?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+
+===== SOURCES =====
+https://www.federalregister.gov/documents/2024/12/06/2024-28738/gravy-analytics-inc-analysis-of-proposed-consent-order-to-aid-public-comment
+https://support.apple.com/102647

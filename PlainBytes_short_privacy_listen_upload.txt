@@ -1,0 +1,33 @@
+===== TITLE (pick one) =====
+1. Your phone isn't secretly listening to you   <- RECOMMENDED (on-screen hook)
+2. Is your phone listening to you for ads?
+3. Ads don't need your microphone
+
+===== DESCRIPTION =====
+Full video: tap @plainbytes1, it is at the top of the channel.
+
+Researchers ran 17,000 Android apps and found none that secretly used the microphone (2018). In a small test by Wandera (four phones, 2019), three days of pet food ads led to no pet food ads on the phones. Consumer Reports asked 709 volunteers for their Facebook data: on average, more than 2,200 companies had sent information about each person.
+
+Full video, Your Phone Isn't Listening. It's Worse: https://www.youtube.com/watch?v=hbPJERgZmpA
+
+Subscribe to PlainBytes for tech explained simply.
+Visuals and narration in this video are AI-generated.
+#Shorts #Privacy #PhoneTips
+
+===== TAGS =====
+is my phone listening to me, phone listening for ads, phone microphone ads, facebook listening, orange dot iphone, phone privacy, privacy myths, tech myths, tech explained, PlainBytes, shorts
+
+===== PINNED COMMENT =====
+Did an ad ever feel like your phone was listening?
+
+===== SETTINGS =====
+Audience: Not made for kids
+Altered/synthetic content disclosure: ON
+Category: Science & Technology
+Format: Shorts
+
+===== SOURCES =====
+https://news.northeastern.edu/2018/07/06/is-your-smartphone-spying-on-you/
+https://www.helpnetsecurity.com/2019/09/09/smartphone-secretly-listening/
+https://themarkup.org/privacy/2024/01/17/each-facebook-user-is-monitored-by-thousands-of-companies-study-indicates
+https://support.apple.com/108331
